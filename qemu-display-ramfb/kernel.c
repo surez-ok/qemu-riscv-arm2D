@@ -4,9 +4,12 @@
 #include "qemu_dma.h"
 #include "image_rgb_map.h"
 
-extern char _stack_top[];
+#define FB_WIDTH 1024
+#define FB_HEIGHT 768
+#define FB_BPP 4
+
+uint32_t tb_array[FB_WIDTH * FB_HEIGHT];
 void kernel_main(void) {
-  uint64_t heap_start = (uint64_t)_stack_top;
 
   if (check_fw_cfg_dma()) {
     printf("guest fw_cfg dma-interface enabled \n");
@@ -14,20 +17,16 @@ void kernel_main(void) {
     printf("guest fw_cfg dma-interface NOT enabled - abort \n");
     return;
   }
-  
-  uint32_t fb_width = 1024;
-  uint32_t fb_height = 768;
-  uint32_t fb_bpp = 4;
-  uint32_t fb_stride = fb_bpp * fb_width;
+  uint32_t fb_stride = FB_BPP * FB_WIDTH;
 
   fb_info fb = {
-    .fb_addr = heap_start,
-    .fb_width = fb_width,
-    .fb_height = fb_height,
-    .fb_bpp = fb_bpp,
+    .fb_addr = (uint64_t)tb_array,
+    .fb_width = FB_WIDTH,
+    .fb_height = FB_HEIGHT,
+    .fb_bpp = FB_BPP,
 
     .fb_stride = fb_stride,
-    .fb_size = fb_stride * fb_height,
+    .fb_size = fb_stride * FB_HEIGHT,
   };
 
   /* since this is just a "proof of concept", the complete "heap" serves as framebuffer... */

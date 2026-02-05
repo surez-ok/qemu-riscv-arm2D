@@ -13,10 +13,11 @@ int main(void)
     {
         arm_2d_init(); // 初始化 arm-2d
     }
-    VT_Fill_Multiple_Colors(0, 0, 1024, 768, 0x55);
+   // VT_Fill_Multiple_Colors(0, 0, 768, 1024, 0xFFFFFFFF);
     disp_adapter0_init();
     while(1)
     {
-        disp_adapter0_task();
+    //    VT_Fill_Multiple_Colors(0, 0, 768, 1024, 0x55555555);
+     //   disp_adapter0_task();
     }
 }

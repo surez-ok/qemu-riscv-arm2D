@@ -1,5 +1,8 @@
-.global _start
+.section ".text.boot"
+
+.globl _start
 _start:
-    lla sp, _stack_top
-    jal kernel_main
-    j .
+	la sp, _stack_top
+
+	/* goto C */
+	tail kernel_main

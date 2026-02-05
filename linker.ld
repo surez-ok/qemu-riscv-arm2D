@@ -17,7 +17,7 @@ __HEAP_SIZE  = 2K;
 SECTIONS
 {
     . = ORIGIN(ROM);
-    /* --- Text and read-only data must be together --- */
+    .text.boot : { *(.text.boot) }
     .text : ALIGN(8) {
         *(.text._start)
         *(.text .text.*)
@@ -54,11 +54,8 @@ SECTIONS
     } >RAM
     
     .stack : ALIGN(16) {
-      /* --- 栈空间（2KB），从高地址向下生长 --- */
       __stack_end   = ORIGIN(RAM) + LENGTH(RAM);      /* RAM 顶部 */
       __stack_start = __stack_end - __STACK_SIZE;     /* 栈底 */
-
-      /* 栈顶指针（供 boot.s 使用） */
       PROVIDE(_stack_top = __stack_end);
     }
 

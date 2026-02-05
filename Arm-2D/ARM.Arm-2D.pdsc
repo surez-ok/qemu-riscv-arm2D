@@ -651,7 +651,7 @@
           </files>
           <RTE_Components_h>
 
-    #define RTE_Acceleration_Arm_2D_Extra_Controls
+  #define RTE_Acceleration_Arm_2D_Extra_Control
           </RTE_Components_h>
         </component>
         

@@ -18,7 +18,8 @@
 
 /*============================ INCLUDES ======================================*/
 
-#include "arm_2d_disp_adapter_%Instance%.h"
+//#include "arm_2d_disp_adapter_%Instance%.h"
+#include "arm_2d_disp_adapter_0.h"
 
 #ifdef RTE_Acceleration_Arm_2D_Helper_Disp_Adapter%Instance%
 
