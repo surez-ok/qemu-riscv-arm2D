@@ -39,8 +39,8 @@ INC_FLAGS := $(addprefix -I,$(INC_DIRS))
 
 # The -MMD and -MP flags together generate Makefiles for us!
 # These files will have .d instead of .o as the output.
-CFLAGS := -march=rv64imafdc -mabi=lp64d -mcmodel=medany $(INC_FLAGS) -MMD -MP -O0 -g -Wno-int-conversion
-CPPFLAGS := -march=rv64imafdc -mabi=lp64d -mcmodel=medany $(INC_FLAGS) -MMD -MP -O0 -g
+CFLAGS := -march=rv64imafdc -mabi=lp64d -mcmodel=medany $(INC_FLAGS) -MMD -MP -O2 -g -Wno-int-conversion
+CPPFLAGS := -march=rv64imafdc -mabi=lp64d -mcmodel=medany $(INC_FLAGS) -MMD -MP -O2 -g
 LDFLAGS := -march=rv64imafdc -mabi=lp64d -static -mcmodel=medany -nostartfiles -lc -lgcc -T linker.ld
 
 # The final build step.
@@ -71,6 +71,9 @@ run: $(BUILD_DIR)/$(TARGET_EXEC)
 
 run_qemu_debug: $(BUILD_DIR)/$(TARGET_EXEC)
 	qemu-system-riscv64 -machine virt -kernel $< -device ramfb -bios none -serial stdio  -vnc :31 -S -gdb tcp::1234
+
+dasm: $(BUILD_DIR)/$(TARGET_EXEC)
+	riscv64-unknown-elf-objdump -d $< > $(TARGET_EXEC).dasm
 
 clean:
 	-rm -r $(BUILD_DIR)

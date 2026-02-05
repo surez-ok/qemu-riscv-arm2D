@@ -68,7 +68,9 @@ static void qemu_cfg_dma_transfer(void *address, uint32_t length, uint32_t contr
 
     mmio_write_bsw64(BASE_ADDR_ADDR, (uint64_t)&access);
 
-    while(__builtin_bswap32(access.control) & ~QEMU_CFG_DMA_CTL_ERROR) {}
+    while(__builtin_bswap32(access.control) & ~QEMU_CFG_DMA_CTL_ERROR) {
+        __asm__ volatile("" ::: "memory");
+    }
 }
 
 static void qemu_cfg_read(void *buf, int len) {
