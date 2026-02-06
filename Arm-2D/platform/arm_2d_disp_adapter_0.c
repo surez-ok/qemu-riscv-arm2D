@@ -376,6 +376,7 @@ IMPL_PFB_ON_DRAW(__disp_adapter0_draw_navigation)
 #endif
 
 #if __DISP0_CFG_ENABLE_3FB_HELPER_SERVICE__
+
 __WEAK
 IMPL_PFB_ON_LOW_LV_RENDERING(__disp_adapter0_pfb_render_handler)
 {
@@ -430,7 +431,6 @@ void disp_adapter0_insert_dma_copy_complete_event_handler(void)
  * It can significantly reduce the LCD Latency hence improve the overrall 
  * framerate. 
  */
-
 void disp_adapter0_insert_async_flushing_complete_event_handler(void)
 {
     arm_2d_helper_pfb_report_rendering_complete(
@@ -458,6 +458,7 @@ IMPL_PFB_ON_LOW_LV_RENDERING(__disp_adapter0_pfb_render_handler)
 }
 
 #   else
+
 /* using asynchronous flushing, i.e. use CPU to flush LCD.
  * The LCD Latency will be high and reduce the overral framerate.
  * Meanwhile, in developing stage, this method can ensure a robust flushing. 

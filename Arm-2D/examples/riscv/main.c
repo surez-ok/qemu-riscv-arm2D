@@ -47,7 +47,29 @@ int main(void)
         disp_adapter0_task();
     }
 }
-#else
+#endif
+
+#if 1
+#include "arm_2d_scenes.h"
+extern
+arm_2d_scene_player_t DISP0_ADAPTER;
+int main (void)
+{
+    arm_irq_safe {
+        arm_2d_init();
+    }
+
+    disp_adapter0_init();
+    arm_2d_scene0_init(&DISP0_ADAPTER);
+
+    while(1) {
+        disp_adapter0_task();
+    }
+
+ }
+#endif
+
+#if 0
 void scene_meter_loader(void) 
 {
     arm_2d_scene_player_set_switching_mode( &DISP0_ADAPTER,
