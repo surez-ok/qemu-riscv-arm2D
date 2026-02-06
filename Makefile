@@ -14,31 +14,31 @@ SRC_DIRS := . \
             $(QEMU_ARM2D_ROOT)/Arm-2D/platform \
             $(QEMU_ARM2D_ROOT)/Arm-2D/platform/math \
             $(QEMU_ARM2D_ROOT)/Arm-2D/examples/riscv \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/alarm_clock \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/animate_background \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/bubble_charging \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/fan \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/fitness \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/histogram \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/knob \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/meter \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/watch \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/controls \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/controls/qrcode_box \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/opcodes \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/asset \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/qoi_loader \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/qoi_loader/qoi_decoder \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/generic_loader \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/tjpgd_loader \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/tjpgd_loader/tjpgd \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/zjpgd_loader \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/zjpgd_loader/zjpgd \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/demos \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/demos/mask_generation \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/demos/monochrome \
-						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/demos/Physac
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/alarm_clock \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/animate_background \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/bubble_charging \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/fan \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/fitness \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/histogram \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/knob \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/meter \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/watch \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/controls \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/controls/qrcode_box \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/opcodes \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/asset \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/qoi_loader \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/qoi_loader/qoi_decoder \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/generic_loader \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/tjpgd_loader \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/tjpgd_loader/tjpgd \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/zjpgd_loader \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/zjpgd_loader/zjpgd \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/demos \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/demos/mask_generation \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/demos/monochrome \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/demos/Physac
 
 # Find all the C and C++ files we want to compile
 # Note the single quotes around the * expressions. Make will incorrectly expand these otherwise.
@@ -64,7 +64,7 @@ INC_DIRS := $(SRC_DIRS) \
 # Add a prefix to INC_DIRS. So moduleA would become -ImoduleA. GCC understands this -I flag
 INC_FLAGS := $(addprefix -I,$(INC_DIRS)) \
              -D_RTE_ \
-						 -DRTE_Acceleration_Arm_2D_Scene0
+             -DRTE_Acceleration_Arm_2D_Scene0
 
 # The -MMD and -MP flags together generate Makefiles for us!
 # These files will have .d instead of .o as the output.
