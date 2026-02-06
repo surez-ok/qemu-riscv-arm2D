@@ -58,11 +58,4 @@ SECTIONS
       __stack_start = __stack_end - __STACK_SIZE;     /* 栈底 */
       PROVIDE(_stack_top = __stack_end);
     }
-
-    /DISCARD/ : {
-        *(.eh_frame)
-        *(.note*)
-        *(.comment)
-        *(.debug*)
-    }
 }

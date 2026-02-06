@@ -115,39 +115,15 @@ uint32_t arm_2d_helper_get_reference_clock_frequency(void)
     return 1000000ul;
 }
 
-static uint8_t ramfb_init = 0;
-
+static int8_t ramfb_intial = 0;
+#define FB_BPP 4
 void VT_Fill_Single_Color(int32_t x1, int32_t y1, int32_t x2, int32_t y2, color_typedef color)
 {
-if (ramfb_init == 0) {
-    if (check_fw_cfg_dma()) {
-        printf("guest fw_cfg dma-interface enabled \n");
-    } else {
-        printf("guest fw_cfg dma-interface NOT enabled - abort \n");
-        return;
+    if (ramfb_intial == 0) {
+        fb_info fb;
+        fb_setup(&fb, tft_fb, VT_WIDTH, VT_HEIGHT, FB_BPP);
+        ramfb_intial = 1;
     }
-    
-    uint32_t fb_width = VT_WIDTH;
-    uint32_t fb_height = VT_HEIGHT;
-    uint32_t fb_bpp = 4;
-    uint32_t fb_stride = fb_bpp * fb_width;
-
-    fb_info fb = {
-        .fb_addr = tft_fb,
-        .fb_width = fb_width,
-        .fb_height = fb_height,
-        .fb_bpp = fb_bpp,
-
-        .fb_stride = fb_stride,
-        .fb_size = fb_stride * fb_height,
-    };
-
-    /* since this is just a "proof of concept", the complete "heap" serves as framebuffer... */
-    if (ramfb_setup(&fb) != 0) {
-        printf("error setting up ramfb \n");
-    }
-    ramfb_init = 1;
-}
     /*Return if the area is out the screen*/
     if(x2 < 0) return;
     if(y2 < 0) return;
@@ -172,35 +148,11 @@ if (ramfb_init == 0) {
 
 void VT_Fill_Multiple_Colors(int32_t x1, int32_t y1, int32_t x2, int32_t y2, color_typedef * color_p)
 {
-if (ramfb_init == 0) {
-    if (check_fw_cfg_dma()) {
-        printf("guest fw_cfg dma-interface enabled \n");
-    } else {
-        printf("guest fw_cfg dma-interface NOT enabled - abort \n");
-        return;
+    if (ramfb_intial == 0) {
+        fb_info fb;
+        fb_setup(&fb, tft_fb, VT_WIDTH, VT_HEIGHT, FB_BPP);
+        ramfb_intial = 1;
     }
-    
-    uint32_t fb_width = VT_WIDTH;
-    uint32_t fb_height = VT_HEIGHT;
-    uint32_t fb_bpp = 4;
-    uint32_t fb_stride = fb_bpp * fb_width;
-
-    fb_info fb = {
-        .fb_addr = tft_fb,
-        .fb_width = fb_width,
-        .fb_height = fb_height,
-        .fb_bpp = fb_bpp,
-
-        .fb_stride = fb_stride,
-        .fb_size = fb_stride * fb_height,
-    };
-
-    /* since this is just a "proof of concept", the complete "heap" serves as framebuffer... */
-    if (ramfb_setup(&fb) != 0) {
-        printf("error setting up ramfb \n");
-    }
-    ramfb_init = 1;
-}
     /*Return if the area is out the screen*/
     if(x2 < 0) return;
     if(y2 < 0) return;
@@ -225,4 +177,3 @@ if (ramfb_init == 0) {
         color_p += x2 - act_x2;
     }
 }
-

@@ -1,7 +1,6 @@
 #include <stdio.h>
 #include <stdint.h>
 #include "fb.h"
-#include "qemu_dma.h"
 #include "image_rgb_map.h"
 
 #define FB_WIDTH 1024
@@ -9,42 +8,22 @@
 #define FB_BPP 4
 
 uint32_t tb_array[FB_WIDTH * FB_HEIGHT];
-void kernel_main(void) {
 
-  if (check_fw_cfg_dma()) {
-    printf("guest fw_cfg dma-interface enabled \n");
-  } else {
-    printf("guest fw_cfg dma-interface NOT enabled - abort \n");
-    return;
-  }
-  uint32_t fb_stride = FB_BPP * FB_WIDTH;
+void kernel_main(void)
+{
+  fb_info fb;
 
-  fb_info fb = {
-    .fb_addr = (uint64_t)tb_array,
-    .fb_width = FB_WIDTH,
-    .fb_height = FB_HEIGHT,
-    .fb_bpp = FB_BPP,
+  fb_setup(&fb, tb_array, FB_WIDTH, FB_HEIGHT, FB_BPP);
+  // 0xEEF1C5
+  uint8_t pixel_1[4] = {255, 255, 255, 0}; // white
 
-    .fb_stride = fb_stride,
-    .fb_size = fb_stride * FB_HEIGHT,
-  };
+  fb_fill_single_color(&fb, 0, 0, 1024, 768, pixel_1);
 
-  /* since this is just a "proof of concept", the complete "heap" serves as framebuffer... */
-  if (ramfb_setup(&fb) != 0) {
-    printf("error setting up ramfb \n");
-  }
-  
-  printf("setup ramfb successfull\n");
+  uint8_t pixel_2[4] = {0, 0, 255, 0}; // red
 
-  uint8_t pixel[3] = {255, 255, 255};
+  fb_fill_single_color(&fb, 300, 300, 200, 200, pixel_2);
 
-  for (int i = 0; i < fb.fb_width; i++) {
-     for (int j = 0; j < fb.fb_height; j++) {
-       write_rgb256_pixel(&fb, i, j, pixel);
-     }
-  }
-
-  draw_rgb256_map(&fb, 329, 440, (uint8_t*)&imgArray[0]);
+  fb_draw_bitmap(&fb, 20, 20, 329, 440, (uint8_t*)&c_bmpimgArrayCCCA8888[0]);
 
   while (1);
 }

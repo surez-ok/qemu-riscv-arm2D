@@ -13,13 +13,24 @@ typedef struct {
     uint32_t fb_width;
     uint32_t fb_height;
     uint32_t fb_bpp;
-
-    uint32_t fb_stride;
-    uint32_t fb_size;
 } fb_info;
 
-int ramfb_setup(fb_info *fb);
+void fb_setup(fb_info *fb,
+              uint64_t virt_fb_addr,
+              uint32_t fb_width,
+              uint32_t fb_height,
+              uint32_t fb_bpp);
 
-void write_xrgb256_pixel(fb_info *fb, uint16_t x, uint16_t y, uint8_t pixel[4]);
-void write_rgb256_pixel(fb_info *fb, uint16_t x, uint16_t y, uint8_t pixel[3]);
-void draw_rgb256_map(fb_info *fb, uint32_t x_res, uint32_t y_res, uint8_t *rgb_map);
+int32_t fb_fill_single_color(fb_info *fb,
+                            uint16_t x,
+                            uint16_t y,
+                            uint16_t width,
+                            uint16_t height,
+                            const uint8_t color[4]);
+
+int32_t fb_draw_bitmap(fb_info *fb,
+                      uint16_t x,
+                      uint16_t y,
+                      uint16_t width,
+                      uint16_t height,
+                      const uint8_t *bitmap);
