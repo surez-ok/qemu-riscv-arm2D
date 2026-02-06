@@ -128,7 +128,7 @@ ARM_PRIVATE(
 /*============================ GLOBAL VARIABLES ==============================*/
 /*============================ PROTOTYPES ====================================*/
 
-ARM_NONNULL(1)
+// ARM_NONNULL(1)
 extern
 user_scene_ring_indicator_t *__arm_2d_scene_ring_indicator_init(   
                                         arm_2d_scene_player_t *ptDispAdapter, 

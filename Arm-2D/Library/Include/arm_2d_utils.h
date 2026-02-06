@@ -607,7 +607,7 @@ extern "C" {
 /*!
  * \brief a wrapper for __attribute__((nonnull))
  */
-#ifndef ARM_NONNULL
+#ifdef ARM_NONNULL
 #   if  defined(__IS_COMPILER_ARM_COMPILER_5__) ||\
         defined(__IS_COMPILER_ARM_COMPILER_6__) ||\
         defined(__IS_COMPILER_GCC__)            ||\

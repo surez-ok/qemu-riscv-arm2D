@@ -72,9 +72,9 @@ static uint32_t s_tFramebuffer[3][VT_WIDTH * VT_HEIGHT];
 static uint32_t tft_fb[VT_WIDTH * VT_HEIGHT];
 static uint32_t tft_fb2[VT_WIDTH * VT_HEIGHT];
 
-uintptr_t __DISP_ADAPTER0_3FB_FB0_ADDRESS__;
-uintptr_t __DISP_ADAPTER0_3FB_FB1_ADDRESS__;
-uintptr_t __DISP_ADAPTER0_3FB_FB2_ADDRESS__;
+uintptr_t __DISP_ADAPTER0_3FB_FB0_ADDRESS__ = (uintptr_t)s_tFramebuffer[0];
+uintptr_t __DISP_ADAPTER0_3FB_FB1_ADDRESS__ = (uintptr_t)s_tFramebuffer[1];
+uintptr_t __DISP_ADAPTER0_3FB_FB2_ADDRESS__ = (uintptr_t)s_tFramebuffer[2];
 
 static volatile bool sdl_inited = false;
 static volatile bool sdl_refr_cpl = false;

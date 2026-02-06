@@ -25,7 +25,7 @@
 
 #include <stdlib.h>
 #include <string.h>
-
+#define ARM_NONNULL(...)
 #if defined(__clang__)
 #   pragma clang diagnostic push
 #   pragma clang diagnostic ignored "-Wunknown-warning-option"
@@ -481,7 +481,7 @@ IMPL_PFB_ON_DRAW(__pfb_draw_scene_flight_attitude_instrument_handler)
     return arm_fsm_rt_cpl;
 }
 
-ARM_NONNULL(1)
+// ARM_NONNULL(1)
 user_scene_flight_attitude_instrument_t *__arm_2d_scene_flight_attitude_instrument_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_flight_attitude_instrument_t *ptThis)
 {

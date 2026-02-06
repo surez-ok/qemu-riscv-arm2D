@@ -879,7 +879,7 @@ void __update_bogey_handler(void *pObj,
     ptBogey->iNewAngle = iAngle;
 }
 
-ARM_NONNULL(1)
+// ARM_NONNULL(1)
 user_scene_radars_t *__arm_2d_scene_radars_init(   
                                         arm_2d_scene_player_t *ptDispAdapter,
                                         user_scene_radars_t *ptThis)

@@ -357,7 +357,7 @@ int32_t histogram_get_bin_value(void *pTarget,
 }
 
 
-ARM_NONNULL(1)
+//ARM_NONNULL(1)
 user_scene_histogram_t *__arm_2d_scene_histogram_init(
                                         arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_histogram_t *ptThis)

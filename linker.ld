@@ -4,8 +4,8 @@ ENTRY(_start)
 
 MEMORY
 {
-  rom (rxa!w) : ORIGIN = 0x80000000,   LENGTH = 8M
-  ram (wxa!r) : ORIGIN = 0x80800000,   LENGTH = 48M
+  rom (rxa!w) : ORIGIN = 0x80000000,   LENGTH = 64M
+  ram (wxa!r) : ORIGIN = 0x84000000,   LENGTH = 64M
 }
 
 REGION_ALIAS("ROM", rom)

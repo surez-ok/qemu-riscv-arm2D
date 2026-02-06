@@ -107,7 +107,7 @@ ARM_PRIVATE(
 /*============================ GLOBAL VARIABLES ==============================*/
 /*============================ PROTOTYPES ====================================*/
 
-ARM_NONNULL(1)
+// ARM_NONNULL(1)
 extern
 user_scene_balls_t *__arm_2d_scene_balls_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_balls_t *ptScene);

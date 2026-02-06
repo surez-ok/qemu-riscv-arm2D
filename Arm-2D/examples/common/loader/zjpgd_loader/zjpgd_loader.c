@@ -24,6 +24,7 @@
 #include "zjpgd_loader.h"
 #include <assert.h>
 #include <string.h>
+#include "arm_zjpgd_cfg.h"
 
 #if defined(__clang__)
 #   pragma clang diagnostic push

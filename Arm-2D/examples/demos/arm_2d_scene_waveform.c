@@ -188,7 +188,7 @@ static void __on_scene_waveform_background_complete(arm_2d_scene_t *ptScene)
 }
 #endif
 
-ARM_NONNULL(1)
+// ARM_NONNULL(1)
 void arm_2d_scene_waveform_enqueue( user_scene_waveform_t *ptThis, 
                                     int16_t *piSamples, 
                                     uint16_t hwSampleCount)
@@ -354,7 +354,7 @@ IMPL_PFB_ON_DRAW(__pfb_draw_scene_waveform_handler)
     return arm_fsm_rt_cpl;
 }
 
-ARM_NONNULL(1)
+// ARM_NONNULL(1)
 user_scene_waveform_t *__arm_2d_scene_waveform_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_waveform_t *ptThis)
 {
