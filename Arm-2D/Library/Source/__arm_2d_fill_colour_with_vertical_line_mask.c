@@ -80,7 +80,7 @@ extern "C" {
  * the Frontend API
  */
 
-ARM_NONNULL(2,4)
+
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_vertical_line_mask(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -308,7 +308,7 @@ const __arm_2d_op_info_t ARM_2D_OP_FILL_COLOUR_WITH_VERTICAL_LINE_MASK_GRAY8 = {
  * the Frontend API
  */
 
-ARM_NONNULL(2,4)
+
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_vertical_line_mask(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -536,7 +536,7 @@ const __arm_2d_op_info_t ARM_2D_OP_FILL_COLOUR_WITH_VERTICAL_LINE_MASK_RGB565 = 
  * the Frontend API
  */
 
-ARM_NONNULL(2,4)
+
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_vertical_line_mask(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -764,7 +764,7 @@ const __arm_2d_op_info_t ARM_2D_OP_FILL_COLOUR_WITH_VERTICAL_LINE_MASK_CCCN888 =
  * the Frontend API
  */
 
-ARM_NONNULL(2,4)
+
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_vertical_line_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -997,7 +997,7 @@ const __arm_2d_op_info_t ARM_2D_OP_FILL_COLOUR_WITH_VERTICAL_LINE_MASK_AND_OPACI
  * the Frontend API
  */
 
-ARM_NONNULL(2,4)
+
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_vertical_line_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -1230,7 +1230,7 @@ const __arm_2d_op_info_t ARM_2D_OP_FILL_COLOUR_WITH_VERTICAL_LINE_MASK_AND_OPACI
  * the Frontend API
  */
 
-ARM_NONNULL(2,4)
+
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_vertical_line_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,

@@ -115,7 +115,7 @@ int32_t __arm_2d_list_safe_mod(int32_t nDividend, int32_t nDivisor, bool bMidAli
     return nDividend;
 }
 
-ARM_NONNULL(1,2)
+
 arm_2d_err_t __arm_2d_list_core_init(   __arm_2d_list_core_t *ptThis,
                                         __arm_2d_list_core_cfg_t *ptCFG)
 {
@@ -159,7 +159,7 @@ arm_2d_err_t __arm_2d_list_core_init(   __arm_2d_list_core_t *ptThis,
 }
 
 
-ARM_NONNULL(1)
+
 arm_2d_size_t __arm_2d_list_core_get_list_size(__arm_2d_list_core_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -167,7 +167,7 @@ arm_2d_size_t __arm_2d_list_core_get_list_size(__arm_2d_list_core_t *ptThis)
 }
 
 
-ARM_NONNULL(1,2)
+
 arm_fsm_rt_t __arm_2d_list_core_show(   __arm_2d_list_core_t *ptThis,
                                         const arm_2d_tile_t *ptTarget,
                                         const arm_2d_region_t *ptRegion,
@@ -517,7 +517,7 @@ ARM_PT_END()
 }
 
 #if 0
-ARM_NONNULL(1)
+
 void __arm_2d_list_core_move_offset(__arm_2d_list_core_t *ptThis, 
                                     int16_t iOffset)
 {
@@ -530,7 +530,7 @@ void __arm_2d_list_core_move_offset(__arm_2d_list_core_t *ptThis,
 }
 #endif
 
-ARM_NONNULL(1)
+
 void __arm_2d_list_core_move_request(   __arm_2d_list_core_t *ptThis, 
                                         int16_t iSteps,
                                         int32_t nFinishInMs)
@@ -543,14 +543,14 @@ void __arm_2d_list_core_move_request(   __arm_2d_list_core_t *ptThis,
     }
 }
 
-ARM_NONNULL(1)
+
 uint16_t __arm_2d_list_core_get_selected_item_id(__arm_2d_list_core_t *ptThis)
 {
     assert(NULL != ptThis);
     return this.Runtime.hwSelection;
 }
 
-ARM_NONNULL(1)
+
 arm_2d_list_item_t *__arm_2d_list_core_get_selected_item(__arm_2d_list_core_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -753,7 +753,7 @@ arm_2d_err_t __arm_2d_list_core_move_selection( __arm_2d_list_core_t *ptThis,
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1)
+
 bool __arm_2d_list_core_need_redraw(__arm_2d_list_core_t *ptThis, bool bAutoreset)
 {
     bool bNeedRedraw = false;
@@ -771,7 +771,7 @@ bool __arm_2d_list_core_need_redraw(__arm_2d_list_core_t *ptThis, bool bAutorese
     return bNeedRedraw;
 }
 
-ARM_NONNULL(1)
+
 bool __arm_2d_list_core_is_list_moving(__arm_2d_list_core_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -779,7 +779,7 @@ bool __arm_2d_list_core_is_list_moving(__arm_2d_list_core_t *ptThis)
     return this.Runtime.bIsMoving;
 }
 
-ARM_NONNULL(1)
+
 bool __arm_2d_list_core_is_list_scrolling(__arm_2d_list_core_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -787,7 +787,7 @@ bool __arm_2d_list_core_is_list_scrolling(__arm_2d_list_core_t *ptThis)
     return this.Runtime.bScrolling;
 }
 
-ARM_NONNULL(1)
+
 bool __arm_2d_list_core_indicator_pi_mode_config(
                                     __arm_2d_list_core_t *ptThis, 
                                     bool bEnable, 
@@ -813,7 +813,7 @@ bool __arm_2d_list_core_indicator_pi_mode_config(
     return bPrevious;
 }
 
-ARM_NONNULL(1,2)
+
 arm_2d_list_item_t *__arm_2d_list_core_get_item(
                         __arm_2d_list_core_t *ptThis,
                         __arm_2d_list_item_iterator *fnIterator,
@@ -1180,7 +1180,7 @@ bool __arm_2d_list_core_update_fixed_size_no_status_check(
 }
 
 static
-ARM_NONNULL(1,2,3)
+
 arm_2d_err_t __calculator_offset_update(__arm_2d_list_core_t *ptThis, 
                                         __arm_2d_list_item_iterator *fnIterator,
                                         int32_t *pnOffset,
@@ -1306,7 +1306,7 @@ arm_2d_err_t __calculator_offset_update(__arm_2d_list_core_t *ptThis,
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1)
+
 arm_2d_tile_t *__arm_2d_list_core_get_inner_tile(__arm_2d_list_core_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -1314,7 +1314,7 @@ arm_2d_tile_t *__arm_2d_list_core_get_inner_tile(__arm_2d_list_core_t *ptThis)
     return &this.Runtime.tileList;
 }
 
-ARM_NONNULL(1,2)
+
 arm_2d_region_t *__arm_2d_list_core_get_selection_region(__arm_2d_list_core_t *ptThis,
                                                          arm_2d_region_t *ptRegionBuffer)
 {

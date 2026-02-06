@@ -93,7 +93,7 @@ extern "C" {
  * the Frontend API
  */
 
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_gray8_fill_colour_with_transformed_mask_and_target_mask_prepare(
                                         arm_2d_op_fill_cl_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptMask,
@@ -516,7 +516,7 @@ ARM_2D_OP_FILL_COLOUR_WITH_TRANSFORMED_MASK_AND_TARGET_MASK_GRAY8 = {
  * the Frontend API
  */
 
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_gray8_fill_colour_with_transformed_mask_target_mask_and_opacity_prepare(
                                         arm_2d_op_fill_cl_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptMask,
@@ -955,7 +955,7 @@ ARM_2D_OP_FILL_COLOUR_WITH_TRANSFORMED_MASK_TARGET_MASK_AND_OPACITY_GRAY8 = {
  * the Frontend API
  */
 
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_rgb565_fill_colour_with_transformed_mask_and_target_mask_prepare(
                                         arm_2d_op_fill_cl_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptMask,
@@ -1378,7 +1378,7 @@ ARM_2D_OP_FILL_COLOUR_WITH_TRANSFORMED_MASK_AND_TARGET_MASK_RGB565 = {
  * the Frontend API
  */
 
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_rgb565_fill_colour_with_transformed_mask_target_mask_and_opacity_prepare(
                                         arm_2d_op_fill_cl_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptMask,
@@ -1817,7 +1817,7 @@ ARM_2D_OP_FILL_COLOUR_WITH_TRANSFORMED_MASK_TARGET_MASK_AND_OPACITY_RGB565 = {
  * the Frontend API
  */
 
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_cccn888_fill_colour_with_transformed_mask_and_target_mask_prepare(
                                         arm_2d_op_fill_cl_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptMask,
@@ -2240,7 +2240,7 @@ ARM_2D_OP_FILL_COLOUR_WITH_TRANSFORMED_MASK_AND_TARGET_MASK_CCCN888 = {
  * the Frontend API
  */
 
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_cccn888_fill_colour_with_transformed_mask_target_mask_and_opacity_prepare(
                                         arm_2d_op_fill_cl_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptMask,

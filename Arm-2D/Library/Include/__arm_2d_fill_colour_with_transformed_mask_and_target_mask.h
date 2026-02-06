@@ -431,7 +431,7 @@ typedef arm_2d_op_trans_msk_opa_t arm_2d_op_fill_cl_trans_msk_des_msk_opa_t;
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_gray8_fill_colour_with_transformed_mask_and_target_mask_prepare(
                                         arm_2d_op_fill_cl_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptMask,
@@ -457,7 +457,7 @@ arm_2d_err_t arm_2dp_gray8_fill_colour_with_transformed_mask_and_target_mask_pre
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_gray8_fill_colour_with_transformed_mask_target_mask_and_opacity_prepare(
                                         arm_2d_op_fill_cl_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptMask,
@@ -483,7 +483,7 @@ arm_2d_err_t arm_2dp_gray8_fill_colour_with_transformed_mask_target_mask_and_opa
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_rgb565_fill_colour_with_transformed_mask_and_target_mask_prepare(
                                         arm_2d_op_fill_cl_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptMask,
@@ -509,7 +509,7 @@ arm_2d_err_t arm_2dp_rgb565_fill_colour_with_transformed_mask_and_target_mask_pr
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_rgb565_fill_colour_with_transformed_mask_target_mask_and_opacity_prepare(
                                         arm_2d_op_fill_cl_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptMask,
@@ -535,7 +535,7 @@ arm_2d_err_t arm_2dp_rgb565_fill_colour_with_transformed_mask_target_mask_and_op
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_cccn888_fill_colour_with_transformed_mask_and_target_mask_prepare(
                                         arm_2d_op_fill_cl_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptMask,
@@ -561,7 +561,7 @@ arm_2d_err_t arm_2dp_cccn888_fill_colour_with_transformed_mask_and_target_mask_p
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_cccn888_fill_colour_with_transformed_mask_target_mask_and_opacity_prepare(
                                         arm_2d_op_fill_cl_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptMask,

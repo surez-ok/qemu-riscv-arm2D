@@ -65,7 +65,7 @@ const arm_2d_tile_t c_tileWhiteDotAlphaQuarter;
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-ARM_NONNULL(1)
+
 void __draw_round_corner_box( const arm_2d_tile_t *ptTarget, 
                             const arm_2d_region_t *ptRegion,
                             COLOUR_INT tColour,
@@ -202,7 +202,7 @@ void __draw_round_corner_box( const arm_2d_tile_t *ptTarget,
 
 
 
-ARM_NONNULL(1)
+
 void __draw_round_corner_image( const arm_2d_tile_t *ptSource,
                                 const arm_2d_tile_t *ptTarget, 
                                 const arm_2d_region_t *ptRegion,
@@ -382,7 +382,7 @@ void __draw_round_corner_image( const arm_2d_tile_t *ptSource,
     }
 }
 
-ARM_NONNULL(1)
+
 void __draw_round_corner_border(const arm_2d_tile_t *ptTarget,
                                 const arm_2d_region_t *ptRegion,
                                 COLOUR_INT tColour,
@@ -570,7 +570,7 @@ void __draw_round_corner_border(const arm_2d_tile_t *ptTarget,
 }
 
 
-ARM_NONNULL(1)
+
 void draw_glass_bar(const arm_2d_tile_t *ptTarget,
                     const arm_2d_region_t *ptRegion,
                     uint8_t chOpacity,

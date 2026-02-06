@@ -142,7 +142,7 @@ extern "C" {
 /*============================ IMPLEMENTATION ================================*/
 
 extern
-ARM_NONNULL(2,4)
+
 /*!
  *  \brief fill the target region with a specified colour and a horizontal line mask
  *  \param[in] ptOP the control block, NULL means using the default control block
@@ -161,7 +161,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_horizontal_line_mask(
 
 
 extern
-ARM_NONNULL(2,4)
+
 /*!
  *  \brief fill the target region with a specified colour, a horizontal line mask 
  *         and opacity
@@ -182,7 +182,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_horizontal_line_mask_and_opacity(
                                         uint8_t chOpacity);
 
 extern
-ARM_NONNULL(2,4)
+
 /*!
  *  \brief fill the target region with a specified colour and a horizontal line mask
  *  \param[in] ptOP the control block, NULL means using the default control block
@@ -201,7 +201,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_horizontal_line_mask(
 
 
 extern
-ARM_NONNULL(2,4)
+
 /*!
  *  \brief fill the target region with a specified colour, a horizontal line mask 
  *         and opacity
@@ -222,7 +222,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_horizontal_line_mask_and_opacity(
                                         uint8_t chOpacity);
 
 extern
-ARM_NONNULL(2,4)
+
 /*!
  *  \brief fill the target region with a specified colour and a horizontal line mask
  *  \param[in] ptOP the control block, NULL means using the default control block
@@ -241,7 +241,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_horizontal_line_mask(
 
 
 extern
-ARM_NONNULL(2,4)
+
 /*!
  *  \brief fill the target region with a specified colour, a horizontal line mask 
  *         and opacity

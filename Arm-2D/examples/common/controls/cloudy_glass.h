@@ -93,32 +93,32 @@ ARM_PRIVATE(
 /*============================ PROTOTYPES ====================================*/
 
 extern
-ARM_NONNULL(1)
+
 void cloudy_glass_init( cloudy_glass_t *ptThis,
                         cloudy_glass_cfg_t *ptCFG);
 extern
-ARM_NONNULL(1)
+
 void cloudy_glass_depose( cloudy_glass_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void cloudy_glass_on_load( cloudy_glass_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void cloudy_glass_on_frame_start( cloudy_glass_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void cloudy_glass_on_frame_complete( cloudy_glass_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void cloudy_glass_set_colour( cloudy_glass_t *ptThis, 
                                 COLOUR_INT tColour);
 
 extern
-ARM_NONNULL(1)
+
 void cloudy_glass_show(   cloudy_glass_t *ptThis,
                             const arm_2d_tile_t *ptTile, 
                             const arm_2d_region_t *ptRegion);

@@ -101,31 +101,31 @@ ARM_PRIVATE(
 /*============================ PROTOTYPES ====================================*/
 
 extern
-ARM_NONNULL(1)
+
 void image_box_init( image_box_t *ptThis,
                      image_box_cfg_t *ptCFG);
 extern
-ARM_NONNULL(1)
+
 void image_box_depose( image_box_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void image_box_on_load( image_box_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void image_box_on_frame_start( image_box_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void image_box_on_frame_complete( image_box_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 arm_2d_size_t image_box_get_target_region_size(image_box_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void image_box_show(image_box_t *ptThis,
                     const arm_2d_tile_t *ptTile, 
                     const arm_2d_region_t *ptRegion, 

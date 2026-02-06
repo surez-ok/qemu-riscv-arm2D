@@ -137,7 +137,7 @@ arm_2d_err_t __arm_qoi_reset_context(   arm_qoi_dec_t *ptThis,
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1,2)
+
 arm_2d_err_t arm_qoi_decoder_init(arm_qoi_dec_t *ptThis, arm_qoi_cfg_t *ptCFG)
 {
     assert(NULL != ptThis);
@@ -183,7 +183,7 @@ arm_2d_err_t arm_qoi_decoder_init(arm_qoi_dec_t *ptThis, arm_qoi_cfg_t *ptCFG)
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1,2)
+
 arm_qoi_dec_ctx_t *arm_qoi_dec_save_context(arm_qoi_dec_t *ptThis, 
                                             arm_qoi_dec_ctx_t *ptContextOut)
 {
@@ -199,7 +199,7 @@ arm_qoi_dec_ctx_t *arm_qoi_dec_save_context(arm_qoi_dec_t *ptThis,
 }
 
 
-ARM_NONNULL(1,2)
+
 arm_2d_err_t arm_qoi_dec_resume_context(arm_qoi_dec_t *ptThis, 
                                         arm_qoi_dec_ctx_t *ptContextOut)
 {
@@ -237,7 +237,7 @@ arm_2d_err_t arm_qoi_dec_resume_context(arm_qoi_dec_t *ptThis,
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1,2) 
+
 __STATIC_INLINE
 size_t __arm_qoi_dec_io_read(arm_qoi_dec_t *ptThis, uint8_t *pchBuffer, size_t tSize)
 {
@@ -293,7 +293,7 @@ size_t __arm_qoi_dec_io_read(arm_qoi_dec_t *ptThis, uint8_t *pchBuffer, size_t t
 }
 
 
-ARM_NONNULL(1,2) 
+
 __STATIC_INLINE
 size_t __arm_qoi_dec_io_try_to_read_word(arm_qoi_dec_t *ptThis, uint8_t *pchBuffer)
 {
@@ -362,7 +362,7 @@ size_t __arm_qoi_dec_io_try_to_read_word(arm_qoi_dec_t *ptThis, uint8_t *pchBuff
 #endif
 }
 
-ARM_NONNULL(1,2) 
+
 __STATIC_INLINE
 bool __arm_qoi_dec_io_read_byte(arm_qoi_dec_t *ptThis, uint8_t *pchBuffer)
 {
@@ -411,7 +411,7 @@ bool __arm_qoi_dec_io_read_byte(arm_qoi_dec_t *ptThis, uint8_t *pchBuffer)
 }
 
 
-ARM_NONNULL(1,2) 
+
 __STATIC_INLINE
 bool __arm_qoi_read_data(arm_qoi_dec_t *ptThis, uint8_t *pchBuffer, size_t tSize)
 {
@@ -434,7 +434,7 @@ bool __arm_qoi_read_data(arm_qoi_dec_t *ptThis, uint8_t *pchBuffer, size_t tSize
     return true;
 }
 
-ARM_NONNULL(1,2) 
+
 __STATIC_INLINE
 bool __arm_qoi_read_word(arm_qoi_dec_t *ptThis, uint32_t *pwBuffer)
 {
@@ -456,7 +456,7 @@ bool __arm_qoi_read_word(arm_qoi_dec_t *ptThis, uint32_t *pwBuffer)
 }
 
 __STATIC_INLINE
-ARM_NONNULL(1) 
+
 bool __arm_qoi_get_next_pixel(arm_qoi_dec_t *ptThis, __arm_qoi_pixel_t *ptPixel)
 {
     //assert(NULL != ptThis);
@@ -569,7 +569,7 @@ void __arm_qoi_decode_report_grid(  arm_qoi_dec_t *ptThis,
     }
 }
 
-ARM_NONNULL(1)
+
 static
 arm_2d_err_t __arm_qoi_decode_stride_rgb565(arm_qoi_dec_t *ptThis, 
                                             uint16_t *phwTarget,
@@ -627,7 +627,7 @@ arm_2d_err_t __arm_qoi_decode_stride_rgb565(arm_qoi_dec_t *ptThis,
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1)
+
 static
 arm_2d_err_t __arm_qoi_decode_stride_gray8(arm_qoi_dec_t *ptThis, 
                                             uint8_t *pchTarget,
@@ -678,7 +678,7 @@ arm_2d_err_t __arm_qoi_decode_stride_gray8(arm_qoi_dec_t *ptThis,
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1)
+
 static
 arm_2d_err_t __arm_qoi_decode_stride_gray8_with_background(arm_qoi_dec_t *ptThis, 
                                             uint8_t *pchTarget,
@@ -747,7 +747,7 @@ arm_2d_err_t __arm_qoi_decode_stride_gray8_with_background(arm_qoi_dec_t *ptThis
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1)
+
 static
 arm_2d_err_t __arm_qoi_decode_stride_channel(   arm_qoi_dec_t *ptThis, 
                                                 uint8_t *pchTarget,
@@ -794,7 +794,7 @@ arm_2d_err_t __arm_qoi_decode_stride_channel(   arm_qoi_dec_t *ptThis,
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1)
+
 static
 arm_2d_err_t __arm_qoi_decode_stride_rgb565_with_background(
                                             arm_qoi_dec_t *ptThis, 
@@ -864,7 +864,7 @@ arm_2d_err_t __arm_qoi_decode_stride_rgb565_with_background(
 
 
 
-ARM_NONNULL(1)
+
 static
 arm_2d_err_t __arm_qoi_decode_stride_ccca8888(  arm_qoi_dec_t *ptThis, 
                                                 uint32_t *pwTarget,
@@ -908,7 +908,7 @@ arm_2d_err_t __arm_qoi_decode_stride_ccca8888(  arm_qoi_dec_t *ptThis,
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1)
+
 static
 arm_2d_err_t __arm_qoi_decode_stride_cccn888_with_background(
                                             arm_qoi_dec_t *ptThis, 
@@ -995,7 +995,7 @@ arm_2d_location_t *__arm_qoi_decoder_get_current_location(  arm_qoi_dec_t *ptThi
     return __arm_qoi_decoder_get_context_location(ptThis, this.ptWorking, ptLocationOut);
 }
 
-ARM_NONNULL(1,3)
+
 arm_2d_location_t *arm_qoi_decoder_get_context_location(arm_qoi_dec_t *ptThis, 
                                                         arm_qoi_dec_ctx_t *ptContext,
                                                         arm_2d_location_t *ptLocationOut)
@@ -1014,7 +1014,7 @@ arm_2d_location_t *arm_qoi_decoder_get_context_location(arm_qoi_dec_t *ptThis,
     return __arm_qoi_decoder_get_context_location(ptThis, ptContext, ptLocationOut);
 }
 
-ARM_NONNULL(1)
+
 size_t arm_qoi_decoder_get_context_pixel_number(arm_qoi_dec_ctx_t *ptContext)
 {
     assert(NULL != ptContext);
@@ -1022,7 +1022,7 @@ size_t arm_qoi_decoder_get_context_pixel_number(arm_qoi_dec_ctx_t *ptContext)
     return ptContext->tPixelDecoded;
 }
 
-ARM_NONNULL(1)
+
 bool arm_qoi_decoder_is_pre_blend_with_background(arm_qoi_dec_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -1030,14 +1030,14 @@ bool arm_qoi_decoder_is_pre_blend_with_background(arm_qoi_dec_t *ptThis)
     return this.tCFG.bBlendWithBG;
 }
 
-ARM_NONNULL(1)
+
 arm_qoi_dec_ctx_t * arm_qoi_decoder_get_current_context(arm_qoi_dec_t *ptThis)
 {
     assert(NULL != ptThis);
     return this.ptWorking;
 }
 
-ARM_NONNULL(1,2)
+
 arm_2d_err_t arm_qoi_decode(arm_qoi_dec_t *ptThis,
                             void *pTarget,
                             arm_2d_region_t *ptTargetRegion,

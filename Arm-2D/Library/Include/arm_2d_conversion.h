@@ -156,7 +156,7 @@ typedef union {
  * \param[in] wColour the target brga888 colour
  * \param[in] ptRGB a __arm_2d_color_fast_rgb_t object
  */
-ARM_NONNULL(2)
+
 __STATIC_INLINE void __arm_2d_gray8_unpack( uint8_t chColor,
                                             __arm_2d_color_fast_rgb_t * ptRGB)
 {
@@ -173,7 +173,7 @@ __STATIC_INLINE void __arm_2d_gray8_unpack( uint8_t chColor,
  * \param[in] hwColour the target rgb565 colour
  * \param[in] ptRGB a __arm_2d_color_fast_rgb_t object
  */
-ARM_NONNULL(2)
+
 __STATIC_INLINE void __arm_2d_rgb565_unpack(uint16_t hwColor,
                                             __arm_2d_color_fast_rgb_t * ptRGB)
 {
@@ -189,7 +189,7 @@ __STATIC_INLINE void __arm_2d_rgb565_unpack(uint16_t hwColor,
     ptRGB->A = 0xFF;
 }
 
-ARM_NONNULL(2)
+
 __STATIC_INLINE void __arm_2d_rgb565_unpack_comp(uint16_t hwColor,
                                             __arm_2d_color_fast_rgb_t * ptRGB)
 {
@@ -216,7 +216,7 @@ __STATIC_INLINE void __arm_2d_rgb565_unpack_comp(uint16_t hwColor,
  * \param[in] wColour the target brga888 colour
  * \param[in] ptRGB a __arm_2d_color_fast_rgb_t object
  */
-ARM_NONNULL(2)
+
 __STATIC_INLINE void __arm_2d_ccca8888_unpack( uint32_t wColor,
                                             __arm_2d_color_fast_rgb_t * ptRGB)
 {
@@ -236,7 +236,7 @@ __STATIC_INLINE void __arm_2d_ccca8888_unpack( uint32_t wColor,
  * \param[in] ptRGB the target __arm_2d_color_fast_rgb_t object
  * \return uint8_t a gray8 colour
  */
-ARM_NONNULL(1)
+
 __STATIC_INLINE uint8_t __arm_2d_gray8_pack(__arm_2d_color_fast_rgb_t * ptRGB)
 {
     assert(NULL != ptRGB);
@@ -253,7 +253,7 @@ __STATIC_INLINE uint8_t __arm_2d_gray8_pack(__arm_2d_color_fast_rgb_t * ptRGB)
  * \param[in] ptRGB the target __arm_2d_color_fast_rgb_t object
  * \return uint16_t a rgb565 colour
  */
-ARM_NONNULL(1)
+
 __STATIC_INLINE uint16_t __arm_2d_rgb565_pack(__arm_2d_color_fast_rgb_t * ptRGB)
 {
     assert(NULL != ptRGB);
@@ -272,7 +272,7 @@ __STATIC_INLINE uint16_t __arm_2d_rgb565_pack(__arm_2d_color_fast_rgb_t * ptRGB)
  * \return uint32_t a cccn888 colour
  * \note the alpha channel will be kept in the output value
  */
-ARM_NONNULL(1)
+
 __STATIC_INLINE uint32_t __arm_2d_ccca8888_pack(__arm_2d_color_fast_rgb_t * ptRGB)
 {
     assert(NULL != ptRGB);
@@ -299,7 +299,7 @@ __STATIC_INLINE uint32_t __arm_2d_ccca8888_pack(__arm_2d_color_fast_rgb_t * ptRG
  * \return arm_fsm_rt_t the operation result
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_convert_colour_to_gray8(   arm_2d_op_cl_convt_t *ptOP,
                                                 const arm_2d_tile_t *ptSource,
                                                 const arm_2d_tile_t *ptTarget);
@@ -314,7 +314,7 @@ arm_fsm_rt_t arm_2dp_convert_colour_to_gray8(   arm_2d_op_cl_convt_t *ptOP,
  * \return arm_fsm_rt_t the operation result
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_tile_copy_to_gray8(arm_2d_op_cl_convt_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
                                         const arm_2d_tile_t *ptTarget,
@@ -328,7 +328,7 @@ arm_fsm_rt_t arm_2dp_tile_copy_to_gray8(arm_2d_op_cl_convt_t *ptOP,
  * \return arm_fsm_rt_t the operation result
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_convert_colour_to_rgb565(  arm_2d_op_cl_convt_t *ptOP,
                                                 const arm_2d_tile_t *ptSource,
                                                 const arm_2d_tile_t *ptTarget);
@@ -343,7 +343,7 @@ arm_fsm_rt_t arm_2dp_convert_colour_to_rgb565(  arm_2d_op_cl_convt_t *ptOP,
  * \return arm_fsm_rt_t the operation result
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_tile_copy_to_rgb565(   arm_2d_op_cl_convt_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
                                             const arm_2d_tile_t *ptTarget,
@@ -357,7 +357,7 @@ arm_fsm_rt_t arm_2dp_tile_copy_to_rgb565(   arm_2d_op_cl_convt_t *ptOP,
  * \return arm_fsm_rt_t the operation result
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_convert_colour_to_cccn888( arm_2d_op_cl_convt_t *ptOP,
                                                 const arm_2d_tile_t *ptSource,
                                                 const arm_2d_tile_t *ptTarget);
@@ -372,7 +372,7 @@ arm_fsm_rt_t arm_2dp_convert_colour_to_cccn888( arm_2d_op_cl_convt_t *ptOP,
  * \return arm_fsm_rt_t the operation result
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_tile_copy_to_cccn888(  arm_2d_op_cl_convt_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
                                             const arm_2d_tile_t *ptTarget,

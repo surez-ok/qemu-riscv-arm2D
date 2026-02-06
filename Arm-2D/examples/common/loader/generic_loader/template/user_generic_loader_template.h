@@ -94,23 +94,23 @@ ARM_PRIVATE(
 /*============================ PROTOTYPES ====================================*/
 
 extern
-ARM_NONNULL(1, 2)
+
 arm_2d_err_t <name>_init(<name>_t *ptThis,
                                 <name>_cfg_t *ptCFG);
 extern
-ARM_NONNULL(1)
+
 void <name>_depose( <name>_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void <name>_on_load( <name>_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void <name>_on_frame_start( <name>_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void <name>_on_frame_complete( <name>_t *ptThis);
 
 

@@ -105,7 +105,7 @@
             ___MCKM_API_FUNC(__NAME, __API_MCKM_COLOUR, __API_MCKM_MIRROR_TYPE)
 
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t __MCKM_API_FUNC(tile_copy_with_colour_keying)( __API_MCKM_OP_TYPE *ptOP,
                                         const arm_2d_tile_t *ptSource,
                                         const arm_2d_tile_t *ptTarget,

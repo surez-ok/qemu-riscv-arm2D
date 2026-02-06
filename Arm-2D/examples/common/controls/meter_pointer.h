@@ -109,47 +109,47 @@ ARM_PRIVATE(
 /*============================ PROTOTYPES ====================================*/
 
 extern
-ARM_NONNULL(1)
+
 arm_2d_err_t meter_pointer_init(meter_pointer_t *ptThis,
                                 meter_pointer_cfg_t *ptCFG);
 extern
-ARM_NONNULL(1)
+
 void meter_pointer_depose( meter_pointer_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void meter_pointer_on_load( meter_pointer_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 bool meter_pointer_on_frame_start(  meter_pointer_t *ptThis, 
                                     int32_t nTargetValue, 
                                     float fScale);
 
 extern
-ARM_NONNULL(1)
+
 bool meter_pointer_on_frame_start_xy(  meter_pointer_t *ptThis, 
                                     int32_t nTargetValue,
                                     float fScaleX,
                                     float fScaleY);
 extern
-ARM_NONNULL(1)
+
 bool meter_pointer_on_frame_start_f32(  meter_pointer_t *ptThis, 
                                         float fTargetValue,
                                         float fScale);
 
 extern
-ARM_NONNULL(1)
+
 bool meter_pointer_on_frame_start_xy_f32(   meter_pointer_t *ptThis, 
                                             float fTargetValue,
                                             float fScaleX,
                                             float fScaleY);
 extern
-ARM_NONNULL(1)
+
 void meter_pointer_on_frame_complete( meter_pointer_t *ptThis);
 
 extern
-ARM_NONNULL(1, 2)
+
 void meter_pointer_show_with_normal_pivot(  meter_pointer_t *ptThis,
                                             const arm_2d_tile_t *ptTile,
                                             const arm_2d_region_t *ptRegion,
@@ -157,7 +157,7 @@ void meter_pointer_show_with_normal_pivot(  meter_pointer_t *ptThis,
                                             uint8_t chOpacity);
 
 extern
-ARM_NONNULL(1, 2)
+
 void meter_pointer_show_with_fp_pivot(  meter_pointer_t *ptThis,
                                         const arm_2d_tile_t *ptTile,
                                         const arm_2d_region_t *ptRegion,
@@ -165,24 +165,24 @@ void meter_pointer_show_with_fp_pivot(  meter_pointer_t *ptThis,
                                         uint8_t chOpacity);
 
 extern
-ARM_NONNULL(1)
+
 void meter_pointer_set_colour(  meter_pointer_t *ptThis, 
                                 COLOUR_INT tColour);
 
 extern
-ARM_NONNULL(1)
+
 int32_t meter_pointer_get_current_value(meter_pointer_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 int32_t meter_pointer_set_current_value(meter_pointer_t *ptThis, int32_t nValue);
 
 extern
-ARM_NONNULL(1)
+
 float meter_pointer_get_current_value_f32(meter_pointer_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 float meter_pointer_set_current_value_f32(meter_pointer_t *ptThis, float fValue);
 
 #if defined(__clang__)

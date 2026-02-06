@@ -78,7 +78,7 @@ void __draw_bubble_handler( void *pObj,
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-ARM_NONNULL(1,2)
+
 void cloudy_glass_init( cloudy_glass_t *ptThis,
                           cloudy_glass_cfg_t *ptCFG)
 {
@@ -159,7 +159,7 @@ void __draw_bubble_handler( void *pObj,
                                     chOpacity);
 }
 
-ARM_NONNULL(1)
+
 void cloudy_glass_depose( cloudy_glass_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -177,7 +177,7 @@ void cloudy_glass_depose( cloudy_glass_t *ptThis)
     }
 }
 
-ARM_NONNULL(1)
+
 void cloudy_glass_on_load( cloudy_glass_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -189,14 +189,14 @@ void cloudy_glass_on_load( cloudy_glass_t *ptThis)
     }
 }
 
-ARM_NONNULL(1)
+
 void cloudy_glass_on_frame_start( cloudy_glass_t *ptThis)
 {
     assert(NULL != ptThis);
     
 }
 
-ARM_NONNULL(1)
+
 void cloudy_glass_set_colour( cloudy_glass_t *ptThis, 
                                 COLOUR_INT tColour)
 {
@@ -204,7 +204,7 @@ void cloudy_glass_set_colour( cloudy_glass_t *ptThis,
     this.tCFG.tColour = tColour;
 }
 
-ARM_NONNULL(1)
+
 void cloudy_glass_on_frame_complete( cloudy_glass_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -215,7 +215,7 @@ void cloudy_glass_on_frame_complete( cloudy_glass_t *ptThis)
     
 }
 
-ARM_NONNULL(1)
+
 void cloudy_glass_show( cloudy_glass_t *ptThis,
                         const arm_2d_tile_t *ptTile, 
                         const arm_2d_region_t *ptRegion)

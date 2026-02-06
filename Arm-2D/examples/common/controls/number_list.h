@@ -126,42 +126,42 @@ struct {
 /*============================ PROTOTYPES ====================================*/
 
 extern
-ARM_NONNULL(1,2)
+
 arm_2d_err_t number_list_init(  number_list_t *ptThis, 
                                 number_list_cfg_t *ptCFG);
 
 extern
-ARM_NONNULL(1)
+
 void number_list_depose(number_list_t *ptThis);
 
 extern
-ARM_NONNULL(1,2)
+
 arm_fsm_rt_t number_list_show(  number_list_t *ptThis,
                                 const arm_2d_tile_t *ptTile, 
                                 const arm_2d_region_t *ptRegion, 
                                 bool bIsNewFrame);
 
 extern
-ARM_NONNULL(1)
+
 void number_list_move_selection( number_list_t *ptThis,
                                         int16_t iSteps,
                                         int32_t nFinishInMs);
 
 extern 
-ARM_NONNULL(1)
+
 void number_list_on_frame_start(number_list_t *ptThis);
 
 
 extern
-ARM_NONNULL(1)
+
 uint16_t number_list_get_selected_item_id(number_list_t *ptThis);
 
 extern 
-ARM_NONNULL(1)
+
 int32_t number_list_get_item_number(number_list_t *ptThis, uint_fast16_t hwItemID);
 
 extern
-ARM_NONNULL(1)
+
 uint16_t number_list_get_list_item_count(number_list_t *ptThis);
 
 #if defined(__clang__)

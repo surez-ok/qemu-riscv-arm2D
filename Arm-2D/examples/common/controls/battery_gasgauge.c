@@ -100,14 +100,14 @@ const arm_2d_tile_t c_tileLightingA4Mask;
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-ARM_NONNULL(1)
+
 void battery_gasgauge_nixie_tube_init(battery_nixie_tube_t *ptThis)
 {
     assert(NULL != ptThis);
     memset(ptThis, 0, sizeof(battery_nixie_tube_t));
 }
 
-ARM_NONNULL(1)
+
 void battery_gasgauge_nixie_tube_show(  battery_nixie_tube_t *ptThis,
                                         const arm_2d_tile_t *ptTile,
                                         const arm_2d_region_t *ptRegion,
@@ -291,7 +291,7 @@ void battery_gasgauge_nixie_tube_show(  battery_nixie_tube_t *ptThis,
 
 
 
-ARM_NONNULL(1)
+
 void battery_gasgauge_liquid_init(battery_liquid_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -299,7 +299,7 @@ void battery_gasgauge_liquid_init(battery_liquid_t *ptThis)
     this.iWaveOffset = 0;
 }
 
-ARM_NONNULL(1)
+
 void draw_liquid_wave(  const arm_2d_tile_t *ptTile,
                         const arm_2d_region_t *ptRegion,
                         uint16_t hwGasgauge,
@@ -393,7 +393,7 @@ void draw_liquid_wave(  const arm_2d_tile_t *ptTile,
     } 
 }
 
-ARM_NONNULL(1)
+
 void battery_gasgauge_liquid_show(  battery_liquid_t *ptThis,
                                     const arm_2d_tile_t *ptTile,
                                     const arm_2d_region_t *ptRegion,

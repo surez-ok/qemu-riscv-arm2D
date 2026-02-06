@@ -103,31 +103,31 @@ ARM_PRIVATE(
 /*============================ PROTOTYPES ====================================*/
 
 extern
-ARM_NONNULL(1,2)
+
 void list_view_init(list_view_t *ptThis, 
                     list_view_cfg_t *ptCFG);
 
 
 
 extern
-ARM_NONNULL(1,2)
+
 arm_fsm_rt_t list_view_show(list_view_t *ptThis,
                             const arm_2d_tile_t *ptTile, 
                             const arm_2d_region_t *ptRegion, 
                             bool bIsNewFrame);
 
 extern
-ARM_NONNULL(1)
+
 void list_view_move_selection(  list_view_t *ptThis,
                                 int16_t iSteps,
                                 int32_t nFinishInMs);
 
 extern
-ARM_NONNULL(1)
+
 arm_2d_list_item_t * list_view_get_selected_item(list_view_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 uint16_t list_view_get_selected_item_id(list_view_t *ptThis);
 
 #if defined(__clang__)

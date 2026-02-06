@@ -580,7 +580,7 @@ void *disp_adapter0_3fb_get_flush_pointer(void);
 
 #if __DISP0_CFG_USE_CONSOLE__
 extern
-ARM_NONNULL(1)
+
 int disp_adapter0_printf(const char *format, ...);
 
 extern

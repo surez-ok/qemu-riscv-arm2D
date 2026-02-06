@@ -61,7 +61,7 @@
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-ARM_NONNULL(1,2)
+
 static
 arm_2d_err_t __arm_freetype_loader_allocate_memory_for_a8_mask( 
                                                 arm_freetype_loader_t *ptThis,
@@ -185,7 +185,7 @@ IMPL_FONT_GET_CHAR_DESCRIPTOR(__freetype_loader_get_char_descriptor)
     return ptDescriptor;
 }
 
-ARM_NONNULL(1,2)
+
 arm_2d_font_t *arm_freetype_loader_file_io_init(arm_freetype_loader_t *ptThis,
                                                 const char *pchPath,
                                                 int16_t iIndex,
@@ -281,7 +281,7 @@ void arm_freetype_loader_depose(arm_freetype_loader_t *ptThis)
     memset(ptThis, 0, sizeof(arm_freetype_loader_t));
 }
 
-ARM_NONNULL(1)
+
 arm_2d_err_t arm_freetype_get_error(arm_freetype_loader_t *ptThis)
 {
     if (NULL == ptThis) {

@@ -87,7 +87,7 @@ IMPL_PFB_ON_DRAW(__arm_2d_text_tracking_list_draw_background);
 #endif
 
 
-ARM_NONNULL(1,2,3)
+
 arm_2d_err_t __text_tracking_list_init(  
                         text_tracking_list_t *ptThis, 
                         text_tracking_list_cfg_t *ptCFG,
@@ -198,7 +198,7 @@ IMPL_PFB_ON_DRAW(__arm_2d_text_tracking_list_draw_background)
     return arm_fsm_rt_cpl;
 }
 
-ARM_NONNULL(1)
+
 void text_tracking_list_depose(text_tracking_list_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -207,7 +207,7 @@ void text_tracking_list_depose(text_tracking_list_t *ptThis)
 }
 
 
-ARM_NONNULL(1)
+
 void text_tracking_list_on_frame_start(text_tracking_list_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -216,7 +216,7 @@ void text_tracking_list_on_frame_start(text_tracking_list_t *ptThis)
     text_list_on_frame_start(&this.use_as__text_list_t);
 }
 
-ARM_NONNULL(1,2)
+
 arm_fsm_rt_t text_tracking_list_show(  text_tracking_list_t *ptThis,
                                 const arm_2d_tile_t *ptTile, 
                                 const arm_2d_region_t *ptRegion, 
@@ -232,7 +232,7 @@ arm_fsm_rt_t text_tracking_list_show(  text_tracking_list_t *ptThis,
 }
 
 
-ARM_NONNULL(1)
+
 void text_tracking_list_move_selection( text_tracking_list_t *ptThis,
                                 int16_t iSteps,
                                 int32_t nFinishInMs)
@@ -242,33 +242,33 @@ void text_tracking_list_move_selection( text_tracking_list_t *ptThis,
                                 nFinishInMs);
 }
 
-ARM_NONNULL(1)
+
 uint16_t text_tracking_list_get_selected_item_id(text_tracking_list_t *ptThis)
 {
     return text_list_get_selected_item_id(&this.use_as__text_list_t);
 }
 
 
-ARM_NONNULL(1)
+
 __disp_string_t text_tracking_list_get_item_string(text_tracking_list_t *ptThis, uint_fast16_t hwItemID)
 {
     return text_list_get_item_string(&this.use_as__text_list_t, hwItemID);
 }
 
-ARM_NONNULL(1)
+
 uint16_t text_tracking_list_get_list_item_count(text_tracking_list_t *ptThis)
 {
     return text_list_get_list_item_count(&this.use_as__text_list_t);
 }
 
-ARM_NONNULL(1)
+
 void text_tracking_list_request_redraw_list(text_tracking_list_t *ptThis)
 {
     assert(NULL != ptThis);
     text_list_request_redraw_list(&this.use_as__text_list_t);
 }
 
-ARM_NONNULL(1)
+
 void text_tracking_list_request_redraw_selected_item(text_tracking_list_t *ptThis)
 {
     assert(NULL != ptThis);

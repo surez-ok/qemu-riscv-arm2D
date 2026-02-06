@@ -876,7 +876,7 @@ void disp_adapter%Instance%_navigator_init(void)
 #define __va_list    va_list
 #endif
 
-ARM_NONNULL(1)
+
 int disp_adapter%Instance%_printf(const char *format, ...)
 {
     int real_size, n;

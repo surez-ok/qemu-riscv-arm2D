@@ -113,7 +113,7 @@ ARM_2D_CONTROL_ENUMERATION_POLICY_BOTTOM_UP_TRAVERSAL = {
 };
 /*============================ IMPLEMENTATION ================================*/
 
-ARM_NONNULL(1,2)
+
 arm_2d_region_t *arm_2d_helper_control_get_absolute_region(arm_2d_control_node_t *ptNode,
                                                            arm_2d_region_t *ptOutRegion,
                                                            bool bClip)
@@ -154,7 +154,7 @@ arm_2d_region_t *arm_2d_helper_control_get_absolute_region(arm_2d_control_node_t
 }
 
 __WEAK
-ARM_NONNULL(1,2)
+
 bool __arm_2d_helper_control_user_whether_ignore_node(  arm_2d_control_node_t *ptRoot, 
                                                         arm_2d_control_node_t *ptNode, 
                                                         arm_2d_location_t tLocation)
@@ -166,7 +166,7 @@ bool __arm_2d_helper_control_user_whether_ignore_node(  arm_2d_control_node_t *p
     return false;
 }
 
-ARM_NONNULL(1)
+
 arm_2d_control_node_t *arm_2d_helper_control_find_node_with_location(
                                                 arm_2d_control_node_t *ptRoot, 
                                                 arm_2d_location_t tLocation)
@@ -240,7 +240,7 @@ arm_2d_control_node_t *arm_2d_helper_control_find_node_with_location(
 }
 
 
-ARM_NONNULL(1,2)
+
 __WEAK
 arm_2d_err_t arm_2d_helper_control_enum_init(
                             arm_2d_control_enumerator_t *ptThis,
@@ -264,7 +264,7 @@ arm_2d_err_t arm_2d_helper_control_enum_init(
                             ));
 }
 
-ARM_NONNULL(1)
+
 __WEAK
 arm_2d_control_node_t *arm_2d_helper_control_enum_get_next_node(
                                             arm_2d_control_enumerator_t *ptThis)
@@ -278,7 +278,7 @@ arm_2d_control_node_t *arm_2d_helper_control_enum_get_next_node(
                             ));
 }
 
-ARM_NONNULL(1)
+
 __WEAK
 arm_2d_err_t arm_2d_helper_control_enum_depose(
                                             arm_2d_control_enumerator_t *ptThis)

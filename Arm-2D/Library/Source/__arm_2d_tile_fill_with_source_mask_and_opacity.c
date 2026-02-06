@@ -529,7 +529,7 @@ void __arm_2d_impl_ccca8888_tile_fill_to_gray8_with_src_chn_mask(
 }
 
 
-ARM_NONNULL(2,3,4)
+
 arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_src_mask_and_opacity_only(
                                         arm_2d_op_src_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -1194,7 +1194,7 @@ void __arm_2d_impl_ccca8888_tile_fill_to_rgb565_with_src_chn_mask(
 }
 
 
-ARM_NONNULL(2,3,4)
+
 arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_src_mask_and_opacity_only(
                                         arm_2d_op_src_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -1859,7 +1859,7 @@ void __arm_2d_impl_ccca8888_tile_fill_to_cccn888_with_src_chn_mask(
 }
 
 
-ARM_NONNULL(2,3,4)
+
 arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_src_mask_and_opacity_only(
                                         arm_2d_op_src_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptSource,

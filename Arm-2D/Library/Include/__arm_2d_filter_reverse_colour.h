@@ -80,7 +80,7 @@ extern "C" {
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 extern
-ARM_NONNULL(2)
+
 /*!
  *  \brief reverse the colour of the target region for gray8
  *  \param[in] ptOP the control block, NULL means using the default control block
@@ -95,7 +95,7 @@ arm_fsm_rt_t arm_2dp_gray8_filter_reverse_colour(
                                             const arm_2d_tile_t *ptTarget,
                                             const arm_2d_region_t *ptRegion);
 extern
-ARM_NONNULL(2)
+
 /*!
  *  \brief reverse the colour of the target region for rgb565
  *  \param[in] ptOP the control block, NULL means using the default control block
@@ -110,7 +110,7 @@ arm_fsm_rt_t arm_2dp_rgb565_filter_reverse_colour(
                                             const arm_2d_tile_t *ptTarget,
                                             const arm_2d_region_t *ptRegion);
 extern
-ARM_NONNULL(2)
+
 /*!
  *  \brief reverse the colour of the target region for cccn888
  *  \param[in] ptOP the control block, NULL means using the default control block

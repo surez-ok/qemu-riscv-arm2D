@@ -196,7 +196,7 @@ const __arm_2d_op_info_t ARM_2D_OP_FILL_COLOUR_WITH_MASKS_AND_{{mirror_name | up
 };
 {%- endif %}
 
-ARM_NONNULL(2,4,5)
+
 {%- if mirror_name == 'ONLY' %}
 arm_fsm_rt_t arm_2dp_{{colour_name | lower}}_fill_colour_with_masks{{has_opacity}}_only(
 {%- else %}

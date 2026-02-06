@@ -206,7 +206,7 @@ int64_t arm_2d_helper_convert_ms_to_ticks(uint32_t wMS)
 }
 
 
-ARM_NONNULL(2)
+
 bool __arm_2d_helper_is_time_out(int64_t lPeriod, int64_t *plTimestamp)
 {
     assert(NULL != plTimestamp);
@@ -229,7 +229,7 @@ bool __arm_2d_helper_is_time_out(int64_t lPeriod, int64_t *plTimestamp)
     return false;
 }
 
-ARM_NONNULL(1)
+
 int64_t __arm_2d_helper_time_elapsed(int64_t *plTimestamp)
 {
     if (NULL == plTimestamp) {
@@ -238,7 +238,7 @@ int64_t __arm_2d_helper_time_elapsed(int64_t *plTimestamp)
     return arm_2d_helper_get_system_timestamp() - *plTimestamp;
 }
 
-ARM_NONNULL(4,5)
+
 bool __arm_2d_helper_time_liner_slider( int32_t nFrom, 
                                         int32_t nTo, 
                                         int64_t lPeriod,
@@ -285,7 +285,7 @@ bool __arm_2d_helper_time_liner_slider( int32_t nFrom,
 }
 
 
-ARM_NONNULL(4,5)
+
 bool __arm_2d_helper_time_liner_slider_i64( int64_t lFrom, 
                                             int64_t lTo, 
                                             int64_t lPeriod,
@@ -332,7 +332,7 @@ bool __arm_2d_helper_time_liner_slider_i64( int64_t lFrom,
 }
 
 
-ARM_NONNULL(5,6)
+
 bool __arm_2d_helper_time_cos_slider(   int32_t nFrom, 
                                         int32_t nTo, 
                                         int64_t lPeriod,
@@ -434,7 +434,7 @@ uint32_t __arm_2d_helper_colour_slider( uint32_t wFrom,
  * \retval true the slider has finished the whole stroke
  * \retval false the slider hasn't reach the target end
  */
-ARM_NONNULL(4,5)
+
 bool __arm_2d_helper_time_half_cos_slider(  int32_t nFrom, 
                                             int32_t nTo, 
                                             int64_t lPeriod,
@@ -484,7 +484,7 @@ bool __arm_2d_helper_time_half_cos_slider(  int32_t nFrom,
 }
 
 
-ARM_NONNULL(1,2)
+
 arm_2d_helper_pi_slider_t *arm_2d_helper_pi_slider_init(  
                                     arm_2d_helper_pi_slider_t *ptThis, 
                                     arm_2d_helper_pi_slider_cfg_t *ptCFG, 
@@ -514,7 +514,7 @@ arm_2d_helper_pi_slider_t *arm_2d_helper_pi_slider_init(
     return ptThis;
 }
 
-ARM_NONNULL( 1, 3 )
+
 bool arm_2d_helper_pi_slider(arm_2d_helper_pi_slider_t *ptThis,
                              int16_t iTargetPosition,
                              int16_t *piResult)
@@ -569,7 +569,7 @@ bool arm_2d_helper_pi_slider(arm_2d_helper_pi_slider_t *ptThis,
     return bResult;
 }
 
-ARM_NONNULL(1)
+
 void arm_2d_helper_pi_slider_set_current_f32(arm_2d_helper_pi_slider_t *ptThis,
                                             float fCurrent)
 {
@@ -580,7 +580,7 @@ void arm_2d_helper_pi_slider_set_current_f32(arm_2d_helper_pi_slider_t *ptThis,
     this.q16OP = 0;
 }
 
-ARM_NONNULL(1)
+
 void arm_2d_helper_pi_slider_set_current(arm_2d_helper_pi_slider_t *ptThis,
                                          int16_t iCurrent)
 {
@@ -591,7 +591,7 @@ void arm_2d_helper_pi_slider_set_current(arm_2d_helper_pi_slider_t *ptThis,
     this.q16OP = 0;
 }
 
-ARM_NONNULL( 1, 3 )
+
 bool arm_2d_helper_pi_slider_f32(arm_2d_helper_pi_slider_t *ptThis,
                                  float fTargetPosition,
                                  float *pfResult)
@@ -723,7 +723,7 @@ void arm_2d_helper_draw_box( const arm_2d_tile_t *ptTarget,
     ARM_2D_OP_WAIT_ASYNC();
 }
 
-ARM_NONNULL(1)
+
 bool arm_2d_helper_film_next_frame(arm_2d_helper_film_t *ptThis)
 {
     bool bReachTheEnd = false;
@@ -747,7 +747,7 @@ bool arm_2d_helper_film_next_frame(arm_2d_helper_film_t *ptThis)
     return bReachTheEnd;
 }
 
-ARM_NONNULL(1)
+
 void arm_2d_helper_film_reset(arm_2d_helper_film_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -759,7 +759,7 @@ void arm_2d_helper_film_reset(arm_2d_helper_film_t *ptThis)
 }
 
 
-ARM_NONNULL(1)
+
 void arm_2d_helper_film_set_frame(arm_2d_helper_film_t *ptThis, int32_t nIndex)
 {
     assert(NULL != ptThis);
@@ -778,7 +778,7 @@ void arm_2d_helper_film_set_frame(arm_2d_helper_film_t *ptThis, int32_t nIndex)
 }
 
 #if __ARM_2D_HELPER_CFG_LAYOUT_DEBUG_MODE__
-ARM_NONNULL(1)
+
 void __arm_2d_helper_layout_debug_print_label(const arm_2d_tile_t *ptTile, 
                                               arm_2d_region_t *ptRegion,
                                               const char *pchString)
@@ -945,7 +945,7 @@ void arm_2d_helper_backend_task(void)
  * FIFO Helper Service                                                        *
  *----------------------------------------------------------------------------*/
 
-ARM_NONNULL(1,2)
+
 bool arm_2d_byte_fifo_init( arm_2d_byte_fifo_t *ptThis, 
                             void *pBuffer, 
                             uint16_t hwSize)
@@ -972,7 +972,7 @@ bool arm_2d_byte_fifo_init( arm_2d_byte_fifo_t *ptThis,
     return bResult;
 }
 
-ARM_NONNULL(1)
+
 void arm_2d_byte_fifo_drop_all( arm_2d_byte_fifo_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -989,7 +989,7 @@ void arm_2d_byte_fifo_drop_all( arm_2d_byte_fifo_t *ptThis)
 }
 
 
-ARM_NONNULL(1)
+
 bool arm_2d_byte_fifo_enqueue(arm_2d_byte_fifo_t *ptThis, uint8_t chChar)
 {
     assert(NULL != ptThis);
@@ -1022,7 +1022,7 @@ bool arm_2d_byte_fifo_enqueue(arm_2d_byte_fifo_t *ptThis, uint8_t chChar)
     return bResult;
 }
 
-ARM_NONNULL(1)
+
 void arm_2d_byte_fifo_squeeze(arm_2d_byte_fifo_t *ptThis, uint8_t chChar)
 {
     assert(NULL != ptThis);
@@ -1038,21 +1038,21 @@ void arm_2d_byte_fifo_squeeze(arm_2d_byte_fifo_t *ptThis, uint8_t chChar)
     } while(true);
 }
 
-ARM_NONNULL(1)
+
 uint16_t arm_2d_byte_fifo_get_item_count(arm_2d_byte_fifo_t *ptThis)
 {
     assert(NULL != ptThis);
     return this.tHead.hwDataAvailable;
 }
 
-ARM_NONNULL(1)
+
 uint16_t arm_2d_byte_fifo_get_capcity(arm_2d_byte_fifo_t *ptThis)
 {
     assert(NULL != ptThis);
     return this.hwSize;
 }
 
-ARM_NONNULL(1)
+
 bool arm_2d_byte_fifo_dequeue(arm_2d_byte_fifo_t *ptThis, uint8_t *pchChar)
 {
     assert(NULL != ptThis);
@@ -1093,7 +1093,7 @@ bool arm_2d_byte_fifo_dequeue(arm_2d_byte_fifo_t *ptThis, uint8_t *pchChar)
     return bResult;
 }
 
-ARM_NONNULL(1)
+
 int16_t arm_2d_byte_fifo_peek_seek( arm_2d_byte_fifo_t *ptThis,
                                     int16_t iOffset,
                                     int32_t whence)
@@ -1159,7 +1159,7 @@ label_exit:
     return iCurrentIndex;
 }
 
-ARM_NONNULL(1)
+
 bool arm_2d_byte_fifo_peek( arm_2d_byte_fifo_t *ptThis, 
                             uint8_t *pchChar, 
                             bool bMovePointer)
@@ -1202,7 +1202,7 @@ bool arm_2d_byte_fifo_peek( arm_2d_byte_fifo_t *ptThis,
 }
 
 
-ARM_NONNULL(1)
+
 size_t arm_2d_byte_fifo_peek_bytes( arm_2d_byte_fifo_t *ptThis, 
                                     uint8_t *pchChar,
                                     size_t tLength)
@@ -1243,7 +1243,7 @@ size_t arm_2d_byte_fifo_peek_bytes( arm_2d_byte_fifo_t *ptThis,
     return tActualRead;
 }
 
-ARM_NONNULL(1)
+
 void arm_2d_byte_fifo_get_all_peeked(arm_2d_byte_fifo_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -1252,7 +1252,7 @@ void arm_2d_byte_fifo_get_all_peeked(arm_2d_byte_fifo_t *ptThis)
     }
 }
 
-ARM_NONNULL(1)
+
 void arm_2d_byte_fifo_reset_peeked(arm_2d_byte_fifo_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -1304,7 +1304,7 @@ void arm_2d_helper_swap_rgb16(uint16_t *phwBuffer, uint32_t wCount)
 }
 
 
-ARM_NONNULL(1)
+
 void arm_2d_helper_fill_tile_colour(const arm_2d_tile_t *ptTile, 
                                     arm_2d_color_info_t tColourFormat,
                                     arm_2d_colour_t tColour)
@@ -1329,7 +1329,7 @@ void arm_2d_helper_fill_tile_colour(const arm_2d_tile_t *ptTile,
     ARM_2D_OP_WAIT_ASYNC();
 }
 
-ARM_NONNULL(2)
+
 void __arm_2d_layout_wrap_horizontal(   int16_t iTempX, 
                                         __arm_2d_layout_t *ptLayout)
 {
@@ -1363,7 +1363,7 @@ void __arm_2d_layout_wrap_horizontal(   int16_t iTempX,
 }
 
 
-ARM_NONNULL(2)
+
 void __arm_2d_layout_wrap_vertical( int16_t iTempY, 
                                     __arm_2d_layout_t *ptLayout)
 {

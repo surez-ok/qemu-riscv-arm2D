@@ -101,27 +101,27 @@ ARM_PRIVATE(
 /*============================ PROTOTYPES ====================================*/
 
 extern
-ARM_NONNULL(1,2)
+
 void crt_screen_init(   crt_screen_t *ptThis,
                         crt_screen_cfg_t *ptCFG);
 extern
-ARM_NONNULL(1)
+
 void crt_screen_depose( crt_screen_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void crt_screen_on_load( crt_screen_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void crt_screen_on_frame_start( crt_screen_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void crt_screen_on_frame_complete( crt_screen_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void crt_screen_show(   crt_screen_t *ptThis,
                         const arm_2d_tile_t *ptTile, 
                         const arm_2d_region_t *ptRegion,
@@ -129,7 +129,7 @@ void crt_screen_show(   crt_screen_t *ptThis,
                         bool bIsNewFrame);
 
 extern
-ARM_NONNULL(1)
+
 bool crt_screen_is_showing_noise( crt_screen_t *ptThis);
 
 #if defined(__clang__)

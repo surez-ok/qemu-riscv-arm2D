@@ -24,6 +24,7 @@ SRC_DIRS := . \
 						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/meter \
 						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/watch \
 						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/controls \
+						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/controls/qrcode_box \
 						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader \
 						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/opcodes \
 						$(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/asset \

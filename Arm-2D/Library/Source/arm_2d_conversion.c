@@ -134,7 +134,7 @@ void __arm_2d_impl_ccca8888_to_gray8(   uint32_t *__RESTRICT pwSource,
  * Convert Colour format                                                      *
  *----------------------------------------------------------------------------*/
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_convert_colour_to_cccn888( arm_2d_op_cl_convt_t *ptOP,
                                                 const arm_2d_tile_t *ptSource,
                                                 const arm_2d_tile_t *ptTarget)
@@ -159,7 +159,7 @@ arm_fsm_rt_t arm_2dp_convert_colour_to_cccn888( arm_2d_op_cl_convt_t *ptOP,
     return __arm_2d_op_invoke((arm_2d_op_core_t *)ptThis);
 }
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_tile_copy_to_cccn888(  arm_2d_op_cl_convt_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
                                             const arm_2d_tile_t *ptTarget,
@@ -185,7 +185,7 @@ arm_fsm_rt_t arm_2dp_tile_copy_to_cccn888(  arm_2d_op_cl_convt_t *ptOP,
     return __arm_2d_op_invoke((arm_2d_op_core_t *)ptThis);
 }
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_convert_colour_to_rgb565(  arm_2d_op_cl_convt_t *ptOP,
                                                 const arm_2d_tile_t *ptSource,
                                                 const arm_2d_tile_t *ptTarget)
@@ -210,7 +210,7 @@ arm_fsm_rt_t arm_2dp_convert_colour_to_rgb565(  arm_2d_op_cl_convt_t *ptOP,
     return __arm_2d_op_invoke((arm_2d_op_core_t *)ptThis);
 }
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_tile_copy_to_rgb565(   arm_2d_op_cl_convt_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
                                             const arm_2d_tile_t *ptTarget,
@@ -236,7 +236,7 @@ arm_fsm_rt_t arm_2dp_tile_copy_to_rgb565(   arm_2d_op_cl_convt_t *ptOP,
     return __arm_2d_op_invoke((arm_2d_op_core_t *)ptThis);
 }
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_convert_colour_to_gray8(   arm_2d_op_cl_convt_t *ptOP,
                                                 const arm_2d_tile_t *ptSource,
                                                 const arm_2d_tile_t *ptTarget)
@@ -270,7 +270,7 @@ arm_fsm_rt_t arm_2dp_convert_colour_to_gray8(   arm_2d_op_cl_convt_t *ptOP,
  *            target tile.
  * \return arm_fsm_rt_t the operation result
  */
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_tile_copy_to_gray8(arm_2d_op_cl_convt_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
                                         const arm_2d_tile_t *ptTarget,

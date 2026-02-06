@@ -90,14 +90,14 @@ extern
 IMPL_PFB_ON_DRAW(__pfb_draw_scene_mode_user);
 
 static
-ARM_NONNULL(1)
+
 void __fade_on_change_switch_status(arm_2d_scene_player_t *ptThis);
 
 static
 IMPL_PFB_ON_DRAW(__pfb_draw_scene_mode_fade);
 
 static
-ARM_NONNULL(1)
+
 void __default_on_change_switch_status(arm_2d_scene_player_t *ptThis);
 
 static
@@ -107,7 +107,7 @@ static
 IMPL_PFB_ON_DRAW(__pfb_draw_scene_mode_erase);
 
 static
-ARM_NONNULL(1)
+
 void __fly_in_on_switch_complete(arm_2d_scene_player_t *ptThis);
 
 static
@@ -258,7 +258,7 @@ static void __scene_player_depose_all_scene(arm_2d_scene_player_t *ptThis)
     } while(true);
 }
 
-ARM_NONNULL(1)
+
 void arm_2d_scene_player_flush_fifo(arm_2d_scene_player_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -274,7 +274,7 @@ void arm_2d_scene_player_flush_fifo(arm_2d_scene_player_t *ptThis)
     
 }
 
-ARM_NONNULL(1)
+
 void arm_2d_scene_player_append_scenes( arm_2d_scene_player_t *ptThis, 
                                         arm_2d_scene_t *ptScenes,
                                         int_fast16_t hwCount)
@@ -301,7 +301,7 @@ void arm_2d_scene_player_append_scenes( arm_2d_scene_player_t *ptThis,
 }
 
 
-ARM_NONNULL(1)
+
 void arm_2d_scene_player_update_scene_background(arm_2d_scene_player_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -309,7 +309,7 @@ void arm_2d_scene_player_update_scene_background(arm_2d_scene_player_t *ptThis)
     this.Runtime.bUpdateBG = true;
 }
 
-ARM_NONNULL(1)
+
 arm_2d_size_t arm_2d_scene_player_get_screen_size(arm_2d_scene_player_t *ptThis)
 {
     assert (NULL != ptThis);
@@ -322,7 +322,7 @@ arm_2d_size_t arm_2d_scene_player_get_screen_size(arm_2d_scene_player_t *ptThis)
  * Scene Switching                                                             *
  *-----------------------------------------------------------------------------*/
 
-ARM_NONNULL(1)
+
 void arm_2d_scene_player_switch_to_next_scene(arm_2d_scene_player_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -402,7 +402,7 @@ static void __arm_2d_scene_player_delete_all_next_scene(arm_2d_scene_player_t *p
     } while(false);
 }
 
-ARM_NONNULL(1)
+
 void __arm_2d_scene_player_set_switching_mode(  arm_2d_scene_player_t *ptThis,
                                                 arm_2d_scene_switch_mode_t *ptMode,
                                                 uint16_t hwSettings)
@@ -423,14 +423,14 @@ void __arm_2d_scene_player_set_switching_mode(  arm_2d_scene_player_t *ptThis,
     this.Switch.tConfig.Feature.chMode = ptMode->chEffects;
 }
 
-ARM_NONNULL(1)
+
 uint16_t arm_2d_scene_player_get_switching_cfg(arm_2d_scene_player_t *ptThis)
 {
     assert(NULL != ptThis);
     return this.Switch.tConfig.hwSetting;
 }
 
-ARM_NONNULL(1)
+
 void arm_2d_scene_player_set_auto_switching_period( arm_2d_scene_player_t *ptThis,
                                                     int_fast16_t iMS)
 {
@@ -461,7 +461,7 @@ void arm_2d_scene_player_set_auto_switching_period( arm_2d_scene_player_t *ptThi
     } while(0);
 }
 
-ARM_NONNULL(1)
+
 void arm_2d_scene_player_set_manual_switching_offset(   arm_2d_scene_player_t *ptThis,
                                                         arm_2d_location_t tPointer)
 {
@@ -487,7 +487,7 @@ void arm_2d_scene_player_set_manual_switching_offset(   arm_2d_scene_player_t *p
     } while(0);
 }
 
-ARM_NONNULL(1)
+
 arm_2d_scene_player_switch_status_t
 arm_2d_scene_player_get_switching_status(arm_2d_scene_player_t *ptThis)
 {
@@ -508,7 +508,7 @@ arm_2d_scene_player_get_switching_status(arm_2d_scene_player_t *ptThis)
     return ARM_2D_SCENE_SWITCH_STATUS_AUTO;
 }
 
-ARM_NONNULL(1)
+
 arm_2d_err_t arm_2d_scene_player_finish_manual_switching(   arm_2d_scene_player_t *ptThis, 
                                                             bool bMoveToPreviousScene,
                                                             int_fast16_t iInMS)
@@ -547,7 +547,7 @@ arm_2d_err_t arm_2d_scene_player_finish_manual_switching(   arm_2d_scene_player_
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1)
+
 arm_2d_err_t __arm_2d_scene_player_register_on_draw_navigation_event_handler(
                                     arm_2d_scene_player_t *ptThis,
                                     arm_2d_helper_draw_handler_t *fnHandler,
@@ -568,19 +568,19 @@ arm_2d_err_t __arm_2d_scene_player_register_on_draw_navigation_event_handler(
                                     &tDependency);
 }
 
-ARM_NONNULL(1)
+
 void arm_2d_scene_player_hide_navigation_layer(arm_2d_scene_player_t *ptThis)
 {
     arm_2d_helper_hide_navigation_layer(&this.use_as__arm_2d_helper_pfb_t);
 }
 
-ARM_NONNULL(1)
+
 void arm_2d_scene_player_show_navigation_layer(arm_2d_scene_player_t *ptThis)
 {
     arm_2d_helper_show_navigation_layer(&this.use_as__arm_2d_helper_pfb_t);
 }
 
-ARM_NONNULL(1)
+
 arm_2d_err_t __arm_2d_scene_player_register_before_switching_event_handler(
                                     arm_2d_scene_player_t *ptThis,
                                     arm_2d_scene_evt_handler_t *fnHandler,
@@ -595,7 +595,7 @@ arm_2d_err_t __arm_2d_scene_player_register_before_switching_event_handler(
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1)
+
 arm_2d_err_t __arm_2d_scene_player_register_before_deposing_event_handler(
                                     arm_2d_scene_player_t *ptThis,
                                     arm_2d_scene_evt_handler_t *fnHandler,
@@ -666,7 +666,7 @@ IMPL_PFB_ON_DRAW(__pfb_draw_scene_mode_default_background)
  * Switch Mode: Fade-In-Fade-Out                                              *
  *----------------------------------------------------------------------------*/
 
-ARM_NONNULL(1)
+
 static void __fade_on_change_switch_status(arm_2d_scene_player_t *ptThis)
 {
     enum {
@@ -1145,7 +1145,7 @@ IMPL_PFB_ON_DRAW(__pfb_draw_scene_mode_fade)
 
 #endif
 
-ARM_NONNULL(1)
+
 static void __default_on_change_switch_status(arm_2d_scene_player_t *ptThis)
 {
     enum {
@@ -2009,7 +2009,7 @@ IMPL_PFB_ON_DRAW(__pfb_draw_scene_mode_slide)
  * Switch Mode: Fly In                                                        *
  *----------------------------------------------------------------------------*/
 
-ARM_NONNULL(1)
+
 void __fly_in_on_switch_complete(arm_2d_scene_player_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -2405,7 +2405,7 @@ enum {
     SWITCH_SCENE_POST,
 };
 
-ARM_NONNULL(1)
+
 arm_fsm_rt_t arm_2d_scene_player_task(arm_2d_scene_player_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -2719,7 +2719,7 @@ arm_fsm_rt_t arm_2d_scene_player_task(arm_2d_scene_player_t *ptThis)
     return arm_fsm_rt_on_going;
 }
 
-ARM_NONNULL(1)
+
 bool arm_2d_scene_player_is_switching(arm_2d_scene_player_t *ptThis)
 {
     if (NULL == ptThis) {
@@ -2730,7 +2730,7 @@ bool arm_2d_scene_player_is_switching(arm_2d_scene_player_t *ptThis)
     return (this.Runtime.chState == SWITCH_SCENE);
 }
 
-ARM_NONNULL(1,2)
+
 bool arm_2d_scene_player_append_dirty_regions(arm_2d_scene_t *ptScene, 
                                               arm_2d_region_list_item_t *ptItems,
                                               size_t tCount)
@@ -2745,7 +2745,7 @@ bool arm_2d_scene_player_append_dirty_regions(arm_2d_scene_t *ptScene,
                 tCount);
 }
 
-ARM_NONNULL(1,2)
+
 bool arm_2d_scene_player_remove_dirty_regions(arm_2d_scene_t *ptScene, 
                                               arm_2d_region_list_item_t *ptItems,
                                               size_t tCount)
@@ -2759,7 +2759,7 @@ bool arm_2d_scene_player_remove_dirty_regions(arm_2d_scene_t *ptScene,
                 tCount);
 }
 
-ARM_NONNULL(1)
+
 arm_2d_scene_t * arm_2d_scene_player_get_the_current_scene(arm_2d_scene_player_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -2788,7 +2788,7 @@ arm_2d_region_list_item_t *arm_2d_scene_player_dynamic_dirty_region_init(
     return ptThis;
 }
 
-ARM_NONNULL(1)
+
 void arm_2d_scene_player_dynamic_dirty_region_depose(
                                 arm_2d_region_list_item_t *ptThis,
                                 arm_2d_scene_t *ptScene)

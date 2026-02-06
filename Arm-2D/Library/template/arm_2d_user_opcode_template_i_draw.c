@@ -105,7 +105,7 @@ arm_2d_err_t arm_2dp_rgb565_user_<user opcode template>_prepare(
  * the Frontend API
  */
 
-ARM_NONNULL(2,4)
+
 arm_fsm_rt_t arm_2dp_rgb565_user_<user opcode template>(  
                             arm_2d_user_<user opcode template>_descriptor_t *ptOP,
                             const arm_2d_tile_t *ptTarget,

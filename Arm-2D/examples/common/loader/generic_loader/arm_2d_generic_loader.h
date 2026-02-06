@@ -120,24 +120,24 @@ ARM_PROTECTED(
 /*============================ GLOBAL VARIABLES ==============================*/
 /*============================ PROTOTYPES ====================================*/
 extern
-ARM_NONNULL(1)
+
 arm_2d_err_t arm_generic_loader_init(   arm_generic_loader_t *ptThis,
                                     arm_generic_loader_cfg_t *ptCFG);
 
 extern
-ARM_NONNULL(1)
+
 void arm_generic_loader_depose( arm_generic_loader_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void arm_generic_loader_on_load( arm_generic_loader_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void arm_generic_loader_on_frame_start( arm_generic_loader_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void arm_generic_loader_on_frame_complete( arm_generic_loader_t *ptThis);
 
 extern

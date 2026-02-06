@@ -90,7 +90,7 @@ IMPL_ON_DRAW_EVT(__arm_2d_list_view_draw_background)
 }
 
 
-ARM_NONNULL(1,2)
+
 void list_view_init(list_view_t *ptThis, 
                     list_view_cfg_t *ptCFG)
 {
@@ -146,7 +146,7 @@ void list_view_init(list_view_t *ptThis,
 
 
 
-ARM_NONNULL(1,2)
+
 arm_fsm_rt_t list_view_show(list_view_t *ptThis,
                             const arm_2d_tile_t *ptTile, 
                             const arm_2d_region_t *ptRegion, 
@@ -160,7 +160,7 @@ arm_fsm_rt_t list_view_show(list_view_t *ptThis,
 }
 
 
-ARM_NONNULL(1)
+
 void list_view_move_selection(  list_view_t *ptThis,
                                 int16_t iSteps,
                                 int32_t nFinishInMs)
@@ -170,13 +170,13 @@ void list_view_move_selection(  list_view_t *ptThis,
                                              nFinishInMs);
 }
 
-ARM_NONNULL(1)
+
 arm_2d_list_item_t * list_view_get_selected_item(list_view_t *ptThis)
 {
     return __arm_2d_list_core_get_selected_item(&this.use_as____arm_2d_list_core_t);
 }
 
-ARM_NONNULL(1)
+
 uint16_t list_view_get_selected_item_id(list_view_t *ptThis)
 {
     return __arm_2d_list_core_get_selected_item_id(&this.use_as____arm_2d_list_core_t);

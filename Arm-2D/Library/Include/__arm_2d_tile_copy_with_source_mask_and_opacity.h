@@ -105,7 +105,7 @@ extern "C" {
 
 
 extern
-ARM_NONNULL(2,3,4)
+
 /*!
  * \brief copy a source tile to a target tile with a source mask
  * \param[in] ptOP the control block, NULL means using the default control block
@@ -126,7 +126,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_src_mask_and_opacity_only(
 
 
 extern
-ARM_NONNULL(2,3,4)
+
 /*!
  * \brief copy a source tile to a target tile with a source mask
  * \param[in] ptOP the control block, NULL means using the default control block
@@ -147,7 +147,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_src_mask_and_opacity_only(
 
 
 extern
-ARM_NONNULL(2,3,4)
+
 /*!
  * \brief copy a source tile to a target tile with a source mask
  * \param[in] ptOP the control block, NULL means using the default control block

@@ -143,56 +143,56 @@ ARM_PRIVATE(
 
 #if defined(RTE_Acceleration_Arm_2D_Transform)
 extern
-ARM_NONNULL(1, 2)
+
 void ring_indication_init( ring_indication_t *ptThis,
                           ring_indication_cfg_t *ptCFG);
 extern
-ARM_NONNULL(1)
+
 void ring_indication_depose( ring_indication_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void ring_indication_on_load( ring_indication_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 bool ring_indication_on_frame_start(ring_indication_t *ptThis, 
                                     int32_t nValue);
 
 extern
-ARM_NONNULL(1)
+
 bool ring_indication_on_frame_start_f32(ring_indication_t *ptThis, 
                                         float fTargetValue);
 
 extern
-ARM_NONNULL(1)
+
 void ring_indication_on_frame_complete( ring_indication_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void ring_indication_show( ring_indication_t *ptThis,
                             const arm_2d_tile_t *ptTile, 
                             const arm_2d_region_t *ptRegion, 
                             bool bIsNewFrame);
 
 extern 
-ARM_NONNULL(1)
+
 arm_2d_size_t ring_indication_get_size(ring_indication_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 int32_t ring_indication_get_current_value(ring_indication_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 int32_t ring_indication_set_current_value(ring_indication_t *ptThis, int32_t nValue);
 
 extern
-ARM_NONNULL(1)
+
 float ring_indication_get_current_value_f32(ring_indication_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 float ring_indication_set_current_value_f32(ring_indication_t *ptThis, float fValue);
 
 #else

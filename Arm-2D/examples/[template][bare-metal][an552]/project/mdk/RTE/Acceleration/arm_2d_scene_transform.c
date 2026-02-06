@@ -487,7 +487,7 @@ void __draw_transform_object_handler( void *pObj,
     
 }
 
-ARM_NONNULL(1)
+
 user_scene_transform_t *__arm_2d_scene_transform_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_transform_t *ptThis)
 {

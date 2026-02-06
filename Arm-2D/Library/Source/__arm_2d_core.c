@@ -797,7 +797,7 @@ arm_fsm_rt_t __arm_2d_issue_sub_task_copy_origin_masks_and_extra(
  * Region Calculation                                                         *
  *----------------------------------------------------------------------------*/
 
-ARM_NONNULL(1,2)
+
 const arm_2d_tile_t * __arm_2d_tile_region_caculator( 
                                             const arm_2d_tile_t *ptTile,
                                             __arm_2d_tile_param_t *ptOut,
@@ -888,7 +888,7 @@ const arm_2d_tile_t * __arm_2d_tile_region_caculator(
     return ptTile;
 }
 
-ARM_NONNULL(1,2)
+
 static
 arm_fsm_rt_t __arm_2d_tile_process( arm_2d_op_t *ptThis,
                                     const arm_2d_tile_t *ptTarget)
@@ -1026,7 +1026,7 @@ arm_fsm_rt_t __arm_2d_tile_process( arm_2d_op_t *ptThis,
     return tResult;
 }
 
-ARM_NONNULL(1,2,3,4,5,6)
+
 static
 arm_2d_tile_t *__arm_2d_adjust_tile_with_reference_tile(const arm_2d_tile_t *ptReference,
                                                         arm_2d_tile_t *ptTile,
@@ -1194,7 +1194,7 @@ static void __arm_2d_source_side_tile_mirror_preprocess(
     }
 }
 
-ARM_NONNULL(1,2)
+
 static
 arm_fsm_rt_t __arm_2d_region_calculator(    arm_2d_op_cp_t *ptThis,
                                             const arm_2d_tile_t *ptSource,
@@ -2882,7 +2882,7 @@ arm_2d_err_t  __arm_mask_validate(  const arm_2d_tile_t *ptSource,
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1)
+
 arm_2d_scratch_mem_t *arm_2d_scratch_memory_new(arm_2d_scratch_mem_t *ptMemory,
                                                 uint16_t hwItemSize,
                                                 uint16_t hwItemCount, 
@@ -2921,7 +2921,7 @@ arm_2d_scratch_mem_t *arm_2d_scratch_memory_new(arm_2d_scratch_mem_t *ptMemory,
     return NULL;
 }
 
-ARM_NONNULL(1)
+
 arm_2d_scratch_mem_t *arm_2d_scratch_memory_free(arm_2d_scratch_mem_t *ptMemory)
 {
     do {

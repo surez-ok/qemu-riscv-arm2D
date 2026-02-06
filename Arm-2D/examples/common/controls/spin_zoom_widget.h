@@ -259,77 +259,77 @@ spin_zoom_widget_mode_t __SPIN_ZOOM_MODE_NULL;
 
 #if defined(RTE_Acceleration_Arm_2D_Transform)
 extern
-ARM_NONNULL(1)
+
 void spin_zoom_widget_init( spin_zoom_widget_t *ptThis,
                             spin_zoom_widget_cfg_t *ptCFG);
 extern
-ARM_NONNULL(1)
+
 void spin_zoom_widget_depose(spin_zoom_widget_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void spin_zoom_widget_on_load(spin_zoom_widget_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void spin_zoom_widget_on_frame_start(   spin_zoom_widget_t *ptThis, 
                                         int32_t nValue, 
                                         float fScale);
 extern
-ARM_NONNULL(1)
+
 void spin_zoom_widget_on_frame_start_xy(spin_zoom_widget_t *ptThis, 
                                         int32_t nValue, 
                                         float fScaleX, 
                                         float fScaleY);
 
 extern
-ARM_NONNULL(1)
+
 void spin_zoom_widget_on_frame_start_f32(spin_zoom_widget_t *ptThis, 
                                          float fValue, 
                                          float fScale);
 
 extern
-ARM_NONNULL(1)
+
 void spin_zoom_widget_on_frame_start_xy_f32(spin_zoom_widget_t *ptThis, 
                                             float fValue, 
                                             float fScaleX, 
                                             float fScaleY);
 
 extern
-ARM_NONNULL(1)
+
 float spin_zoom_valid_value(spin_zoom_widget_t *ptThis, float fValue);
 
 /*!
  * \brief get the (nominal) angle (without the user configured offset)
  */
 extern
-ARM_NONNULL(1)
+
 float spin_zoom_widget_get_current_angle(spin_zoom_widget_t *ptThis);
 
 /*!
  * \brief get the actual angle
  */
 extern
-ARM_NONNULL(1)
+
 float spin_zoom_widget_get_actual_angle(spin_zoom_widget_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void spin_zoom_widget_on_frame_complete( spin_zoom_widget_t *ptThis);
 
-ARM_NONNULL(1)
+
 void spin_zoom_widget_set_angle_offset(
                                     spin_zoom_widget_t *ptThis, 
                                     float fAngleOffset);
 
 extern
-ARM_NONNULL(1,2)
+
 void spin_zoom_widget_update_transform_mode(
                                     spin_zoom_widget_t *ptThis, 
                                     spin_zoom_widget_mode_t *ptTransformMode);
 
 extern
-ARM_NONNULL(1,2)
+
 void spin_zoom_widget_show_with_normal_pivot(   spin_zoom_widget_t *ptThis,
                                                 const arm_2d_tile_t *ptTile,
                                                 const arm_2d_region_t *ptRegion,
@@ -337,25 +337,25 @@ void spin_zoom_widget_show_with_normal_pivot(   spin_zoom_widget_t *ptThis,
                                                 uint8_t chOpacity);
 
 extern
-ARM_NONNULL(1,2)
+
 void spin_zoom_widget_show_with_fp_pivot(   spin_zoom_widget_t *ptThis,
                                             const arm_2d_tile_t *ptTile,
                                             const arm_2d_region_t *ptRegion,
                                             const arm_2d_point_float_t *ptPivot,
                                             uint8_t chOpacity);
 extern
-ARM_NONNULL(1)
+
 void spin_zoom_widget_set_colour( spin_zoom_widget_t *ptThis, COLOUR_INT tColour);
 
 extern
-ARM_NONNULL(1)
+
 void spin_zoom_widget_set_source(   spin_zoom_widget_t  *ptThis, 
                                     const arm_2d_tile_t *ptSource,
                                     const arm_2d_tile_t *ptMask,
                                     arm_2d_location_t   tCentre);
 
 extern
-ARM_NONNULL(1)
+
 void spin_zoom_widget_set_source_f32(   spin_zoom_widget_t *ptThis, 
                                         const arm_2d_tile_t *ptSource,
                                         const arm_2d_tile_t *ptMask,

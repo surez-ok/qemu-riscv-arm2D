@@ -76,7 +76,7 @@ enum {
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-ARM_NONNULL(1)
+
 void foldable_panel_init( foldable_panel_t *ptThis,
                           foldable_panel_cfg_t *ptCFG)
 {
@@ -106,7 +106,7 @@ void foldable_panel_init( foldable_panel_t *ptThis,
 
 }
 
-ARM_NONNULL(1)
+
 void foldable_panel_depose( foldable_panel_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -119,7 +119,7 @@ void foldable_panel_depose( foldable_panel_t *ptThis)
     }
 }
 
-ARM_NONNULL(1)
+
 void foldable_panel_on_load( foldable_panel_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -142,7 +142,7 @@ void foldable_panel_on_load( foldable_panel_t *ptThis)
     }
 }
 
-ARM_NONNULL(1)
+
 void foldable_panel_on_frame_start( foldable_panel_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -448,7 +448,7 @@ ARM_PT_END()
     return arm_fsm_rt_cpl;
 }
 
-ARM_NONNULL(1)
+
 void foldable_panel_on_frame_complete( foldable_panel_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -526,14 +526,14 @@ void foldable_panel_on_frame_complete( foldable_panel_t *ptThis)
 
 }
 
-ARM_NONNULL(1)
+
 foldable_panel_status_t foldable_panel_status(foldable_panel_t *ptThis)
 {
     assert(NULL != ptThis);
     return this.u8Status;
 }
 
-ARM_NONNULL(1)
+
 void foldable_panel_fold(foldable_panel_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -543,7 +543,7 @@ void foldable_panel_fold(foldable_panel_t *ptThis)
     }
 }
 
-ARM_NONNULL(1)
+
 void foldable_panel_unfold(foldable_panel_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -553,7 +553,7 @@ void foldable_panel_unfold(foldable_panel_t *ptThis)
     }
 }
 
-ARM_NONNULL(1)
+
 arm_2d_region_t * foldable_panel_get_draw_region(foldable_panel_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -561,7 +561,7 @@ arm_2d_region_t * foldable_panel_get_draw_region(foldable_panel_t *ptThis)
     return &this.tDrawRegion;
 }
 
-ARM_NONNULL(1, 2, 3)
+
 static
 void __foldable_panel_update_dirty_regions( foldable_panel_t *ptThis,
                                             const arm_2d_tile_t *ptTile, 
@@ -617,7 +617,7 @@ void __foldable_panel_update_dirty_regions( foldable_panel_t *ptThis,
 }
 
 
-ARM_NONNULL(1)
+
 arm_2d_tile_t * foldable_panel_show(foldable_panel_t *ptThis,
                                     const arm_2d_tile_t *ptTile, 
                                     const arm_2d_region_t *ptRegion, 

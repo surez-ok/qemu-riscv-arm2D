@@ -370,7 +370,7 @@ extern "C" {
  * Copy tile to destination with specified transparency ratio (0~255)         *
  *----------------------------------------------------------------------------*/
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_opacity_only(
                                      arm_2d_op_alpha_t *ptOP,
                                      const arm_2d_tile_t *ptSource,
@@ -419,7 +419,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_opacity_only(
     return __arm_2d_op_invoke((arm_2d_op_core_t *)ptThis);
 }
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_opacity_only(
                                      arm_2d_op_alpha_t *ptOP,
                                      const arm_2d_tile_t *ptSource,
@@ -468,7 +468,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_opacity_only(
     return __arm_2d_op_invoke((arm_2d_op_core_t *)ptThis);
 }
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_opacity_only( arm_2d_op_alpha_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
                                             const arm_2d_tile_t *ptTarget,
@@ -691,7 +691,7 @@ arm_fsm_rt_t __arm_2d_cccn888_sw_tile_copy_with_opacity_only(__arm_2d_sub_task_t
  * specified transparency color mask                                          *
  *----------------------------------------------------------------------------*/
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_colour_keying_and_opacity(
                                             arm_2d_op_alpha_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -724,7 +724,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_colour_keying_and_opacity(
 }
 
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_colour_keying_and_opacity(
                                             arm_2d_op_alpha_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -757,7 +757,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_colour_keying_and_opacity(
 }
 
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_colour_keying_and_opacity(
                                             arm_2d_op_alpha_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource,

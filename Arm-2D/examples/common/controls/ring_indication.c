@@ -73,7 +73,7 @@ uint8_t __ring_indication_get_quadrant(float fAngle);
 /*============================ IMPLEMENTATION ================================*/
 
 
-ARM_NONNULL(1,2)
+
 void ring_indication_init( ring_indication_t *ptThis,
                           ring_indication_cfg_t *ptCFG)
 {
@@ -153,7 +153,7 @@ void ring_indication_init( ring_indication_t *ptThis,
     this.evtUserDraw = ptCFG->evtUserDraw;
 }
 
-ARM_NONNULL(1)
+
 arm_2d_size_t ring_indication_get_size(ring_indication_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -165,7 +165,7 @@ arm_2d_size_t ring_indication_get_size(ring_indication_t *ptThis)
     };
 }
 
-ARM_NONNULL(1)
+
 void ring_indication_depose( ring_indication_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -173,7 +173,7 @@ void ring_indication_depose( ring_indication_t *ptThis)
 }
 
 
-ARM_NONNULL(1)
+
 void ring_indication_on_load( ring_indication_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -190,7 +190,7 @@ void ring_indication_on_load( ring_indication_t *ptThis)
 
 
 
-ARM_NONNULL(1)
+
 bool ring_indication_on_frame_start_f32(ring_indication_t *ptThis, 
                                         float fTargetValue)
 {
@@ -202,14 +202,14 @@ bool ring_indication_on_frame_start_f32(ring_indication_t *ptThis,
     return bFinished;
 }
 
-ARM_NONNULL(1)
+
 bool ring_indication_on_frame_start( ring_indication_t *ptThis, int32_t nValue)
 {
     assert(NULL != ptThis);
     return ring_indication_on_frame_start_f32(ptThis, (float)nValue);
 }
 
-ARM_NONNULL(1)
+
 void ring_indication_on_frame_complete( ring_indication_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -313,7 +313,7 @@ uint8_t __ring_indication_get_quadrant(float fAngle)
     return chQuadrant;
 }
 
-ARM_NONNULL(1)
+
 void ring_indication_show(  ring_indication_t *ptThis,
                             const arm_2d_tile_t *ptTile, 
                             const arm_2d_region_t *ptRegion,
@@ -783,7 +783,7 @@ void ring_indication_show(  ring_indication_t *ptThis,
     ARM_2D_OP_WAIT_ASYNC();
 }
 
-ARM_NONNULL(1)
+
 int32_t ring_indication_get_current_value(ring_indication_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -791,14 +791,14 @@ int32_t ring_indication_get_current_value(ring_indication_t *ptThis)
     return meter_pointer_get_current_value(&this.tSector);
 }
 
-ARM_NONNULL(1)
+
 int32_t ring_indication_set_current_value(ring_indication_t *ptThis, int32_t nValue)
 {
     assert(NULL != ptThis);
     return meter_pointer_set_current_value(&this.tSector, nValue);
 }
 
-ARM_NONNULL(1)
+
 float ring_indication_get_current_value_f32(ring_indication_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -806,7 +806,7 @@ float ring_indication_get_current_value_f32(ring_indication_t *ptThis)
     return meter_pointer_get_current_value_f32(&this.tSector);
 }
 
-ARM_NONNULL(1)
+
 float ring_indication_set_current_value_f32(ring_indication_t *ptThis, float fValue)
 {
     assert(NULL != ptThis);

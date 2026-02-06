@@ -119,7 +119,7 @@ extern "C" {
                           +----------------------------------------+
                                                    Input Region 1
  */
-ARM_NONNULL(1,2)
+
 bool arm_2d_region_intersect(   const arm_2d_region_t *ptRegionIn0,
                                 const arm_2d_region_t *ptRegionIn1,
                                 arm_2d_region_t *ptRegionOut)
@@ -188,7 +188,7 @@ bool arm_2d_region_intersect(   const arm_2d_region_t *ptRegionIn0,
     return true;
 }
 
-ARM_NONNULL(1,2,3)
+
 arm_2d_region_t *arm_2d_region_get_minimal_enclosure(const arm_2d_region_t *ptInput0,
                                                      const arm_2d_region_t *ptInput1,
                                                      arm_2d_region_t *ptOutput)
@@ -235,7 +235,7 @@ arm_2d_region_t *arm_2d_region_get_minimal_enclosure(const arm_2d_region_t *ptIn
     return ptOutput;
 }
 
-ARM_NONNULL(1)
+
 arm_2d_region_t *arm_2d_create_region_from_corner_points(arm_2d_region_t *ptOutput, 
                                                          arm_2d_location_t tPointA, 
                                                          arm_2d_location_t tPointB)
@@ -257,7 +257,7 @@ arm_2d_region_t *arm_2d_create_region_from_corner_points(arm_2d_region_t *ptOutp
     return arm_2d_region_get_minimal_enclosure(&tRegionA, &tRegionB, ptOutput);
 }
 
-ARM_NONNULL(1,2)
+
 bool arm_2d_is_point_inside_region( const arm_2d_region_t *ptRegion,
                                     const arm_2d_location_t *ptPoint)
 {
@@ -283,7 +283,7 @@ bool arm_2d_is_point_inside_region( const arm_2d_region_t *ptRegion,
     return false;
 }
 
-ARM_NONNULL(1,2)
+
 int_fast8_t arm_2d_is_region_inside_target(const arm_2d_region_t *ptRegion,
                                            const arm_2d_region_t *ptTarget)
 {
@@ -711,7 +711,7 @@ const arm_2d_tile_t *arm_2d_tile_get_root(  const arm_2d_tile_t *ptTile,
                                                         false);
 }
 
-ARM_NONNULL(1)
+
 arm_2d_err_t arm_2d_target_tile_is_new_frame(const arm_2d_tile_t *ptTarget)
 {
     const arm_2d_tile_t *ptScreen = NULL;
@@ -738,7 +738,7 @@ arm_2d_err_t arm_2d_target_tile_is_new_frame(const arm_2d_tile_t *ptTarget)
 }
 
 
-ARM_NONNULL(1,2)
+
 arm_2d_cmp_t __arm_2d_tile_width_compare(   const arm_2d_tile_t *ptTarget,
                                             const arm_2d_tile_t *ptReference,
                                             bool bClipBeforeCompare)
@@ -775,7 +775,7 @@ arm_2d_cmp_t __arm_2d_tile_width_compare(   const arm_2d_tile_t *ptTarget,
 }
 
 
-ARM_NONNULL(1,2)
+
 arm_2d_cmp_t __arm_2d_tile_height_compare(  const arm_2d_tile_t *ptTarget,
                                             const arm_2d_tile_t *ptReference,
                                             bool bClipBeforeCompare)
@@ -813,7 +813,7 @@ arm_2d_cmp_t __arm_2d_tile_height_compare(  const arm_2d_tile_t *ptTarget,
     return ARM_2D_CMP_EQUALS;
 }
 
-ARM_NONNULL(1,2)
+
 arm_2d_cmp_t arm_2d_tile_shape_compare(   const arm_2d_tile_t *ptTarget,
                                             const arm_2d_tile_t *ptReference)
 {
@@ -851,7 +851,7 @@ arm_2d_cmp_t arm_2d_tile_shape_compare(   const arm_2d_tile_t *ptTarget,
 }
 
 
-ARM_NONNULL(1,2)
+
 const arm_2d_tile_t * arm_2d_tile_get_absolute_location(
                                                const arm_2d_tile_t *ptTile, 
                                                arm_2d_location_t *ptLocation)
@@ -868,7 +868,7 @@ const arm_2d_tile_t * arm_2d_tile_get_absolute_location(
     return ptTile;
 }
 
-ARM_NONNULL(1,2,3)
+
 arm_2d_region_t *arm_2d_tile_region_diff(   const arm_2d_tile_t *ptTarget,
                                             const arm_2d_tile_t *ptReference,
                                             arm_2d_region_t *ptBuffer)
@@ -918,7 +918,7 @@ arm_2d_region_t *arm_2d_tile_region_diff(   const arm_2d_tile_t *ptTarget,
                           |////////////////////////////////////////|
                           +----------------------------------------+
  */
-ARM_NONNULL(1,2,3)
+
 arm_2d_tile_t *__arm_2d_tile_generate_child(const arm_2d_tile_t *ptParentTile,
                                             const arm_2d_region_t *ptRegion,
                                             arm_2d_tile_t *ptOutput,
@@ -977,7 +977,7 @@ arm_2d_tile_t *__arm_2d_tile_generate_child(const arm_2d_tile_t *ptParentTile,
     return ptOutput;
 }
 
-ARM_NONNULL(1,2,3)
+
 arm_2d_tile_t *arm_2d_tile_generate_child(
                                         const arm_2d_tile_t *ptParentTile,
                                         const arm_2d_region_t *ptRegion,
@@ -991,7 +991,7 @@ arm_2d_tile_t *arm_2d_tile_generate_child(
                                         false);
 }
 
-ARM_NONNULL(1,2,3,4)
+
 arm_2d_tile_t *arm_2d_tile_create_peephole(const arm_2d_tile_t *ptTile, 
                                            arm_2d_region_t *ptRegion,
                                            arm_2d_tile_t *ptPeepholeOut,
@@ -1014,7 +1014,7 @@ arm_2d_tile_t *arm_2d_tile_create_peephole(const arm_2d_tile_t *ptTile,
     return arm_2d_tile_generate_child(ptTempOut, &tRegion, ptPeepholeOut, false);
 }
 
-ARM_NONNULL(1)
+
 arm_2d_location_t arm_2d_get_absolute_location( const arm_2d_tile_t *ptTile, 
                                                 arm_2d_location_t tLocation,
                                                 bool bOnVirtualScreen)
@@ -1044,7 +1044,7 @@ arm_2d_location_t arm_2d_get_absolute_location( const arm_2d_tile_t *ptTile,
 }
 
 
-ARM_NONNULL(1,2)
+
 void arm_2d_sw_normal_root_tile_copy(   const arm_2d_tile_t *ptSource, 
                                         arm_2d_tile_t *ptTarget, 
                                         const arm_2d_region_t *ptTargetRegion,
@@ -1134,7 +1134,7 @@ void arm_2d_sw_normal_root_tile_copy(   const arm_2d_tile_t *ptSource,
  * Copy/Fill tile to destination with Mirroring                               *
  *----------------------------------------------------------------------------*/
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_c8bit_tile_copy(arm_2d_op_cp_t *ptOP,
                                      const arm_2d_tile_t *ptSource,
                                      const arm_2d_tile_t *ptTarget,
@@ -1182,7 +1182,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_copy(arm_2d_op_cp_t *ptOP,
 }
 
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_rgb16_tile_copy(arm_2d_op_cp_t *ptOP,
                                      const arm_2d_tile_t *ptSource,
                                      const arm_2d_tile_t *ptTarget,
@@ -1230,7 +1230,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_copy(arm_2d_op_cp_t *ptOP,
 }
 
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_rgb32_tile_copy(arm_2d_op_cp_t *ptOP,
                                      const arm_2d_tile_t *ptSource,
                                      const arm_2d_tile_t *ptTarget,

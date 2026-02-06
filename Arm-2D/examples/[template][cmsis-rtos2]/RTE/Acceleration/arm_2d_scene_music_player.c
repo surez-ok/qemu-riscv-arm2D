@@ -540,7 +540,7 @@ int32_t histogram_get_bin_value(void *pTarget,
 }
 
 
-ARM_NONNULL(1)
+
 user_scene_music_player_t *__arm_2d_scene_music_player_init(   
                                     arm_2d_scene_player_t *ptDispAdapter, 
                                     user_scene_music_player_t *ptThis)

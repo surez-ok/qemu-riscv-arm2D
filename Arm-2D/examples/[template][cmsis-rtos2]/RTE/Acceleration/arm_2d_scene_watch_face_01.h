@@ -110,7 +110,7 @@ ARM_PRIVATE(
 /*============================ GLOBAL VARIABLES ==============================*/
 /*============================ PROTOTYPES ====================================*/
 
-ARM_NONNULL(1)
+
 extern
 user_scene_watch_face_01_t *__arm_2d_scene_watch_face_01_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_watch_face_01_t *ptScene);

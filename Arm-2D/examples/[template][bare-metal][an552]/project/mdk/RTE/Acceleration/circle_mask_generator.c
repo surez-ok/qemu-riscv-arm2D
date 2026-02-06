@@ -62,11 +62,11 @@
 /*============================ TYPES =========================================*/
 /*============================ GLOBAL VARIABLES ==============================*/
 /*============================ PROTOTYPES ====================================*/
-ARM_NONNULL(1)
+
 static
 arm_2d_err_t __circle_mask_generator_decoder_init(arm_generic_loader_t *ptObj);
 
-ARM_NONNULL(1, 2, 3)
+
 static
 arm_2d_err_t __circle_mask_generator_decode(arm_generic_loader_t *ptObj,
                                  arm_2d_region_t *ptROI,
@@ -76,7 +76,7 @@ arm_2d_err_t __circle_mask_generator_decode(arm_generic_loader_t *ptObj,
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-ARM_NONNULL(1,2)
+
 arm_2d_err_t circle_mask_generator_init(circle_mask_generator_t *ptThis,
                                         circle_mask_generator_cfg_t *ptCFG)
 {
@@ -130,7 +130,7 @@ arm_2d_err_t circle_mask_generator_init(circle_mask_generator_t *ptThis,
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1)
+
 void circle_mask_generator_depose( circle_mask_generator_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -138,7 +138,7 @@ void circle_mask_generator_depose( circle_mask_generator_t *ptThis)
     arm_generic_loader_depose(&this.use_as__arm_generic_loader_t);
 }
 
-ARM_NONNULL(1)
+
 void circle_mask_generator_on_load( circle_mask_generator_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -146,7 +146,7 @@ void circle_mask_generator_on_load( circle_mask_generator_t *ptThis)
     arm_generic_loader_on_load(&this.use_as__arm_generic_loader_t);
 }
 
-ARM_NONNULL(1)
+
 void circle_mask_generator_on_frame_start( circle_mask_generator_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -154,7 +154,7 @@ void circle_mask_generator_on_frame_start( circle_mask_generator_t *ptThis)
     arm_generic_loader_on_frame_start(&this.use_as__arm_generic_loader_t);
 }
 
-ARM_NONNULL(1)
+
 void circle_mask_generator_on_frame_complete( circle_mask_generator_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -162,7 +162,7 @@ void circle_mask_generator_on_frame_complete( circle_mask_generator_t *ptThis)
     arm_generic_loader_on_frame_complete(&this.use_as__arm_generic_loader_t);
 }
 
-ARM_NONNULL(1)
+
 arm_2d_err_t circle_mask_generator_set_radius(  circle_mask_generator_t *ptThis, 
                                                 int16_t iRadius)
 {
@@ -177,14 +177,14 @@ arm_2d_err_t circle_mask_generator_set_radius(  circle_mask_generator_t *ptThis,
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1)
+
 int16_t circle_mask_generator_get_radius(  circle_mask_generator_t *ptThis)
 {
     assert(NULL != ptThis);
     return this.tCFG.iRadius;
 }
 
-ARM_NONNULL(1)
+
 static
 arm_2d_err_t __circle_mask_generator_decoder_init(arm_generic_loader_t *ptObj)
 {
@@ -196,7 +196,7 @@ arm_2d_err_t __circle_mask_generator_decoder_init(arm_generic_loader_t *ptObj)
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1, 2, 3)
+
 static
 arm_2d_err_t __circle_mask_generator_decode(arm_generic_loader_t *ptObj,
                                  arm_2d_region_t *ptROI,

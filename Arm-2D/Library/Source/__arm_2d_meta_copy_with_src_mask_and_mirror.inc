@@ -110,7 +110,7 @@
             ARM_2D_COLOUR_##__COLOUR
 #define __MSCMM_COLOR_TYPE(__COLOUR)        ____MSCMM_COLOR_TYPE(__COLOUR)
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t __MCSMM_API_FUNC(tile_copy_with_src_mask)(
                                         __API_MCSMM_OP_TYPE *ptOP,
                                         const arm_2d_tile_t *ptSource,

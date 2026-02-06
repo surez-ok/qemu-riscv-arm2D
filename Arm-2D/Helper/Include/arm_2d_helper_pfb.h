@@ -1029,7 +1029,7 @@ ARM_PRIVATE(
  * \return arm_2d_err_t the process result
  */
 extern
-ARM_NONNULL(1,2)
+
 arm_2d_err_t arm_2d_helper_pfb_init(arm_2d_helper_pfb_t *ptThis, 
                                     arm_2d_helper_pfb_cfg_t *ptCFG);
 /*!
@@ -1038,7 +1038,7 @@ arm_2d_err_t arm_2d_helper_pfb_init(arm_2d_helper_pfb_t *ptThis,
  * \return none
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_pfb_deinit(arm_2d_helper_pfb_t *ptThis);
 
 /*!
@@ -1047,7 +1047,7 @@ void arm_2d_helper_pfb_deinit(arm_2d_helper_pfb_t *ptThis);
  * \param[in] chPolicyMask new policies defined in arm_2d_pfb_scan_policy_t
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_pfb_policy(arm_2d_helper_pfb_t *ptThis, uint8_t chPolicyMask);
 
 /*!
@@ -1056,7 +1056,7 @@ void arm_2d_helper_pfb_policy(arm_2d_helper_pfb_t *ptThis, uint8_t chPolicyMask)
  * \return arm_2d_region_t the screen region
  */
 extern
-ARM_NONNULL(1)
+
 arm_2d_region_t arm_2d_helper_pfb_get_display_area(arm_2d_helper_pfb_t *ptThis);
 
 /*!
@@ -1067,7 +1067,7 @@ arm_2d_region_t arm_2d_helper_pfb_get_display_area(arm_2d_helper_pfb_t *ptThis);
  *         a root tile canvas
  */
 extern
-ARM_NONNULL(1)
+
 arm_2d_location_t arm_2d_helper_pfb_get_absolute_location(  
                                                     arm_2d_tile_t *ptTile, 
                                                     arm_2d_location_t tLocation);
@@ -1078,7 +1078,7 @@ arm_2d_location_t arm_2d_helper_pfb_get_absolute_location(
  * \return arm_2d_size_t the PFB size
  */
 extern
-ARM_NONNULL(1)
+
 arm_2d_size_t arm_2d_helper_pfb_get_pfb_size(arm_2d_helper_pfb_t *ptThis);
 
 /*!
@@ -1090,7 +1090,7 @@ arm_2d_size_t arm_2d_helper_pfb_get_pfb_size(arm_2d_helper_pfb_t *ptThis);
  * \retval false it is not a new frame
  */
 extern
-ARM_NONNULL(1)
+
 bool arm_2d_helper_pfb_get_current_framebuffer( arm_2d_helper_pfb_t *ptThis,
                                                 const arm_2d_tile_t **pptTile);
 
@@ -1110,7 +1110,7 @@ bool arm_2d_helper_pfb_is_region_being_drawing(const arm_2d_tile_t *ptTarget,
                                                const arm_2d_tile_t **ppVirtualScreen);
 
 extern
-ARM_NONNULL(2)
+
 /*!
  * \brief test whether the target region is active (used by PFB service)
  * 
@@ -1125,7 +1125,7 @@ bool __arm_2d_helper_pfb_is_region_active0( const arm_2d_tile_t *ptTarget,
                                             bool bConsiderDryRun);
 
 extern
-ARM_NONNULL(2,4)
+
 /*!
  * \brief test whether the target region is active (used by PFB service)
  * 
@@ -1152,7 +1152,7 @@ bool __arm_2d_helper_pfb_is_region_active1( const arm_2d_tile_t *ptTarget,
  * \retval <0 An error is detected
  */
 extern
-ARM_NONNULL(1)
+
 arm_fsm_rt_t arm_2d_helper_pfb_task(arm_2d_helper_pfb_t *ptThis, 
                                     arm_2d_region_list_item_t *ptDirtyRegions);
 
@@ -1164,7 +1164,7 @@ arm_fsm_rt_t arm_2d_helper_pfb_task(arm_2d_helper_pfb_t *ptThis,
  * \param[in] ptThis an initialised PFB helper control block
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_pfb_flush(arm_2d_helper_pfb_t *ptThis);
 
 /*!
@@ -1173,7 +1173,7 @@ void arm_2d_helper_pfb_flush(arm_2d_helper_pfb_t *ptThis);
  * \retval true the most recent completed frame is an skipped one
  * \retval false the most recent completed frame is flushed
  */
-ARM_NONNULL(1)
+
 bool arm_2d_helper_is_frame_skipped(arm_2d_helper_pfb_t *ptThis);
 
 /*!
@@ -1181,7 +1181,7 @@ bool arm_2d_helper_is_frame_skipped(arm_2d_helper_pfb_t *ptThis);
  * \param[in] ptThis an initialised PFB helper control block
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_hide_navigation_layer(arm_2d_helper_pfb_t *ptThis);
 
 /*!
@@ -1189,7 +1189,7 @@ void arm_2d_helper_hide_navigation_layer(arm_2d_helper_pfb_t *ptThis);
  * \param[in] ptThis an initialised PFB helper control block
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_show_navigation_layer(arm_2d_helper_pfb_t *ptThis);
 
 
@@ -1200,12 +1200,12 @@ void arm_2d_helper_show_navigation_layer(arm_2d_helper_pfb_t *ptThis);
  * \param[in] tColour the target canvas colour
  */
 extern
-ARM_NONNULL(1)
+
 void __arm_2d_helper_pfb_enable_drawing_canvas_colour(arm_2d_helper_pfb_t *ptThis,
                                                       arm_2d_colour_t tColour);
 
 extern
-ARM_NONNULL(1)
+
 /*!
  * \brief disable filling canvas with specified colour
  * 
@@ -1218,7 +1218,7 @@ void __arm_2d_helper_pfb_disable_drawing_canvas_colour(arm_2d_helper_pfb_t *ptTh
  * \param[in] ptThis an initialised PFB helper control block
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_pfb_ignore_low_level_flush(arm_2d_helper_pfb_t *ptThis);
 
 
@@ -1227,7 +1227,7 @@ void arm_2d_helper_pfb_ignore_low_level_flush(arm_2d_helper_pfb_t *ptThis);
  * \param[in] ptThis an initialised PFB helper control block
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_pfb_resume_low_level_flush(arm_2d_helper_pfb_t *ptThis);
 
 /*!
@@ -1237,7 +1237,7 @@ void arm_2d_helper_pfb_resume_low_level_flush(arm_2d_helper_pfb_t *ptThis);
  * \return boolean previous setting.
  */
 extern
-ARM_NONNULL(1)
+
 bool arm_2d_helper_pfb_full_frame_refresh_mode( arm_2d_helper_pfb_t *ptThis, 
                                             bool bEnabled);
 
@@ -1251,7 +1251,7 @@ bool arm_2d_helper_pfb_full_frame_refresh_mode( arm_2d_helper_pfb_t *ptThis,
  * \return boolean previous setting.
  */
 extern
-ARM_NONNULL(1)
+
 bool arm_2d_helper_pfb_anti_noise_scan_mode(arm_2d_helper_pfb_t *ptThis, bool bEnabled);
 
 /*!
@@ -1262,7 +1262,7 @@ bool arm_2d_helper_pfb_anti_noise_scan_mode(arm_2d_helper_pfb_t *ptThis, bool bE
  * \return arm_2d_err_t the process result
  */
 extern
-ARM_NONNULL(1,3)
+
 arm_2d_err_t arm_2d_helper_pfb_update_dependency(
                             arm_2d_helper_pfb_t *ptThis, 
                             uint_fast8_t chMask,
@@ -1278,7 +1278,7 @@ arm_2d_err_t arm_2d_helper_pfb_update_dependency(
  *  \param[in] ptPFB the used PFB block
  */
 extern
-ARM_NONNULL(1)
+
 void __arm_2d_helper_pfb_report_rendering_complete( arm_2d_helper_pfb_t *ptThis,
                                                     arm_2d_pfb_t *ptPFB);
 
@@ -1289,7 +1289,7 @@ void __arm_2d_helper_pfb_report_rendering_complete( arm_2d_helper_pfb_t *ptThis,
  * \retval !NULL a valid pfb block 
  */
 extern
-ARM_NONNULL(1)
+
 arm_2d_pfb_t *__arm_2d_helper_pfb_new(arm_2d_helper_pfb_t *ptThis);
 
 /*!
@@ -1298,7 +1298,7 @@ arm_2d_pfb_t *__arm_2d_helper_pfb_new(arm_2d_helper_pfb_t *ptThis);
  * \param[in] ptPFB the target PFB block
  */
 extern
-ARM_NONNULL(1)
+
 void __arm_2d_helper_pfb_free(arm_2d_helper_pfb_t *ptThis, arm_2d_pfb_t *ptPFB);
 
 /*!
@@ -1307,7 +1307,7 @@ void __arm_2d_helper_pfb_free(arm_2d_helper_pfb_t *ptThis, arm_2d_pfb_t *ptPFB);
  * \param[in] ptCFG the configuration structure
  */
 extern
-ARM_NONNULL(1,2)
+
 void arm_2d_helper_3fb_init(arm_2d_helper_3fb_t *ptThis, 
                             const arm_2d_helper_3fb_cfg_t *ptCFG);
 
@@ -1318,7 +1318,7 @@ void arm_2d_helper_3fb_init(arm_2d_helper_3fb_t *ptThis,
  * \param[in] ptThis the helper service control block
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_3fb_report_dma_copy_complete(arm_2d_helper_3fb_t *ptThis);
 
 /*!
@@ -1329,19 +1329,19 @@ void arm_2d_helper_3fb_report_dma_copy_complete(arm_2d_helper_3fb_t *ptThis);
  * \note please only call this function when on vsync event.
  */
 extern
-ARM_NONNULL(1)
+
 void * arm_2d_helper_3fb_get_flush_pointer(arm_2d_helper_3fb_t *ptThis);
 
 /*!
  * \brief please do NOT use this function. It is used by the display adapter.
  */
 extern
-ARM_NONNULL(1,2)
+
 bool __arm_2d_helper_3fb_draw_bitmap(arm_2d_helper_3fb_t *ptThis, 
                                      const arm_2d_pfb_t *ptPFB);
 
 extern
-ARM_NONNULL(1)
+
 uintptr_t arm_2d_helper_3fb_flush_frame(arm_2d_helper_3fb_t *ptThis);
 
 /*!
@@ -1351,7 +1351,7 @@ uintptr_t arm_2d_helper_3fb_flush_frame(arm_2d_helper_3fb_t *ptThis);
  * \param[in] ptScreenSize the screen size
  * \return arm_2d_pfb_t * the output PFB
  */
-ARM_NONNULL(1,2,3)
+
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate90_c8bit( 
                                             arm_2d_pfb_t *ptOrigin, 
                                             arm_2d_pfb_t *ptScratch,
@@ -1363,7 +1363,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate90_c8bit(
  * \param[in] ptScreenSize the screen size
  * \return arm_2d_pfb_t * the output PFB
  */
-ARM_NONNULL(1,2,3)
+
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate180_c8bit( 
                                             arm_2d_pfb_t *ptOrigin, 
                                             arm_2d_pfb_t *ptScratch,
@@ -1375,7 +1375,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate180_c8bit(
  * \param[in] ptScreenSize the screen size
  * \return arm_2d_pfb_t * the output PFB
  */
-ARM_NONNULL(1,2,3)
+
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate270_c8bit( 
                                             arm_2d_pfb_t *ptOrigin, 
                                             arm_2d_pfb_t *ptScratch,
@@ -1388,7 +1388,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate270_c8bit(
  * \param[in] ptScreenSize the screen size
  * \return arm_2d_pfb_t * the output PFB
  */
-ARM_NONNULL(1,2,3)
+
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate90_rgb16( 
                                             arm_2d_pfb_t *ptOrigin, 
                                             arm_2d_pfb_t *ptScratch,
@@ -1401,7 +1401,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate90_rgb16(
  * \param[in] ptScreenSize the screen size
  * \return arm_2d_pfb_t * the output PFB
  */
-ARM_NONNULL(1,2,3)
+
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate180_rgb16( 
                                             arm_2d_pfb_t *ptOrigin, 
                                             arm_2d_pfb_t *ptScratch,
@@ -1414,7 +1414,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate180_rgb16(
  * \param[in] ptScreenSize the screen size
  * \return arm_2d_pfb_t * the output PFB
  */
-ARM_NONNULL(1,2,3)
+
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate270_rgb16( 
                                             arm_2d_pfb_t *ptOrigin, 
                                             arm_2d_pfb_t *ptScratch,
@@ -1427,7 +1427,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate270_rgb16(
  * \param[in] ptScreenSize the screen size
  * \return arm_2d_pfb_t * the output PFB
  */
-ARM_NONNULL(1,2,3)
+
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate90_rgb32( 
                                             arm_2d_pfb_t *ptOrigin, 
                                             arm_2d_pfb_t *ptScratch,
@@ -1439,7 +1439,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate90_rgb32(
  * \param[in] ptScreenSize the screen size
  * \return arm_2d_pfb_t * the output PFB
  */
-ARM_NONNULL(1,2,3)
+
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate180_rgb32( 
                                             arm_2d_pfb_t *ptOrigin, 
                                             arm_2d_pfb_t *ptScratch,
@@ -1452,7 +1452,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate180_rgb32(
  * \param[in] ptScreenSize the screen size
  * \return arm_2d_pfb_t * the output PFB
  */
-ARM_NONNULL(1,2,3)
+
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate270_rgb32( 
                                             arm_2d_pfb_t *ptOrigin, 
                                             arm_2d_pfb_t *ptScratch,
@@ -1471,7 +1471,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate270_rgb32(
  * \retval false the operation is failed.
  */
 extern
-ARM_NONNULL(1,2)
+
 bool arm_2d_helper_pfb_append_dirty_regions_to_list(
                                 arm_2d_region_list_item_t **ppDirtyRegionList, 
                                 arm_2d_region_list_item_t *ptItems,
@@ -1486,7 +1486,7 @@ bool arm_2d_helper_pfb_append_dirty_regions_to_list(
  * \retval false the operation is failed.
  */
 extern
-ARM_NONNULL(1,2)
+
 bool arm_2d_helper_pfb_remove_dirty_regions_from_list(
                                     arm_2d_region_list_item_t **ppDirtyRegionList, 
                                     arm_2d_region_list_item_t *ptItems,
@@ -1500,7 +1500,7 @@ bool arm_2d_helper_pfb_remove_dirty_regions_from_list(
  * \return bool the previous ignore status
  */
 extern
-ARM_NONNULL(1)
+
 bool arm_2d_dirty_region_item_ignore_set(arm_2d_region_list_item_t *ptThis, bool bIgnore);
 
 
@@ -1512,7 +1512,7 @@ bool arm_2d_dirty_region_item_ignore_set(arm_2d_region_list_item_t *ptThis, bool
  * \retval false the dirty region item is in-use.
  */
 extern
-ARM_NONNULL(1)
+
 bool arm_2d_dirty_region_item_ignore_get(arm_2d_region_list_item_t *ptThis);
 
 /*!
@@ -1523,7 +1523,7 @@ bool arm_2d_dirty_region_item_ignore_get(arm_2d_region_list_item_t *ptThis);
  * \param[in] chCount the number of items in the array.
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_pfb_enable_dirty_region_optimization(
                                             arm_2d_helper_pfb_t *ptThis,
                                             arm_2d_region_list_item_t *ptRegions,
@@ -1534,7 +1534,7 @@ void arm_2d_helper_pfb_enable_dirty_region_optimization(
  * \return previous status
  */
 extern
-ARM_NONNULL(1)
+
 bool arm_2d_helper_pfb_disable_dirty_region_optimization(
                                                 arm_2d_helper_pfb_t *ptThis);
 
@@ -1550,7 +1550,7 @@ bool arm_2d_helper_pfb_disable_dirty_region_optimization(
  *            
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_dynamic_dirty_region_on_frame_start(
                                             arm_2d_region_list_item_t *ptThis,
                                             uint8_t chUserRegionIndex);
@@ -1572,7 +1572,7 @@ arm_2d_region_list_item_t *arm_2d_dynamic_dirty_region_init(
  * \param[in] ptThis the target region list item.
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_dynamic_dirty_region_depose(arm_2d_region_list_item_t *ptThis);
 
 /*!
@@ -1585,7 +1585,7 @@ void arm_2d_dynamic_dirty_region_depose(arm_2d_region_list_item_t *ptThis);
  *       the new region you want to cover. 
  */
 extern
-ARM_NONNULL(1)
+
 uint_fast8_t arm_2d_dynamic_dirty_region_wait_next(
                                             arm_2d_region_list_item_t *ptThis);
 
@@ -1603,7 +1603,7 @@ uint_fast8_t arm_2d_dynamic_dirty_region_wait_next(
  * \param[in] chNextUserIndex the next user region index, 0xFF means complete.
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_dynamic_dirty_region_update(arm_2d_region_list_item_t *ptThis,
                                              arm_2d_tile_t *ptTarget,
                                              arm_2d_region_t *ptRegion,
@@ -1617,7 +1617,7 @@ void arm_2d_dynamic_dirty_region_update(arm_2d_region_list_item_t *ptThis,
  *                            user region index will be reset to zero.
  */
 extern 
-ARM_NONNULL(1)
+
 void arm_2d_dynamic_dirty_region_change_user_region_index_only(
                                             arm_2d_region_list_item_t *ptThis,
                                             uint8_t chNextUserIndex);
@@ -1632,12 +1632,12 @@ void arm_2d_dynamic_dirty_region_change_user_region_index_only(
  * \param[in] ppDirtyRegionList the address of the dirty region list
  */
 extern
-ARM_NONNULL(1,2)
+
 void arm_2d_helper_dirty_region_init(
                                 arm_2d_helper_dirty_region_t *ptThis,
                                 arm_2d_region_list_item_t **ppDirtyRegionList);
 extern
-ARM_NONNULL(1,2)
+
 /*!
  * \brief add an array of region items to a dirty region helper 
  * 
@@ -1650,7 +1650,7 @@ void arm_2d_helper_dirty_region_add_items(
                                 arm_2d_helper_dirty_region_item_t *ptItems,
                                 uint_fast16_t hwCount);
 extern
-ARM_NONNULL(1,2)
+
 /*!
  * \brief remove an array of region items to a dirty region helper 
  * 
@@ -1669,7 +1669,7 @@ void arm_2d_helper_dirty_region_remove_items(
  * \return arm_2d_helper_dirty_region_item_t * the region list items
  */
 extern
-ARM_NONNULL(1)
+
 arm_2d_helper_dirty_region_item_t * arm_2d_helper_dirty_region_depose(arm_2d_helper_dirty_region_t *ptThis);
 
 /*!
@@ -1679,7 +1679,7 @@ arm_2d_helper_dirty_region_item_t * arm_2d_helper_dirty_region_depose(arm_2d_hel
  *       handler of a target scene.
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_dirty_region_on_frame_start( 
                                         arm_2d_helper_dirty_region_t *ptThis);
 
@@ -1695,7 +1695,7 @@ void arm_2d_helper_dirty_region_on_frame_start(
  * \return boolean whether the old region and the new region are different.
  */
 extern
-ARM_NONNULL(1,2)
+
 bool __arm_2d_helper_dirty_region_item_update(
                                         arm_2d_helper_dirty_region_item_t *ptThis,
                                         const arm_2d_tile_t *ptTargetTile,
@@ -1712,7 +1712,7 @@ bool __arm_2d_helper_dirty_region_item_update(
  * \param[in] ptExtraRegion the new extra region
  */
 extern
-ARM_NONNULL(1,2)
+
 void arm_2d_helper_dirty_region_item_set_extra_region(
                                         arm_2d_helper_dirty_region_item_t *ptThis,
                                         const arm_2d_tile_t *ptTargetTile,
@@ -1725,7 +1725,7 @@ void arm_2d_helper_dirty_region_item_set_extra_region(
  * \param[in] ptThis the target helper
  * \param[in] ptTargetTile the target tile to draw content
  */
-ARM_NONNULL(1,2)
+
 extern
 void __arm_2d_helper_dirty_region_update_dirty_regions(
                                         arm_2d_helper_dirty_region_t *ptThis,
@@ -1742,7 +1742,7 @@ void __arm_2d_helper_dirty_region_update_dirty_regions(
  *            to update
  */
 extern
-ARM_NONNULL(1,2)
+
 void __arm_2d_helper_dirty_region_update_dirty_regions2(
                                         arm_2d_helper_dirty_region_t *ptThis,
                                         const arm_2d_tile_t *ptTargetTile,
@@ -1757,7 +1757,7 @@ void __arm_2d_helper_dirty_region_update_dirty_regions2(
  * \param[in] bEnable whether enable this feature.
  * \return boolean the original setting
  */
-ARM_NONNULL(1)
+
 bool arm_2d_helper_dirty_region_item_force_to_use_minimal_enclosure(
                                         arm_2d_helper_dirty_region_item_t *ptThis,
                                         bool bEnable);
@@ -1771,7 +1771,7 @@ bool arm_2d_helper_dirty_region_item_force_to_use_minimal_enclosure(
  * \return boolean the original setting
  */
 extern
-ARM_NONNULL(1)
+
 bool arm_2d_helper_dirty_region_force_to_use_minimal_enclosure(
                                         arm_2d_helper_dirty_region_t *ptThis,
                                         bool bEnable);
@@ -1784,7 +1784,7 @@ bool arm_2d_helper_dirty_region_force_to_use_minimal_enclosure(
  * \return boolean the original setting
  */
 extern
-ARM_NONNULL(1)
+
 bool arm_2d_helper_dirty_region_suspend_update(
                                         arm_2d_helper_dirty_region_t *ptThis,
                                         bool bSuspend);
@@ -1797,7 +1797,7 @@ bool arm_2d_helper_dirty_region_suspend_update(
  * \param[in] bSuspend whether suspend the update.
  * \return boolean the original setting
  */
-ARM_NONNULL(1)
+
 bool arm_2d_helper_dirty_region_item_suspend_update(
                                         arm_2d_helper_dirty_region_item_t *ptThis,
                                         bool bSuspend);
@@ -1815,7 +1815,7 @@ bool arm_2d_helper_dirty_region_item_suspend_update(
  * \param[in] ppDirtyRegionList the address of the dirty region list
  */
 extern
-ARM_NONNULL(1,2,5)
+
 void arm_2d_helper_transform_init(arm_2d_helper_transform_t *ptThis,
                                   arm_2d_op_t *ptTransformOP,
                                   float fAngleStep,
@@ -1828,7 +1828,7 @@ void arm_2d_helper_transform_init(arm_2d_helper_transform_t *ptThis,
  * \param[in] ptThis the target helper
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_transform_depose(arm_2d_helper_transform_t *ptThis);
 
 /*!
@@ -1839,7 +1839,7 @@ void arm_2d_helper_transform_depose(arm_2d_helper_transform_t *ptThis);
  *       handler of a target scene.
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_transform_on_frame_begin(arm_2d_helper_transform_t *ptThis);
 
 /*!
@@ -1851,7 +1851,7 @@ void arm_2d_helper_transform_on_frame_begin(arm_2d_helper_transform_t *ptThis);
  * \param[in] ptThis the target helper
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_transform_force_update(arm_2d_helper_transform_t *ptThis);
 
 /*!
@@ -1863,7 +1863,7 @@ void arm_2d_helper_transform_force_update(arm_2d_helper_transform_t *ptThis);
  * \return boolean the original setting
  */
 extern
-ARM_NONNULL(1)
+
 bool arm_2d_helper_transform_force_to_use_minimal_enclosure(
                                             arm_2d_helper_transform_t *ptThis,
                                             bool bEnable);
@@ -1876,7 +1876,7 @@ bool arm_2d_helper_transform_force_to_use_minimal_enclosure(
  * \return boolean the original setting
  */
 extern
-ARM_NONNULL(1)
+
 bool arm_2d_helper_transform_suspend_update(arm_2d_helper_transform_t *ptThis,
                                             bool bEnable);
 
@@ -1890,7 +1890,7 @@ bool arm_2d_helper_transform_suspend_update(arm_2d_helper_transform_t *ptThis,
  *       and the new value is larger than the minimal acceptable mount.
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_transform_update_value(  arm_2d_helper_transform_t *ptThis,
                                             float fAngle,
                                             float fScale);
@@ -1903,7 +1903,7 @@ void arm_2d_helper_transform_update_value(  arm_2d_helper_transform_t *ptThis,
  * \param[in] bIsNewFrame whether this is a new frame
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_transform_update_dirty_regions(
                                     arm_2d_helper_transform_t *ptThis,
                                     const arm_2d_region_t *ptCanvas,
@@ -1923,7 +1923,7 @@ void arm_2d_helper_transform_update_dirty_regions(
  * \param[in] fScaleStep the minimal acceptable scale ratio change.
  */
 extern
-ARM_NONNULL(1,2,3)
+
 void arm_2d_helper_dirty_region_transform_init(
                                 arm_2d_helper_dirty_region_transform_t *ptThis,
                                 arm_2d_helper_dirty_region_t *ptHelper,
@@ -1937,7 +1937,7 @@ void arm_2d_helper_dirty_region_transform_init(
  * \param[in] ptThis the target helper
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_dirty_region_transform_depose(
                                 arm_2d_helper_dirty_region_transform_t *ptThis);
 
@@ -1950,7 +1950,7 @@ void arm_2d_helper_dirty_region_transform_depose(
  *       handler of a target scene.
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_dirty_region_transform_on_frame_start(
                                 arm_2d_helper_dirty_region_transform_t *ptThis);
 
@@ -1963,7 +1963,7 @@ void arm_2d_helper_dirty_region_transform_on_frame_start(
  * \param[in] ptThis the target helper
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_dirty_region_transform_force_update(
                                 arm_2d_helper_dirty_region_transform_t *ptThis);
 
@@ -1976,7 +1976,7 @@ void arm_2d_helper_dirty_region_transform_force_update(
  * \return boolean the original setting
  */
 extern
-ARM_NONNULL(1)
+
 bool arm_2d_helper_dirty_region_transform_force_to_use_minimal_enclosure(
                                 arm_2d_helper_dirty_region_transform_t *ptThis,
                                 bool bEnable);
@@ -1989,7 +1989,7 @@ bool arm_2d_helper_dirty_region_transform_force_to_use_minimal_enclosure(
  * \return boolean the original setting
  */
 extern
-ARM_NONNULL(1)
+
 bool arm_2d_helper_dirty_region_transform_suspend_update(
                                 arm_2d_helper_dirty_region_transform_t *ptThis,
                                 bool bEnable);
@@ -2004,7 +2004,7 @@ bool arm_2d_helper_dirty_region_transform_suspend_update(
  *       and the new value is larger than the minimal acceptable mount.
  */
 extern
-ARM_NONNULL(1)
+
 void __arm_2d_helper_dirty_region_transform_update_value0(  
                                     arm_2d_helper_dirty_region_transform_t *ptThis,
                                     float fAngle,
@@ -2021,7 +2021,7 @@ void __arm_2d_helper_dirty_region_transform_update_value0(
  *       and the new value is larger than the minimal acceptable mount.
  */
 extern
-ARM_NONNULL(1)
+
 void __arm_2d_helper_dirty_region_transform_update_value1(  
                                     arm_2d_helper_dirty_region_transform_t *ptThis,
                                     float fAngle,
@@ -2036,7 +2036,7 @@ void __arm_2d_helper_dirty_region_transform_update_value1(
  * \param[in] bIsNewFrame whether this is a new frame
  */
 extern
-ARM_NONNULL(1)
+
 void arm_2d_helper_dirty_region_transform_update(
                                 arm_2d_helper_dirty_region_transform_t *ptThis,
                                 const arm_2d_region_t *ptCanvas,

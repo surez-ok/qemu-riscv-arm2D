@@ -83,7 +83,7 @@ bool __text_box_get_and_analyze_one_line(text_box_t *ptThis,
                                          int16_t iMaxLineWidth);
 
 static
-ARM_NONNULL(1)
+
 int32_t __text_box_skip_tail_invisible_chars(   text_box_t *ptThis, 
                                                 int32_t nStartPositon);
 
@@ -104,7 +104,7 @@ bool __c_string_io_eof( text_box_t *ptTextBox,
                         uintptr_t pObj);
 
 static
-ARM_NONNULL(1)
+
 bool __text_box_detect_brick(   uint8_t *pchPT, 
                                 __text_box_char_type_t tType,
                                 __text_box_line_info_t *ptLineInfo,
@@ -113,7 +113,7 @@ bool __text_box_detect_brick(   uint8_t *pchPT,
                                 int16_t iPureCharWidth);
 
 static
-ARM_NONNULL(1)
+
 void __text_box_update(text_box_t *ptThis);
 
 /*============================ LOCAL VARIABLES ===============================*/
@@ -215,7 +215,7 @@ static void __text_box_context_invalid_all(text_box_t *ptThis)
 #endif
 }
 
-ARM_NONNULL(1,2)
+
 void text_box_init( text_box_t *ptThis,
                     text_box_cfg_t *ptCFG)
 {
@@ -244,7 +244,7 @@ void text_box_init( text_box_t *ptThis,
     text_box_set_scale(ptThis, ptCFG->fScale);
 }
 
-ARM_NONNULL(1)
+
 float text_box_set_scale(text_box_t *ptThis, float fScale)
 {
     float fOldScale = this.tCFG.fScale;
@@ -257,13 +257,13 @@ float text_box_set_scale(text_box_t *ptThis, float fScale)
     return fOldScale;
 }
 
-ARM_NONNULL(1)
+
 float text_box_get_scale(text_box_t *ptThis)
 {
     return this.tCFG.fScale;
 }
 
-ARM_NONNULL(1)
+
 void text_box_on_load( text_box_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -276,7 +276,7 @@ void text_box_on_load( text_box_t *ptThis)
     }
 }
 
-ARM_NONNULL(1)
+
 void text_box_depose( text_box_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -289,14 +289,14 @@ void text_box_depose( text_box_t *ptThis)
     }
 }
 
-ARM_NONNULL(1)
+
 void text_box_on_frame_start( text_box_t *ptThis)
 {
     assert(NULL != ptThis);
 
 }
 
-ARM_NONNULL(1)
+
 void text_box_on_frame_complete( text_box_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -304,7 +304,7 @@ void text_box_on_frame_complete( text_box_t *ptThis)
 }
 
 static
-ARM_NONNULL(1)
+
 int32_t __text_box_set_start_line(text_box_t *ptThis, int32_t iStartLine)
 {
     assert(NULL != ptThis);
@@ -330,21 +330,21 @@ int32_t __text_box_set_start_line(text_box_t *ptThis, int32_t iStartLine)
     return iOldStartLine;
 }
 
-ARM_NONNULL(1)
+
 int32_t text_box_get_start_line(text_box_t *ptThis)
 {
     assert(NULL != ptThis);
     return this.Request.nTargetStartLineReq;
 }
 
-ARM_NONNULL(1)
+
 int16_t text_box_get_line_height(text_box_t *ptThis)
 {
     assert(NULL != ptThis);
     return this.iLineHeight;
 }
 
-ARM_NONNULL(1)
+
 int32_t text_box_set_start_line(text_box_t *ptThis, int32_t iStartLine)
 {
     int32_t iOldStartLine = 0;
@@ -362,14 +362,14 @@ int32_t text_box_set_start_line(text_box_t *ptThis, int32_t iStartLine)
     return iOldStartLine;
 }
 
-ARM_NONNULL(1)
+
 bool text_box_has_end_of_stream_been_reached(text_box_t *ptThis)
 {
     assert(NULL != ptThis);
     return this.Request.bHasEndOfStreamBeenReached;
 }
 
-ARM_NONNULL(1)
+
 int64_t text_box_set_scrolling_position(text_box_t *ptThis, int64_t lPostion)
 {
     assert(NULL != ptThis);
@@ -388,7 +388,7 @@ int64_t text_box_set_scrolling_position(text_box_t *ptThis, int64_t lPostion)
     return lOldPosition;
 }
 
-ARM_NONNULL(1)
+
 int64_t text_box_set_scrolling_position_offset(text_box_t *ptThis, int16_t iOffset)
 {
     assert(NULL != ptThis);
@@ -409,7 +409,7 @@ int64_t text_box_set_scrolling_position_offset(text_box_t *ptThis, int16_t iOffs
 }
 
 static
-ARM_NONNULL(1,2)
+
 void __text_box_draw_line(text_box_t *ptThis,
                           __text_box_line_info_t *ptLineInfo,
                           const arm_2d_tile_t *ptTile,
@@ -563,13 +563,13 @@ void __text_box_draw_line(text_box_t *ptThis,
     }
 }
 
-ARM_NONNULL(1)
+
 int16_t text_box_get_line_per_page(text_box_t *ptThis)
 {
     return this.iLinesPerPage;
 }
 
-ARM_NONNULL(1)
+
 int16_t text_box_get_current_line_count(text_box_t *ptThis)
 {
     return this.nMaxLines;
@@ -577,7 +577,7 @@ int16_t text_box_get_current_line_count(text_box_t *ptThis)
 
 #if __ARM_2D_CFG_CONTROL_TEXT_BOX_USE_CONTEXT__
 static
-ARM_NONNULL(1,4)
+
 void __text_box_save_context(   __text_box_context_t *ptContext, 
                                 int16_t iLineVerticalOffset,
                                 int32_t nPosition,
@@ -602,7 +602,7 @@ void __text_box_save_context(   __text_box_context_t *ptContext,
 }
 
 static
-ARM_NONNULL(1,2)
+
 __text_box_context_t * 
 __text_box_is_context_fulfill_requirement(  text_box_t *ptThis,
                                             arm_2d_region_t *ptPFBRegion,
@@ -660,7 +660,7 @@ __text_box_is_context_fulfill_requirement(  text_box_t *ptThis,
 }
 #endif
 
-ARM_NONNULL(1)
+
 void text_box_show( text_box_t *ptThis,
                     const arm_2d_tile_t *ptTile, 
                     const arm_2d_region_t *ptRegion,
@@ -1026,7 +1026,7 @@ label_context_entry_point:
  * \return bool whether detect a brick
  */
 static
-ARM_NONNULL(1)
+
 bool __text_box_detect_brick(   uint8_t *pchPT, 
                                 __text_box_char_type_t tType,
                                 __text_box_line_info_t *ptLineInfo,
@@ -1283,7 +1283,7 @@ bool __text_box_get_and_analyze_one_line(text_box_t *ptThis,
 }
 
 static
-ARM_NONNULL(1)
+
 int32_t __text_box_skip_tail_invisible_chars(text_box_t *ptThis, int32_t nStartPositon)
 {
     assert(NULL != ptThis);
@@ -1342,7 +1342,7 @@ int32_t __text_box_skip_tail_invisible_chars(text_box_t *ptThis, int32_t nStartP
     return __text_box_get_current_position(ptThis);
 }
 
-ARM_NONNULL(1)
+
 int32_t text_box_get_line_count(text_box_t *ptThis, int16_t iLineWidth)
 {
     assert(NULL != ptThis);
@@ -1386,7 +1386,7 @@ int32_t text_box_get_line_count(text_box_t *ptThis, int16_t iLineWidth)
 }
 
 static
-ARM_NONNULL(1)
+
 void __text_box_update(text_box_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -1445,7 +1445,7 @@ void __text_box_update(text_box_t *ptThis)
     __text_box_context_invalid_all(ptThis);
 }
 
-ARM_NONNULL(1)
+
 void text_box_update(text_box_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -1457,7 +1457,7 @@ void text_box_update(text_box_t *ptThis)
     }
 }
 
-ARM_NONNULL(1,2)
+
 text_box_c_str_reader_t *text_box_c_str_reader_init(
                                                 text_box_c_str_reader_t *ptThis,
                                                 const char *pchString,

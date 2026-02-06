@@ -217,35 +217,35 @@ const text_box_io_handler_t TEXT_BOX_IO_C_STRING_READER;
 /*============================ PROTOTYPES ====================================*/
 
 extern
-ARM_NONNULL(1)
+
 void text_box_init( text_box_t *ptThis,
                           text_box_cfg_t *ptCFG);
 extern
-ARM_NONNULL(1)
+
 void text_box_depose( text_box_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 float text_box_set_scale(text_box_t *ptThis, float fScale);
 
 extern
-ARM_NONNULL(1)
+
 float text_box_get_scale(text_box_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void text_box_on_load( text_box_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void text_box_on_frame_start( text_box_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void text_box_on_frame_complete( text_box_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 void text_box_show( text_box_t *ptThis,
                     const arm_2d_tile_t *ptTile, 
                     const arm_2d_region_t *ptRegion,
@@ -258,31 +258,31 @@ void text_box_show( text_box_t *ptThis,
  * \param[in] ptThis the target text box object
  */
 extern
-ARM_NONNULL(1)
+
 void text_box_update(text_box_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 int32_t text_box_set_start_line(text_box_t *ptThis, int32_t iStartLine);
 
 extern
-ARM_NONNULL(1)
+
 int32_t text_box_get_start_line(text_box_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 int64_t text_box_set_scrolling_position(text_box_t *ptThis, int64_t lPostion);
 
 extern
-ARM_NONNULL(1)
+
 int64_t text_box_set_scrolling_position_offset(text_box_t *ptThis, int16_t iOffset);
 
 extern
-ARM_NONNULL(1)
+
 bool text_box_has_end_of_stream_been_reached(text_box_t *ptThis);
 
 extern
-ARM_NONNULL(1)
+
 int16_t text_box_get_line_per_page(text_box_t *ptThis);
 
 /*! 
@@ -291,7 +291,7 @@ int16_t text_box_get_line_per_page(text_box_t *ptThis);
  *       value is the exact line count of the target text.
  */
 extern
-ARM_NONNULL(1)
+
 int16_t text_box_get_current_line_count(text_box_t *ptThis);
 
 /*!
@@ -306,15 +306,15 @@ int16_t text_box_get_current_line_count(text_box_t *ptThis);
  * \retval >=0 the line count under given line width.
  */
 extern
-ARM_NONNULL(1)
+
 int32_t text_box_get_line_count(text_box_t *ptThis, int16_t iLineWidth);
 
 extern
-ARM_NONNULL(1)
+
 int16_t text_box_get_line_height(text_box_t *ptThis);
 
 extern
-ARM_NONNULL(1,2)
+
 text_box_c_str_reader_t *text_box_c_str_reader_init(
                                                 text_box_c_str_reader_t *ptThis,
                                                 const char *pchString,

@@ -239,7 +239,7 @@ void __arm_2d_impl_ccca8888_tile_fill_to_gray8(
 
 
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_opacity_only(
                                         arm_2d_op_src_opc_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -511,7 +511,7 @@ void __arm_2d_impl_ccca8888_tile_fill_to_rgb565(
 
 
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_opacity_only(
                                         arm_2d_op_src_opc_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -783,7 +783,7 @@ void __arm_2d_impl_ccca8888_tile_fill_to_cccn888(
 
 
 
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_opacity_only(
                                         arm_2d_op_src_opc_t *ptOP,
                                         const arm_2d_tile_t *ptSource,

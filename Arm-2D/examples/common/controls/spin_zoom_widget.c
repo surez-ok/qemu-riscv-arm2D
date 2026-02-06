@@ -181,7 +181,7 @@ spin_zoom_widget_mode_t SPIN_ZOOM_MODE_TILE_WITH_COLOUR_KEYING = {
 
 /*============================ IMPLEMENTATION ================================*/
 
-ARM_NONNULL(1,2)
+
 void spin_zoom_widget_init( spin_zoom_widget_t *ptThis,
                             spin_zoom_widget_cfg_t *ptCFG)
 {
@@ -193,7 +193,7 @@ void spin_zoom_widget_init( spin_zoom_widget_t *ptThis,
     ARM_2D_OP_INIT(this.OPCODE);
 }
 
-ARM_NONNULL(1)
+
 void spin_zoom_widget_depose( spin_zoom_widget_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -206,7 +206,7 @@ void spin_zoom_widget_depose( spin_zoom_widget_t *ptThis)
     ARM_2D_OP_DEPOSE(this.OPCODE);
 }
 
-ARM_NONNULL(1)
+
 void spin_zoom_widget_on_load( spin_zoom_widget_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -233,7 +233,7 @@ void spin_zoom_widget_on_load( spin_zoom_widget_t *ptThis)
     }
 }
 
-ARM_NONNULL(1)
+
 void spin_zoom_widget_on_frame_start_xy(spin_zoom_widget_t *ptThis, 
                                         int32_t nValue, 
                                         float fScaleX, 
@@ -263,7 +263,7 @@ void spin_zoom_widget_on_frame_start_xy(spin_zoom_widget_t *ptThis,
     }
 }
 
-ARM_NONNULL(1)
+
 void spin_zoom_widget_on_frame_start( spin_zoom_widget_t *ptThis, int32_t nValue, float fScale)
 {
     spin_zoom_widget_on_frame_start_xy(ptThis, nValue, fScale, fScale);
@@ -288,14 +288,14 @@ float __spin_zoom_valid_value(spin_zoom_widget_t *ptThis, float fValue)
     return fValue;
 }
 
-ARM_NONNULL(1)
+
 float spin_zoom_valid_value(spin_zoom_widget_t *ptThis, float fValue)
 {
     assert(NULL != ptThis);
     return __spin_zoom_valid_value(ptThis, fValue);
 }
 
-ARM_NONNULL(1)
+
 void spin_zoom_widget_on_frame_start_xy_f32(spin_zoom_widget_t *ptThis, 
                                             float fValue, 
                                             float fScaleX, 
@@ -327,20 +327,20 @@ void spin_zoom_widget_on_frame_start_xy_f32(spin_zoom_widget_t *ptThis,
     }
 }
 
-ARM_NONNULL(1)
+
 void spin_zoom_widget_on_frame_start_f32( spin_zoom_widget_t *ptThis, float fValue, float fScale)
 {
     spin_zoom_widget_on_frame_start_xy_f32(ptThis, fValue, fScale, fScale);
 }
 
-ARM_NONNULL(1)
+
 void spin_zoom_widget_on_frame_complete(spin_zoom_widget_t *ptThis)
 {
     assert(NULL != ptThis);
 
 }
 
-ARM_NONNULL(1,2)
+
 void spin_zoom_widget_update_transform_mode(
                                     spin_zoom_widget_t *ptThis, 
                                     spin_zoom_widget_mode_t *ptTransformMode)
@@ -351,7 +351,7 @@ void spin_zoom_widget_update_transform_mode(
     this.Request.ptTransformMode = ptTransformMode;
 }
 
-ARM_NONNULL(1)
+
 void spin_zoom_widget_set_angle_offset(
                                     spin_zoom_widget_t *ptThis, 
                                     float fAngleOffset)
@@ -362,7 +362,7 @@ void spin_zoom_widget_set_angle_offset(
 }
 
 
-ARM_NONNULL(1,2)
+
 void spin_zoom_widget_show_with_normal_pivot(   spin_zoom_widget_t *ptThis,
                                                 const arm_2d_tile_t *ptTile,
                                                 const arm_2d_region_t *ptRegion,
@@ -398,7 +398,7 @@ void spin_zoom_widget_show_with_normal_pivot(   spin_zoom_widget_t *ptThis,
         ));
 }
 
-ARM_NONNULL(1,2)
+
 void spin_zoom_widget_show_with_fp_pivot( spin_zoom_widget_t *ptThis,
                                             const arm_2d_tile_t *ptTile,
                                             const arm_2d_region_t *ptRegion,
@@ -426,14 +426,14 @@ void spin_zoom_widget_show_with_fp_pivot( spin_zoom_widget_t *ptThis,
         ));
 }
 
-ARM_NONNULL(1)
+
 void spin_zoom_widget_set_colour( spin_zoom_widget_t *ptThis, COLOUR_INT tColour)
 {
     assert(NULL != ptThis);
     this.tCFG.Source.tColourToFill = tColour;
 }
 
-ARM_NONNULL(1)
+
 void spin_zoom_widget_set_source(   spin_zoom_widget_t  *ptThis, 
                                     const arm_2d_tile_t *ptSource,
                                     const arm_2d_tile_t *ptMask,
@@ -447,7 +447,7 @@ void spin_zoom_widget_set_source(   spin_zoom_widget_t  *ptThis,
     this.tCFG.bUseFloatPointInCentre = false;
 }
 
-ARM_NONNULL(1)
+
 void spin_zoom_widget_set_source_f32(   spin_zoom_widget_t *ptThis, 
                                         const arm_2d_tile_t *ptSource,
                                         const arm_2d_tile_t *ptMask,
@@ -463,14 +463,14 @@ void spin_zoom_widget_set_source_f32(   spin_zoom_widget_t *ptThis,
 
 
 
-ARM_NONNULL(1)
+
 float spin_zoom_widget_get_current_angle(spin_zoom_widget_t *ptThis)
 {
     assert(NULL != ptThis);
     return this.tHelper.fAngle - this.Request.fAngleOffset;
 }
 
-ARM_NONNULL(1)
+
 float spin_zoom_widget_get_actual_angle(spin_zoom_widget_t *ptThis)
 {
     assert(NULL != ptThis);

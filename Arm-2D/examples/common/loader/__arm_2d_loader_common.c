@@ -248,7 +248,7 @@ bool __file_exists(const char *path, const char *pchMode)
     return false;
 }
 
-ARM_NONNULL(1, 2)
+
 arm_2d_err_t arm_loader_io_file_init(   arm_loader_io_file_t *ptThis, 
                                         const char *pchFilePath)
 {
@@ -321,7 +321,7 @@ size_t __arm_loader_io_fread(   uintptr_t pTarget,
 }
 
 
-ARM_NONNULL(1, 2)
+
 arm_2d_err_t arm_loader_io_binary_init( arm_loader_io_binary_t *ptThis, 
                                         const uint8_t *pchBinary,
                                         size_t tSize)
@@ -337,7 +337,7 @@ arm_2d_err_t arm_loader_io_binary_init( arm_loader_io_binary_t *ptThis,
     return ARM_2D_ERR_NONE;
 }
 
-ARM_NONNULL(1)
+
 arm_2d_err_t arm_loader_io_rom_init( arm_loader_io_binary_t *ptThis, 
                                      uintptr_t nAddress,
                                      size_t tSize)
@@ -485,7 +485,7 @@ size_t __arm_loader_io_rom_read(uintptr_t pTarget, void *ptLoader, uint8_t *pchB
 }
 
 
-ARM_NONNULL(1)
+
 arm_2d_err_t arm_loader_io_window_init( arm_loader_io_window_t *ptThis, 
                                         uint8_t *pchBuffer,
                                         uint16_t hwSize,
@@ -574,7 +574,7 @@ void __arm_loader_io_window_on_frame_start(uintptr_t pTarget, void *ptLoader)
     } while(true);
 }
 
-ARM_NONNULL(1,2)
+
 void arm_loader_io_window_enqueue(  arm_loader_io_window_t *ptThis, 
                                     void *pBuffer, 
                                     size_t tSize)

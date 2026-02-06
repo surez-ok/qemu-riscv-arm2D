@@ -679,7 +679,7 @@ typedef struct arm_2d_op_tile_cp_src_msk_trans_msk_des_msk_opa_t {
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_gray8_tile_copy_with_transformed_mask_source_mask__prepare(
                                         arm_2d_op_tile_cp_src_msk_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptTransMask,
@@ -703,7 +703,7 @@ arm_2d_err_t arm_2dp_gray8_tile_copy_with_transformed_mask_source_mask__prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_gray8_tile_copy_with_transformed_mask_source_mask__and_opacity_prepare(
                                         arm_2d_op_tile_cp_src_msk_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptTransMask,
@@ -728,7 +728,7 @@ arm_2d_err_t arm_2dp_gray8_tile_copy_with_transformed_mask_source_mask__and_opac
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_gray8_tile_copy_with_transformed_mask_source_mask__and_target_mask_prepare(
                                         arm_2d_op_tile_cp_src_msk_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptTransMask,
@@ -754,7 +754,7 @@ arm_2d_err_t arm_2dp_gray8_tile_copy_with_transformed_mask_source_mask__and_targ
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_gray8_tile_copy_with_transformed_mask_source_mask__target_mask_and_opacity_prepare(
                                         arm_2d_op_tile_cp_src_msk_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptTransMask,
@@ -779,7 +779,7 @@ arm_2d_err_t arm_2dp_gray8_tile_copy_with_transformed_mask_source_mask__target_m
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_rgb565_tile_copy_with_transformed_mask_source_mask__prepare(
                                         arm_2d_op_tile_cp_src_msk_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptTransMask,
@@ -803,7 +803,7 @@ arm_2d_err_t arm_2dp_rgb565_tile_copy_with_transformed_mask_source_mask__prepare
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_rgb565_tile_copy_with_transformed_mask_source_mask__and_opacity_prepare(
                                         arm_2d_op_tile_cp_src_msk_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptTransMask,
@@ -828,7 +828,7 @@ arm_2d_err_t arm_2dp_rgb565_tile_copy_with_transformed_mask_source_mask__and_opa
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_rgb565_tile_copy_with_transformed_mask_source_mask__and_target_mask_prepare(
                                         arm_2d_op_tile_cp_src_msk_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptTransMask,
@@ -854,7 +854,7 @@ arm_2d_err_t arm_2dp_rgb565_tile_copy_with_transformed_mask_source_mask__and_tar
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_rgb565_tile_copy_with_transformed_mask_source_mask__target_mask_and_opacity_prepare(
                                         arm_2d_op_tile_cp_src_msk_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptTransMask,
@@ -879,7 +879,7 @@ arm_2d_err_t arm_2dp_rgb565_tile_copy_with_transformed_mask_source_mask__target_
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_cccn888_tile_copy_with_transformed_mask_source_mask__prepare(
                                         arm_2d_op_tile_cp_src_msk_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptTransMask,
@@ -903,7 +903,7 @@ arm_2d_err_t arm_2dp_cccn888_tile_copy_with_transformed_mask_source_mask__prepar
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_cccn888_tile_copy_with_transformed_mask_source_mask__and_opacity_prepare(
                                         arm_2d_op_tile_cp_src_msk_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptTransMask,
@@ -928,7 +928,7 @@ arm_2d_err_t arm_2dp_cccn888_tile_copy_with_transformed_mask_source_mask__and_op
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_cccn888_tile_copy_with_transformed_mask_source_mask__and_target_mask_prepare(
                                         arm_2d_op_tile_cp_src_msk_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptTransMask,
@@ -954,7 +954,7 @@ arm_2d_err_t arm_2dp_cccn888_tile_copy_with_transformed_mask_source_mask__and_ta
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_2d_err_t arm_2dp_cccn888_tile_copy_with_transformed_mask_source_mask__target_mask_and_opacity_prepare(
                                         arm_2d_op_tile_cp_src_msk_trans_msk_des_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptTransMask,

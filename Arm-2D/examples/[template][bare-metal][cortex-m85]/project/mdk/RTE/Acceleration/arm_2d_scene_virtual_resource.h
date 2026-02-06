@@ -94,7 +94,7 @@ ARM_PRIVATE(
 /*============================ GLOBAL VARIABLES ==============================*/
 /*============================ PROTOTYPES ====================================*/
 
-ARM_NONNULL(1)
+
 extern
 user_scene_virtual_resource_t *__arm_2d_scene_virtual_resource_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_virtual_resource_t *ptScene);

@@ -119,7 +119,7 @@ arm_fsm_rt_t __arm_2d_text_list_draw_list_core_item(
     return arm_fsm_rt_cpl;
 }
 
-ARM_NONNULL(1,2,3)
+
 arm_2d_err_t __text_list_init(  text_list_t *ptThis, 
                                 text_list_cfg_t *ptCFG,
                                 arm_2d_i_list_region_calculator_t *ptCalculator)
@@ -164,7 +164,7 @@ arm_2d_err_t __text_list_init(  text_list_t *ptThis,
 }
 
 
-ARM_NONNULL(1)
+
 void text_list_depose(text_list_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -173,7 +173,7 @@ void text_list_depose(text_list_t *ptThis)
 }
 
 
-ARM_NONNULL(1)
+
 void text_list_on_frame_start(text_list_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -181,7 +181,7 @@ void text_list_on_frame_start(text_list_t *ptThis)
     __simple_list_on_frame_start(&this.use_as____simple_list_t);
 }
 
-ARM_NONNULL(1,2)
+
 arm_fsm_rt_t text_list_show(  text_list_t *ptThis,
                                 const arm_2d_tile_t *ptTile, 
                                 const arm_2d_region_t *ptRegion, 
@@ -197,7 +197,7 @@ arm_fsm_rt_t text_list_show(  text_list_t *ptThis,
 }
 
 
-ARM_NONNULL(1)
+
 void text_list_move_selection( text_list_t *ptThis,
                                 int16_t iSteps,
                                 int32_t nFinishInMs)
@@ -207,14 +207,14 @@ void text_list_move_selection( text_list_t *ptThis,
                                     nFinishInMs);
 }
 
-ARM_NONNULL(1)
+
 uint16_t text_list_get_selected_item_id(text_list_t *ptThis)
 {
     return __simple_list_get_selected_item_id(&this.use_as____simple_list_t);
 }
 
 
-ARM_NONNULL(1)
+
 __disp_string_t text_list_get_item_string(text_list_t *ptThis, uint_fast16_t hwItemID)
 {
     static const __disp_string_t c_strDefaultString = "";
@@ -231,20 +231,20 @@ __disp_string_t text_list_get_item_string(text_list_t *ptThis, uint_fast16_t hwI
     return tString;
 }
 
-ARM_NONNULL(1)
+
 uint16_t text_list_get_list_item_count(text_list_t *ptThis)
 {
     return __simple_list_get_list_item_count(&this.use_as____simple_list_t);
 }
 
-ARM_NONNULL(1)
+
 void text_list_request_redraw_list(text_list_t *ptThis) 
 {
     assert(NULL != ptThis);
     __simple_list_request_redraw_list(&this.use_as____simple_list_t);
 }
 
-ARM_NONNULL(1)
+
 void text_list_request_redraw_selected_item(text_list_t *ptThis)
 {
     assert(NULL != ptThis);

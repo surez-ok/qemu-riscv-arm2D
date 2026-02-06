@@ -68,7 +68,7 @@
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-ARM_NONNULL(1)
+
 void dynamic_nebula_init( dynamic_nebula_t *ptThis, dynamic_nebula_cfg_t *ptCFG)
 {
     assert(NULL != ptThis);
@@ -114,7 +114,7 @@ void dynamic_nebula_init( dynamic_nebula_t *ptThis, dynamic_nebula_cfg_t *ptCFG)
 }
 
 extern
-ARM_NONNULL(1,2)
+
 int16_t dynamic_nebula_get_particle_distance(dynamic_nebula_t *ptThis, dynamic_nebula_particle_t *ptParticle)
 {
     assert(NULL != ptThis);
@@ -123,7 +123,7 @@ int16_t dynamic_nebula_get_particle_distance(dynamic_nebula_t *ptThis, dynamic_n
     return (int16_t)ptParticle->fOffset + this.tCFG.iRadius - this.tCFG.iVisibleRingWidth;
 }
 
-ARM_NONNULL(1)
+
 int16_t dynamic_nebula_get_radius(dynamic_nebula_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -131,14 +131,14 @@ int16_t dynamic_nebula_get_radius(dynamic_nebula_t *ptThis)
     return this.tCFG.iRadius;
 }
 
-ARM_NONNULL(1)
+
 void dynamic_nebula_depose( dynamic_nebula_t *ptThis)
 {
     assert(NULL != ptThis);
     
 }
 
-ARM_NONNULL(1)
+
 void dynamic_nebula_show(   dynamic_nebula_t *ptThis,
                             const arm_2d_tile_t *ptTile, 
                             const arm_2d_region_t *ptRegion,

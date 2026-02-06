@@ -71,7 +71,7 @@ const arm_2d_tile_t c_tileWhiteDotMask;
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-ARM_NONNULL(1,2)
+
 void progress_bar_round_init( progress_bar_round_t *ptThis,
                           progress_bar_round_cfg_t *ptCFG)
 {
@@ -86,7 +86,7 @@ void progress_bar_round_init( progress_bar_round_t *ptThis,
     }
 }
 
-ARM_NONNULL(1)
+
 void progress_bar_round_depose( progress_bar_round_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -100,7 +100,7 @@ void progress_bar_round_depose( progress_bar_round_t *ptThis)
     }
 }
 
-ARM_NONNULL(1)
+
 void progress_bar_round_on_load( progress_bar_round_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -117,7 +117,7 @@ void progress_bar_round_on_load( progress_bar_round_t *ptThis)
     }
 }
 
-ARM_NONNULL(1)
+
 void progress_bar_round_on_frame_start( progress_bar_round_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -127,14 +127,14 @@ void progress_bar_round_on_frame_start( progress_bar_round_t *ptThis)
     
 }
 
-ARM_NONNULL(1)
+
 void progress_bar_round_on_frame_complete( progress_bar_round_t *ptThis)
 {
     assert(NULL != ptThis);
     
 }
 
-ARM_NONNULL(1)
+
 void progress_bar_round_set_circle_mask(progress_bar_round_t *ptThis, 
                                         const arm_2d_tile_t *ptCircleMask)
 {
@@ -150,7 +150,7 @@ void progress_bar_round_set_circle_mask(progress_bar_round_t *ptThis,
 
 }
 
-ARM_NONNULL(1, 2)
+
 arm_2d_region_t progress_bar_round_show(   progress_bar_round_t *ptThis,
                                 const arm_2d_tile_t *ptTarget, 
                                 const arm_2d_region_t *ptRegion,
@@ -308,7 +308,7 @@ arm_2d_region_t progress_bar_round_show(   progress_bar_round_t *ptThis,
     return tDrawRegion;
 }
 
-ARM_NONNULL(1, 2)
+
 arm_2d_region_t progress_bar_round_show2(   progress_bar_round_t *ptThis,
                                 const arm_2d_tile_t *ptTarget, 
                                 const arm_2d_region_t *ptRegion,
@@ -457,7 +457,7 @@ arm_2d_region_t progress_bar_round_show2(   progress_bar_round_t *ptThis,
     return tDrawRegion;
 }
 
-ARM_NONNULL(1, 2)
+
 arm_2d_region_t progress_bar_round_show3(   progress_bar_round_t *ptThis,
                                 const arm_2d_tile_t *ptTarget, 
                                 const arm_2d_region_t *ptRegion,

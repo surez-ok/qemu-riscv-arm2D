@@ -215,7 +215,7 @@ IMPL_PFB_ON_DRAW(__pfb_draw_scene_benchmark_generic_cover_handler)
     return arm_fsm_rt_cpl;
 }
 
-ARM_NONNULL(1)
+
 static
 user_scene_benchmark_generic_cover_t *
     __arm_2d_scene_benchmark_generic_cover_init(   
@@ -262,7 +262,7 @@ user_scene_benchmark_generic_cover_t *
 }
 
 #if defined(RTE_Acceleration_Arm_2D_Extra_Benchmark_Generic)
-ARM_NONNULL(1)
+
 user_scene_benchmark_generic_cover_t * 
     __arm_2d_run_benchmark(arm_2d_scene_player_t *ptDispAdapter)
 {

@@ -285,7 +285,7 @@ enum {
  *  \note      the point must be inside the region of the target tile
  *  \param[in] chColour an 8bit colour
  */
-ARM_NONNULL(1)
+
 __STATIC_INLINE void arm_2d_c8bit_draw_point_fast(  const arm_2d_tile_t *ptTarget,
                                     const arm_2d_location_t tLocation,
                                     uint_fast8_t chColour)
@@ -308,7 +308,7 @@ __STATIC_INLINE void arm_2d_c8bit_draw_point_fast(  const arm_2d_tile_t *ptTarge
  *  \note      the point must be inside the region of the target tile
  *  \param[in] hwColour an 16bit colour
  */
-ARM_NONNULL(1)
+
 __STATIC_INLINE void arm_2d_rgb16_draw_point_fast(
                                             const arm_2d_tile_t *ptTarget,
                                             const arm_2d_location_t tLocation,
@@ -332,7 +332,7 @@ __STATIC_INLINE void arm_2d_rgb16_draw_point_fast(
  *  \note      the point must be inside the region of the target tile
  *  \param[in] wColour an 32bit colour
  */
-ARM_NONNULL(1)
+
 __STATIC_INLINE void arm_2d_rgb32_draw_point_fast(   
                                             const arm_2d_tile_t *ptTarget,
                                             const arm_2d_location_t tLocation,
@@ -366,7 +366,7 @@ __STATIC_INLINE void arm_2d_rgb32_draw_point_fast(
  *        
  */
 extern
-ARM_NONNULL(2)
+
 arm_fsm_rt_t arm_2dp_gray8_draw_point(  arm_2d_op_drw_pt_t  *ptOP,
                                         const arm_2d_tile_t *ptTarget,
                                         const arm_2d_location_t tLocation,
@@ -390,7 +390,7 @@ arm_fsm_rt_t arm_2dp_gray8_draw_point(  arm_2d_op_drw_pt_t  *ptOP,
  *        
  */
 extern
-ARM_NONNULL(2)
+
 arm_fsm_rt_t arm_2dp_rgb565_draw_point(  arm_2d_op_drw_pt_t  *ptOP,
                                         const arm_2d_tile_t *ptTarget,
                                         const arm_2d_location_t tLocation,
@@ -414,7 +414,7 @@ arm_fsm_rt_t arm_2dp_rgb565_draw_point(  arm_2d_op_drw_pt_t  *ptOP,
  *        
  */
 extern
-ARM_NONNULL(2)
+
 arm_fsm_rt_t arm_2dp_cccn888_draw_point(  arm_2d_op_drw_pt_t  *ptOP,
                                         const arm_2d_tile_t *ptTarget,
                                         const arm_2d_location_t tLocation,
@@ -424,7 +424,7 @@ arm_fsm_rt_t arm_2dp_cccn888_draw_point(  arm_2d_op_drw_pt_t  *ptOP,
 
 #if 0       // todo: draw point with alpha
 extern
-ARM_NONNULL(1)
+
 arm_fsm_rt_t arm_2d_rgba8888_draw_point(const arm_2d_tile_t *ptTarget,
                                         const arm_2d_location_t tLocation,
                                         arm_2d_color_bgra8888_t tColour);
@@ -447,7 +447,7 @@ arm_fsm_rt_t arm_2d_rgba8888_draw_point(const arm_2d_tile_t *ptTarget,
  *  \return arm_fsm_rt_t the operation result
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_c8bit_draw_pattern( arm_2d_op_drw_patn_t   *ptOP, 
                                          const arm_2d_tile_t    *ptPattern,
                                          const arm_2d_tile_t    *ptTarget,
@@ -468,7 +468,7 @@ arm_fsm_rt_t arm_2dp_c8bit_draw_pattern( arm_2d_op_drw_patn_t   *ptOP,
  *  \return arm_fsm_rt_t the operation result
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_rgb16_draw_pattern( arm_2d_op_drw_patn_t   *ptOP,
                                          const arm_2d_tile_t    *ptPattern,
                                          const arm_2d_tile_t    *ptTarget,
@@ -489,7 +489,7 @@ arm_fsm_rt_t arm_2dp_rgb16_draw_pattern( arm_2d_op_drw_patn_t   *ptOP,
  *  \return arm_fsm_rt_t the operation result
  */
 extern
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_rgb32_draw_pattern( arm_2d_op_drw_patn_t   *ptOP,
                                          const arm_2d_tile_t    *ptPattern,
                                          const arm_2d_tile_t    *ptTarget,
@@ -511,7 +511,7 @@ arm_fsm_rt_t arm_2dp_rgb32_draw_pattern( arm_2d_op_drw_patn_t   *ptOP,
  *  \return arm_fsm_rt_t the operation result
  */
 extern
-ARM_NONNULL(2)
+
 arm_fsm_rt_t arm_2dp_c8bit_fill_colour( arm_2d_op_fill_cl_t     *ptOP,
                                         const arm_2d_tile_t     *ptTarget,
                                         const arm_2d_region_t   *ptRegion,
@@ -526,7 +526,7 @@ arm_fsm_rt_t arm_2dp_c8bit_fill_colour( arm_2d_op_fill_cl_t     *ptOP,
  *  \return arm_fsm_rt_t the operation result
  */
 extern
-ARM_NONNULL(2)
+
 arm_fsm_rt_t arm_2dp_rgb16_fill_colour( arm_2d_op_fill_cl_t     *ptOP,
                                         const arm_2d_tile_t     *ptTarget,
                                         const arm_2d_region_t   *ptRegion,
@@ -541,7 +541,7 @@ arm_fsm_rt_t arm_2dp_rgb16_fill_colour( arm_2d_op_fill_cl_t     *ptOP,
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-ARM_NONNULL(2)
+
 arm_fsm_rt_t arm_2dp_rgb32_fill_colour( arm_2d_op_fill_cl_t     *ptOP,
                                         const arm_2d_tile_t     *ptTarget,
                                         const arm_2d_region_t   *ptRegion,

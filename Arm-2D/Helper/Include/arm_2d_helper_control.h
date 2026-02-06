@@ -187,7 +187,7 @@ ARM_2D_CONTROL_ENUMERATION_POLICY_BOTTOM_UP_TRAVERSAL;
  * \return arm_2d_err_t 
  */
 extern
-ARM_NONNULL(1,2)
+
 arm_2d_err_t arm_2d_helper_control_enum_init(
                             arm_2d_control_enumerator_t *ptThis,
                             const arm_2d_control_enumeration_policy_t *ptPolicy,
@@ -200,7 +200,7 @@ arm_2d_err_t arm_2d_helper_control_enum_init(
  * \return arm_2d_control_node_t* the next node
  */
 extern
-ARM_NONNULL(1)
+
 arm_2d_control_node_t *arm_2d_helper_control_enum_get_next_node(
                                             arm_2d_control_enumerator_t *ptThis);
 
@@ -211,7 +211,7 @@ arm_2d_control_node_t *arm_2d_helper_control_enum_get_next_node(
  * \return arm_2d_err_t the operation result
  */
 extern
-ARM_NONNULL(1)
+
 arm_2d_err_t arm_2d_helper_control_enum_depose(
                                             arm_2d_control_enumerator_t *ptThis);
 
@@ -223,7 +223,7 @@ arm_2d_err_t arm_2d_helper_control_enum_depose(
  * \return arm_2d_control_node_t* the target node
  */
 extern
-ARM_NONNULL(1)
+
 arm_2d_control_node_t *arm_2d_helper_control_find_node_with_location(
                                                 arm_2d_control_node_t *ptRoot, 
                                                 arm_2d_location_t tLocation);
@@ -238,7 +238,7 @@ arm_2d_control_node_t *arm_2d_helper_control_find_node_with_location(
  * \retval !NULL the ptOutRegion
  */
 extern
-ARM_NONNULL(1,2)
+
 arm_2d_region_t *arm_2d_helper_control_get_absolute_region(
                                                 arm_2d_control_node_t *ptNode,
                                                 arm_2d_region_t *ptOutRegion,

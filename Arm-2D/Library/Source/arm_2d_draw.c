@@ -117,7 +117,7 @@ extern "C" {
  *----------------------------------------------------------------------------*/
 
 
-ARM_NONNULL(2)
+
 arm_fsm_rt_t arm_2dp_gray8_draw_point(  arm_2d_op_drw_pt_t  *ptOP,
                                         const arm_2d_tile_t *ptTarget,
                                         const arm_2d_location_t tLocation,
@@ -154,7 +154,7 @@ arm_fsm_rt_t arm_2dp_gray8_draw_point(  arm_2d_op_drw_pt_t  *ptOP,
 }
 
 
-ARM_NONNULL(2)
+
 arm_fsm_rt_t arm_2dp_rgb565_draw_point(  arm_2d_op_drw_pt_t  *ptOP,
                                         const arm_2d_tile_t *ptTarget,
                                         const arm_2d_location_t tLocation,
@@ -190,7 +190,7 @@ arm_fsm_rt_t arm_2dp_rgb565_draw_point(  arm_2d_op_drw_pt_t  *ptOP,
 }
 
 
-ARM_NONNULL(2)
+
 arm_fsm_rt_t arm_2dp_cccn888_draw_point(  arm_2d_op_drw_pt_t  *ptOP,
                                         const arm_2d_tile_t *ptTarget,
                                         const arm_2d_location_t tLocation,
@@ -287,7 +287,7 @@ arm_fsm_rt_t __arm_2d_sw_draw_point(__arm_2d_sub_task_t *ptTask)
  *  \param[in] chColour a 8bit colour
  *  \return arm_fsm_rt_t the operation result
  */
-ARM_NONNULL(2)
+
 arm_fsm_rt_t arm_2dp_c8bit_fill_colour( arm_2d_op_fill_cl_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
                                         const arm_2d_region_t *ptRegion,
@@ -320,7 +320,7 @@ arm_fsm_rt_t arm_2dp_c8bit_fill_colour( arm_2d_op_fill_cl_t *ptOP,
  *  \param[in] hwColour a 16bit colour
  *  \return arm_fsm_rt_t the operation result
  */
-ARM_NONNULL(2)
+
 arm_fsm_rt_t arm_2dp_rgb16_fill_colour( arm_2d_op_fill_cl_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
                                         const arm_2d_region_t *ptRegion,
@@ -353,7 +353,7 @@ arm_fsm_rt_t arm_2dp_rgb16_fill_colour( arm_2d_op_fill_cl_t *ptOP,
  *  \param[in] wColour a 32bit colour
  *  \return arm_fsm_rt_t the operations result
  */
-ARM_NONNULL(2)
+
 arm_fsm_rt_t arm_2dp_rgb32_fill_colour( arm_2d_op_fill_cl_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
                                         const arm_2d_region_t *ptRegion,
@@ -436,7 +436,7 @@ arm_fsm_rt_t __arm_2d_rgb32_sw_colour_filling(__arm_2d_sub_task_t *ptTask)
  *  \param[in] chBackColour the background colour
  *  \return arm_fsm_rt_t the operation result
  */
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_c8bit_draw_pattern( arm_2d_op_drw_patn_t   *ptOP,
                                          const arm_2d_tile_t    *ptPattern,
                                          const arm_2d_tile_t    *ptTarget,
@@ -489,7 +489,7 @@ arm_fsm_rt_t arm_2dp_c8bit_draw_pattern( arm_2d_op_drw_patn_t   *ptOP,
  *  \param[in] hwBackColour the background colour
  *  \return arm_fsm_rt_t the operation result
  */
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_rgb16_draw_pattern( arm_2d_op_drw_patn_t   *ptOP,
                                          const arm_2d_tile_t    *ptPattern,
                                          const arm_2d_tile_t    *ptTarget,
@@ -541,7 +541,7 @@ arm_fsm_rt_t arm_2dp_rgb16_draw_pattern( arm_2d_op_drw_patn_t   *ptOP,
  *  \param[in] wBackColour the background colour
  *  \return arm_fsm_rt_t the operation result
  */
-ARM_NONNULL(2,3)
+
 arm_fsm_rt_t arm_2dp_rgb32_draw_pattern(arm_2d_op_drw_patn_t    *ptOP,
                                         const arm_2d_tile_t     *ptPattern,
                                         const arm_2d_tile_t     *ptTarget,

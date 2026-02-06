@@ -272,7 +272,7 @@ IMPL_PFB_ON_DRAW(__pfb_draw_scene_audiomark_handler)
     return arm_fsm_rt_cpl;
 }
 
-ARM_NONNULL(1)
+
 user_scene_audiomark_t *__arm_2d_scene_audiomark_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_audiomark_t *ptThis)
 {
