@@ -118,7 +118,7 @@ arm_fsm_rt_t __arm_2d_number_list_draw_list_core_item(
     return arm_fsm_rt_cpl;
 }
 
-
+ARM_NONNULL(1,2)
 arm_2d_err_t number_list_init(  number_list_t *ptThis, 
                                 number_list_cfg_t *ptCFG)
 {
@@ -156,7 +156,7 @@ arm_2d_err_t number_list_init(  number_list_t *ptThis,
 }
 
 
-
+ARM_NONNULL(1)
 void number_list_depose(number_list_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -165,7 +165,7 @@ void number_list_depose(number_list_t *ptThis)
 }
 
 
-
+ARM_NONNULL(1)
 void number_list_on_frame_start(number_list_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -173,7 +173,7 @@ void number_list_on_frame_start(number_list_t *ptThis)
     __simple_list_on_frame_start(&this.use_as____simple_list_t);
 }
 
-
+ARM_NONNULL(1,2)
 arm_fsm_rt_t number_list_show(  number_list_t *ptThis,
                                 const arm_2d_tile_t *ptTile, 
                                 const arm_2d_region_t *ptRegion, 
@@ -189,7 +189,7 @@ arm_fsm_rt_t number_list_show(  number_list_t *ptThis,
 }
 
 
-
+ARM_NONNULL(1)
 void number_list_move_selection( number_list_t *ptThis,
                                 int16_t iSteps,
                                 int32_t nFinishInMs)
@@ -199,14 +199,14 @@ void number_list_move_selection( number_list_t *ptThis,
                                 nFinishInMs);
 }
 
-
+ARM_NONNULL(1)
 uint16_t number_list_get_selected_item_id(number_list_t *ptThis)
 {
     return __simple_list_get_selected_item_id(&this.use_as____simple_list_t);
 }
 
 
-
+ARM_NONNULL(1)
 int32_t number_list_get_item_number(number_list_t *ptThis, uint_fast16_t hwItemID)
 {
     assert(NULL != ptThis);
@@ -217,7 +217,7 @@ int32_t number_list_get_item_number(number_list_t *ptThis, uint_fast16_t hwItemI
     return this.tNumberListCFG.nStart + hwItemID * this.tNumberListCFG.iDelta;
 }
 
-
+ARM_NONNULL(1)
 uint16_t number_list_get_list_item_count(number_list_t *ptThis)
 {
     return __simple_list_get_list_item_count(&this.use_as____simple_list_t);

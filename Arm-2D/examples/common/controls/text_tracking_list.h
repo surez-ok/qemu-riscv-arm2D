@@ -107,51 +107,51 @@ ARM_PRIVATE(
 /*============================ PROTOTYPES ====================================*/
 
 extern
-
+ARM_NONNULL(1,2,3)
 arm_2d_err_t __text_tracking_list_init(  text_tracking_list_t *ptThis, 
                                 text_tracking_list_cfg_t *ptCFG,
                                 arm_2d_i_list_region_calculator_t *ptCalculator);
 
 extern
-
+ARM_NONNULL(1)
 void text_tracking_list_depose(text_tracking_list_t *ptThis);
 
 extern
-
+ARM_NONNULL(1,2)
 arm_fsm_rt_t text_tracking_list_show(  text_tracking_list_t *ptThis,
                                 const arm_2d_tile_t *ptTile, 
                                 const arm_2d_region_t *ptRegion, 
                                 bool bIsNewFrame);
 
 extern
-
+ARM_NONNULL(1)
 void text_tracking_list_move_selection( text_tracking_list_t *ptThis,
                                         int16_t iSteps,
                                         int32_t nFinishInMs);
 
 extern 
-
+ARM_NONNULL(1)
 void text_tracking_list_on_frame_start(text_tracking_list_t *ptThis);
 
 
 extern
-
+ARM_NONNULL(1)
 uint16_t text_tracking_list_get_selected_item_id(text_tracking_list_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 __disp_string_t text_tracking_list_get_item_string(text_tracking_list_t *ptThis, uint_fast16_t hwItemID);
 
 extern
-
+ARM_NONNULL(1)
 uint16_t text_tracking_list_get_list_item_count(text_tracking_list_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void text_tracking_list_request_redraw_list(text_tracking_list_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void text_tracking_list_request_redraw_selected_item(text_tracking_list_t *ptThis);
 
 #if defined(__clang__)

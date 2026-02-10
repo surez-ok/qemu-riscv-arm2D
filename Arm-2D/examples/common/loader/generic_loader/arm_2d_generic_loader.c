@@ -92,7 +92,7 @@ bool __arm_generic_decode_prepare(arm_generic_loader_t *ptThis);
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-
+ARM_NONNULL(1,2)
 arm_2d_err_t arm_generic_loader_init( arm_generic_loader_t *ptThis,
                                   arm_generic_loader_cfg_t *ptCFG)
 {
@@ -260,7 +260,7 @@ bool __arm_generic_decode_prepare(arm_generic_loader_t *ptThis)
     return true;
 }
 
-
+ARM_NONNULL(1,2,3)
 static
 void __arm_generic_decode_partial(  arm_generic_loader_t *ptThis, 
                                     arm_2d_region_t *ptRegion,
@@ -316,7 +316,7 @@ void __arm_generic_decode_partial(  arm_generic_loader_t *ptThis,
     }
 }
 
-
+ARM_NONNULL(1)
 void arm_generic_loader_on_load( arm_generic_loader_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -360,7 +360,7 @@ void arm_generic_loader_on_load( arm_generic_loader_t *ptThis)
 
 }
 
-
+ARM_NONNULL(1)
 void arm_generic_loader_depose( arm_generic_loader_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -385,7 +385,7 @@ void arm_generic_loader_depose( arm_generic_loader_t *ptThis)
 
 }
 
-
+ARM_NONNULL(1)
 void arm_generic_loader_on_frame_start( arm_generic_loader_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -402,7 +402,7 @@ void arm_generic_loader_on_frame_start( arm_generic_loader_t *ptThis)
 
 }
 
-
+ARM_NONNULL(1)
 void arm_generic_loader_on_frame_complete( arm_generic_loader_t *ptThis)
 {
     assert(NULL != ptThis);

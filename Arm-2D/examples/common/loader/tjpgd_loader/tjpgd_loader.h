@@ -233,40 +233,40 @@ ARM_PRIVATE(
 /*============================ GLOBAL VARIABLES ==============================*/
 /*============================ PROTOTYPES ====================================*/
 extern
-
+ARM_NONNULL(1)
 arm_2d_err_t arm_tjpgd_loader_init( arm_tjpgd_loader_t *ptThis,
                                     arm_tjpgd_loader_cfg_t *ptCFG);
 
 extern
-
+ARM_NONNULL(1)
 void arm_tjpgd_loader_depose( arm_tjpgd_loader_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void arm_tjpgd_loader_on_load( arm_tjpgd_loader_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void arm_tjpgd_loader_on_frame_start( arm_tjpgd_loader_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void arm_tjpgd_loader_on_frame_complete( arm_tjpgd_loader_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 arm_2d_err_t arm_tjpgd_loader_add_reference_point_in_image( 
                                             arm_tjpgd_loader_t *ptThis, 
                                             arm_2d_location_t tLocation);
 extern
-
+ARM_NONNULL(1)
 arm_2d_err_t arm_tjpgd_loader_add_reference_point_on_canvas(
                                             arm_tjpgd_loader_t *ptThis,
                                             arm_2d_location_t tImageLocation,
                                             arm_2d_location_t tReferencePoint);
 
 extern
-
+ARM_NONNULL(1,2)
 arm_2d_err_t arm_tjpgd_loader_add_reference_point_on_virtual_screen(
                             arm_tjpgd_loader_t *ptThis,
                             arm_2d_tile_t *ptTile,

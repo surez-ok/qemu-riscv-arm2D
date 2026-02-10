@@ -388,7 +388,7 @@ IMPL_PFB_ON_DRAW(__pfb_draw_scene_progress_status_handler)
 
 #define PROGRESSBAR_WIDTH       (__DISP0_CFG_SCEEN_WIDTH__ * 3 >> 3)
 
-
+ARM_NONNULL(1)
 user_scene_progress_status_t *__arm_2d_scene_progress_status_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_progress_status_t *ptThis)
 {

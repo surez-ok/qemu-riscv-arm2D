@@ -358,7 +358,7 @@ arm_fsm_rt_t __arm_2d_icon_list_draw_list_core_item(
     return arm_fsm_rt_cpl;
 }
 
-
+ARM_NONNULL(1)
 user_scene_mono_icon_menu_t *__arm_2d_scene_mono_icon_menu_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_mono_icon_menu_t *ptThis)
 {

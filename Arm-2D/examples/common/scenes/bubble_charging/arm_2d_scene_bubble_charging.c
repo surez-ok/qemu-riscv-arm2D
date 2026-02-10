@@ -333,7 +333,7 @@ void __draw_bubble_handler( void *pObj,
                                     chOpacity);
 }
 
-
+ARM_NONNULL(1)
 user_scene_bubble_charging_t *__arm_2d_scene_bubble_charging_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_bubble_charging_t *ptThis)
 {

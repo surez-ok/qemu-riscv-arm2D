@@ -69,7 +69,7 @@
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-
+ARM_NONNULL(1,2)
 arm_2d_err_t meter_pointer_init(meter_pointer_t *ptThis,
                                 meter_pointer_cfg_t *ptCFG)
 {
@@ -142,7 +142,7 @@ arm_2d_err_t meter_pointer_init(meter_pointer_t *ptThis,
 
 }
 
-
+ARM_NONNULL(1)
 void meter_pointer_depose( meter_pointer_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -150,7 +150,7 @@ void meter_pointer_depose( meter_pointer_t *ptThis)
     spin_zoom_widget_depose(&this.use_as__spin_zoom_widget_t);
 }
 
-
+ARM_NONNULL(1)
 void meter_pointer_on_load( meter_pointer_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -160,7 +160,7 @@ void meter_pointer_on_load( meter_pointer_t *ptThis)
 
 
 
-
+ARM_NONNULL(1)
 bool meter_pointer_on_frame_start_xy(  meter_pointer_t *ptThis, 
                                     int32_t nTargetValue,
                                     float fScaleX,
@@ -181,7 +181,7 @@ bool meter_pointer_on_frame_start_xy(  meter_pointer_t *ptThis,
     return bFinished;
 }
 
-
+ARM_NONNULL(1)
 bool meter_pointer_on_frame_start(  meter_pointer_t *ptThis, 
                                     int32_t nTargetValue,
                                     float fScale)
@@ -192,7 +192,7 @@ bool meter_pointer_on_frame_start(  meter_pointer_t *ptThis,
                                             fScale);
 }
 
-
+ARM_NONNULL(1)
 bool meter_pointer_on_frame_start_xy_f32(   meter_pointer_t *ptThis, 
                                             float fTargetValue,
                                             float fScaleX,
@@ -213,7 +213,7 @@ bool meter_pointer_on_frame_start_xy_f32(   meter_pointer_t *ptThis,
     return bFinished;
 }
 
-
+ARM_NONNULL(1)
 bool meter_pointer_on_frame_start_f32(  meter_pointer_t *ptThis, 
                                         float fTargetValue,
                                         float fScale)
@@ -224,7 +224,7 @@ bool meter_pointer_on_frame_start_f32(  meter_pointer_t *ptThis,
                                                 fScale);
 }
 
-
+ARM_NONNULL(1)
 void meter_pointer_on_frame_complete( meter_pointer_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -232,7 +232,7 @@ void meter_pointer_on_frame_complete( meter_pointer_t *ptThis)
     spin_zoom_widget_on_frame_complete(&this.use_as__spin_zoom_widget_t);
 }
 
-
+ARM_NONNULL(1, 2)
 void meter_pointer_show_with_normal_pivot(  meter_pointer_t *ptThis,
                                             const arm_2d_tile_t *ptTile,
                                             const arm_2d_region_t *ptRegion,
@@ -246,7 +246,7 @@ void meter_pointer_show_with_normal_pivot(  meter_pointer_t *ptThis,
                                                 chOpacity);
 }
 
-
+ARM_NONNULL(1, 2)
 void meter_pointer_show_with_fp_pivot(  meter_pointer_t *ptThis,
                                         const arm_2d_tile_t *ptTile,
                                         const arm_2d_region_t *ptRegion,
@@ -260,7 +260,7 @@ void meter_pointer_show_with_fp_pivot(  meter_pointer_t *ptThis,
                                         chOpacity);
 }
 
-
+ARM_NONNULL(1)
 void meter_pointer_set_colour(  meter_pointer_t *ptThis, 
                                 COLOUR_INT tColour)
 {
@@ -268,7 +268,7 @@ void meter_pointer_set_colour(  meter_pointer_t *ptThis,
     spin_zoom_widget_set_colour(&this.use_as__spin_zoom_widget_t, tColour);
 }
 
-
+ARM_NONNULL(1)
 float meter_pointer_get_current_value_f32(meter_pointer_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -278,7 +278,7 @@ float meter_pointer_get_current_value_f32(meter_pointer_t *ptThis)
                             this.fCurrentValue);
 }
 
-
+ARM_NONNULL(1)
 int32_t meter_pointer_get_current_value(meter_pointer_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -286,7 +286,7 @@ int32_t meter_pointer_get_current_value(meter_pointer_t *ptThis)
     return (int32_t)meter_pointer_get_current_value_f32(ptThis);
 }
 
-
+ARM_NONNULL(1)
 float meter_pointer_set_current_value_f32(meter_pointer_t *ptThis, float fValue)
 {
     assert(NULL != ptThis);
@@ -299,7 +299,7 @@ float meter_pointer_set_current_value_f32(meter_pointer_t *ptThis, float fValue)
     return this.fCurrentValue;
 }
 
-
+ARM_NONNULL(1)
 int32_t meter_pointer_set_current_value(meter_pointer_t *ptThis, int32_t nValue)
 {
     assert(NULL != ptThis);

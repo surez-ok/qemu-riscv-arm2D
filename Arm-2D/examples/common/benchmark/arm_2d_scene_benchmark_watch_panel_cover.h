@@ -89,7 +89,7 @@ struct user_scene_benchmark_watch_panel_cover_t {
  * \return user_scene_benchmark_watch_panel_cover_t * the benchmark scene object
  */
 extern
-
+ARM_NONNULL(1)
 user_scene_benchmark_watch_panel_cover_t * 
     __arm_2d_run_benchmark(arm_2d_scene_player_t *ptDispAdapter);
 

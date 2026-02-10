@@ -68,7 +68,7 @@
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-
+ARM_NONNULL(1,2)
 void <control_name>_init( user_<control_name>_t *ptThis,
                           user_<control_name>_cfg_t *ptCFG)
 {
@@ -83,35 +83,35 @@ void <control_name>_init( user_<control_name>_t *ptThis,
 
 }
 
-
+ARM_NONNULL(1)
 void <control_name>_depose( user_<control_name>_t *ptThis)
 {
     assert(NULL != ptThis);
     
 }
 
-
+ARM_NONNULL(1)
 void <control_name>_on_load( user_<control_name>_t *ptThis)
 {
     assert(NULL != ptThis);
     
 }
 
-
+ARM_NONNULL(1)
 void <control_name>_on_frame_start( user_<control_name>_t *ptThis)
 {
     assert(NULL != ptThis);
     
 }
 
-
+ARM_NONNULL(1)
 void <control_name>_on_frame_complete( user_<control_name>_t *ptThis)
 {
     assert(NULL != ptThis);
     
 }
 
-
+ARM_NONNULL(1)
 void <control_name>_show( user_<control_name>_t *ptThis,
                             const arm_2d_tile_t *ptTile, 
                             const arm_2d_region_t *ptRegion, 

@@ -241,43 +241,43 @@ ARM_PRIVATE(
 /*============================ PROTOTYPES ====================================*/
 
 extern
-
+ARM_NONNULL(1,2)
 arm_2d_err_t arm_qoi_decoder_init(arm_qoi_dec_t *ptThis, arm_qoi_cfg_t *ptCFG);
 
 extern
-
+ARM_NONNULL(1,2)
 arm_qoi_dec_ctx_t *arm_qoi_dec_save_context(arm_qoi_dec_t *ptThis, 
                                             arm_qoi_dec_ctx_t *ptContextOut);
 
 extern
-
+ARM_NONNULL(1,2)
 arm_2d_err_t arm_qoi_dec_resume_context(arm_qoi_dec_t *ptThis, 
                                         arm_qoi_dec_ctx_t *ptContextOut);
 
 extern
-
+ARM_NONNULL(1,2)
 arm_2d_err_t arm_qoi_decode(arm_qoi_dec_t *ptThis,
                             void *pTarget,
                             arm_2d_region_t *ptTargetRegion,
                             size_t tTargetStrideInByte);
 
 extern
-
+ARM_NONNULL(1,3)
 arm_2d_location_t *arm_qoi_decoder_get_context_location(
                                             arm_qoi_dec_t *ptThis, 
                                             arm_qoi_dec_ctx_t *ptContext,
                                             arm_2d_location_t *ptLocationOut);
 
 extern
-
+ARM_NONNULL(1)
 size_t arm_qoi_decoder_get_context_pixel_number(arm_qoi_dec_ctx_t *ptContext);
 
 extern
-
+ARM_NONNULL(1)
 arm_qoi_dec_ctx_t * arm_qoi_decoder_get_current_context(arm_qoi_dec_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 bool arm_qoi_decoder_is_pre_blend_with_background(arm_qoi_dec_t *ptThis);
 
 #if defined(__clang__)

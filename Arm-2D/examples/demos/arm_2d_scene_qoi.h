@@ -28,8 +28,6 @@
 #if defined(RTE_Acceleration_Arm_2D_Helper_PFB)                                 \
  && defined(RTE_Acceleration_Arm_2D_Extra_QOI_Loader)
 
-
-
 #include "arm_2d_helper.h"
 #include "arm_2d_example_loaders.h"
 
@@ -109,7 +107,7 @@ ARM_PRIVATE(
 /*============================ GLOBAL VARIABLES ==============================*/
 /*============================ PROTOTYPES ====================================*/
 
-// ARM_NONNULL(1)
+ARM_NONNULL(1)
 extern
 user_scene_qoi_t *__arm_2d_scene_qoi_init(
                                         arm_2d_scene_player_t *ptDispAdapter, 

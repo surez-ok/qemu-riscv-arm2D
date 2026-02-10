@@ -64,11 +64,11 @@
 /*============================ TYPES =========================================*/
 /*============================ GLOBAL VARIABLES ==============================*/
 /*============================ PROTOTYPES ====================================*/
-
+ARM_NONNULL(1)
 static
 arm_2d_err_t __<name>_decoder_init(arm_generic_loader_t *ptObj);
 
-
+ARM_NONNULL(1, 2, 3)
 static
 arm_2d_err_t __<name>_draw(  arm_generic_loader_t *ptObj,
                                     arm_2d_region_t *ptROI,
@@ -79,7 +79,7 @@ arm_2d_err_t __<name>_draw(  arm_generic_loader_t *ptObj,
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-
+ARM_NONNULL(1,2)
 arm_2d_err_t <name>_init(<name>_t *ptThis,
                                 <name>_cfg_t *ptCFG)
 {
@@ -139,7 +139,7 @@ arm_2d_err_t <name>_init(<name>_t *ptThis,
 
 }
 
-
+ARM_NONNULL(1)
 void <name>_depose( <name>_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -147,7 +147,7 @@ void <name>_depose( <name>_t *ptThis)
     arm_generic_loader_depose(&this.use_as__arm_generic_loader_t);
 }
 
-
+ARM_NONNULL(1)
 void <name>_on_load( <name>_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -155,7 +155,7 @@ void <name>_on_load( <name>_t *ptThis)
     arm_generic_loader_on_load(&this.use_as__arm_generic_loader_t);
 }
 
-
+ARM_NONNULL(1)
 void <name>_on_frame_start( <name>_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -163,7 +163,7 @@ void <name>_on_frame_start( <name>_t *ptThis)
     arm_generic_loader_on_frame_start(&this.use_as__arm_generic_loader_t);
 }
 
-
+ARM_NONNULL(1)
 void <name>_on_frame_complete( <name>_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -171,7 +171,7 @@ void <name>_on_frame_complete( <name>_t *ptThis)
     arm_generic_loader_on_frame_complete(&this.use_as__arm_generic_loader_t);
 }
 
-
+ARM_NONNULL(1)
 static
 arm_2d_err_t __<name>_decoder_init(arm_generic_loader_t *ptObj)
 {
@@ -183,7 +183,7 @@ arm_2d_err_t __<name>_decoder_init(arm_generic_loader_t *ptObj)
     return ARM_2D_ERR_NONE;
 }
 
-
+ARM_NONNULL(1, 2, 3)
 static
 arm_2d_err_t __<name>_draw(  arm_generic_loader_t *ptObj,
                                     arm_2d_region_t *ptROI,

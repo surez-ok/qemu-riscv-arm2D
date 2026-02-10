@@ -5,15 +5,35 @@ CXX := riscv64-unknown-elf-g++
 
 QEMU_ARM2D_ROOT := .
 
+VNC_PORT := 31
+TCP_PORT := 1234
+
 BUILD_DIR := ./build
 SRC_DIRS := . \
             $(QEMU_ARM2D_ROOT)/boot \
-            $(QEMU_ARM2D_ROOT)/qemu-display-ramfb \
-            $(QEMU_ARM2D_ROOT)/Arm-2D/Library/Source \
-            $(QEMU_ARM2D_ROOT)/Arm-2D/Helper/Source \
-            $(QEMU_ARM2D_ROOT)/Arm-2D/platform \
+            $(QEMU_ARM2D_ROOT)/examples/eg1_display_cmsislog
+
+INC_FLAGS := \
+           -DRTE_Acceleration_Arm_2D_Scene0 \
+           -DRTE_Acceleration_Arm_2D_Helper_PFB \
+           -DRTE_Acceleration_Arm_2D_Helper_Disp_Adapter0 \
+           -DRTE_Acceleration_Arm_2D \
+           -DRTE_Acceleration_Arm_2D_Alpha_Blending \
+           -DRTE_Acceleration_Arm_2D_Transform \
+           -DRTE_Acceleration_Arm_2D_Filter \
+           -DRTE_Acceleration_Arm_2D_Extra_TJpgDec_Loader \
+           -DRTE_Acceleration_Arm_2D_Extra_ZJpgDec_Loader \
+           -DRTE_Acceleration_Arm_2D_Extra_JPEG_Loader \
+           -DRTE_Acceleration_Arm_2D_Extra_Loader \
+           -DRTE_Acceleration_Arm_2D_Extra_QOI_Loader \
+           -DRTE_Acceleration_Arm_2D_Extra_FreeType_Loader \
+           -DRTE_Acceleration_Arm_2D_Extra_Controls
+
+INC_DIRS := \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/Library/Include \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/Helper/Include \
             $(QEMU_ARM2D_ROOT)/Arm-2D/platform/math \
-            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/riscv \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/platform \
             $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/alarm_clock \
             $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/animate_background \
             $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/scenes/bubble_charging \
@@ -35,10 +55,16 @@ SRC_DIRS := . \
             $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/tjpgd_loader/tjpgd \
             $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/zjpgd_loader \
             $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/zjpgd_loader/zjpgd \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/freetype_loader \
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/common/loader/freetype_loader/freetype/include \
             $(QEMU_ARM2D_ROOT)/Arm-2D/examples/demos \
             $(QEMU_ARM2D_ROOT)/Arm-2D/examples/demos/mask_generation \
             $(QEMU_ARM2D_ROOT)/Arm-2D/examples/demos/monochrome \
-            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/demos/Physac
+            $(QEMU_ARM2D_ROOT)/Arm-2D/examples/demos/Physac \
+            $(SRC_DIRS) 
+
+# Add a prefix to INC_DIRS. So moduleA would become -ImoduleA. GCC understands this -I flag
+INC_FLAGS += $(addprefix -I,$(INC_DIRS))
 
 # Find all the C and C++ files we want to compile
 # Note the single quotes around the * expressions. Make will incorrectly expand these otherwise.
@@ -54,17 +80,6 @@ OBJS := $(SRCS:%=$(BUILD_DIR)/%.o)
 # As an example, ./build/hello.cpp.o turns into ./build/hello.cpp.d
 DEPS := $(OBJS:.o=.d)
 
-# Every folder in ./src will need to be passed to GCC so that it can find header files
-INC_DIRS := $(SRC_DIRS) \
-            $(QEMU_ARM2D_ROOT)/qemu-display-ramfb/include \
-            $(QEMU_ARM2D_ROOT)/Arm-2D/Library/Include \
-            $(QEMU_ARM2D_ROOT)/Arm-2D/Helper/Include
-
-
-# Add a prefix to INC_DIRS. So moduleA would become -ImoduleA. GCC understands this -I flag
-INC_FLAGS := $(addprefix -I,$(INC_DIRS)) \
-             -D_RTE_ \
-             -DRTE_Acceleration_Arm_2D_Scene0
 
 # The -MMD and -MP flags together generate Makefiles for us!
 # These files will have .d instead of .o as the output.
@@ -81,6 +96,8 @@ LDFLAGS := -g \
            -lm \
            -lc \
            -lgcc \
+           -LArm-2D \
+           -larm2d \
            -Wl,--end-group \
            -T linker.ld
 
@@ -108,10 +125,10 @@ $(BUILD_DIR)/%.cpp.o: %.cpp
 all: $(BUILD_DIR)/$(TARGET_EXEC)
 
 run: $(BUILD_DIR)/$(TARGET_EXEC)
-	qemu-system-riscv64 -machine virt -cpu rv64,g=true,c=true -kernel $< -device ramfb -bios none -serial stdio  -vnc :31
+	qemu-system-riscv64 -machine virt -cpu rv64,g=true,c=true -kernel $< -device ramfb -bios none -serial stdio  -vnc :$(VNC_PORT)
 
 run_qemu_debug: $(BUILD_DIR)/$(TARGET_EXEC)
-	qemu-system-riscv64 -machine virt -cpu rv64,g=true,c=true -kernel $< -device ramfb -bios none -serial stdio  -vnc :31 -S -gdb tcp::1234
+	qemu-system-riscv64 -machine virt -cpu rv64,g=true,c=true -kernel $< -device ramfb -bios none -serial stdio  -vnc :$(VNC_PORT) -S -gdb tcp::$(TCP_PORT)
 
 dasm: $(BUILD_DIR)/$(TARGET_EXEC)
 	riscv64-unknown-elf-objdump -d $< > $(TARGET_EXEC).dasm

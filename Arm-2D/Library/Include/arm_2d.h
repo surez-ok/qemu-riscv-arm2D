@@ -32,7 +32,6 @@
 #define __ARM_2D_H__
 
 /*============================ INCLUDES ======================================*/
-#include "RTE_Components.h"
 #include "arm_2d_types.h"
 #include "arm_2d_op.h"
 #include "arm_2d_tile.h"

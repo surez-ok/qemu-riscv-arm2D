@@ -95,7 +95,7 @@ extern const arm_2d_tile_t c_tileWhiteDotMask;
 
 /*============================ IMPLEMENTATION ================================*/
 
-
+ARM_NONNULL(1,3)
 void progress_wheel_init( progress_wheel_t *ptThis,
                           arm_2d_scene_t *ptTargetScene,
                           const progress_wheel_cfg_t *ptCFG)
@@ -165,7 +165,7 @@ void progress_wheel_init( progress_wheel_t *ptThis,
 }
 
 
-
+ARM_NONNULL(1)
 void progress_wheel_set_diameter(progress_wheel_t *ptThis, 
                                 int16_t iDiameter)
 {
@@ -181,7 +181,7 @@ void progress_wheel_set_diameter(progress_wheel_t *ptThis,
     }
 }
 
-
+ARM_NONNULL(1)
 void progress_wheel_depose(progress_wheel_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -198,7 +198,7 @@ void progress_wheel_depose(progress_wheel_t *ptThis)
     }
 }
 
-
+ARM_NONNULL(1)
 void progress_wheel_on_load(progress_wheel_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -214,7 +214,7 @@ void progress_wheel_on_load(progress_wheel_t *ptThis)
     }
 }
 
-
+ARM_NONNULL(1)
 void progress_wheel_on_frame_start(progress_wheel_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -236,7 +236,7 @@ void progress_wheel_on_frame_start(progress_wheel_t *ptThis)
     }
 }
 
-
+ARM_NONNULL(1,2)
 void progress_wheel_show(   progress_wheel_t *ptThis,
                             const arm_2d_tile_t *ptTarget,
                             const arm_2d_region_t *ptRegion,

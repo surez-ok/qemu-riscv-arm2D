@@ -456,7 +456,7 @@ arm_fsm_rt_t __ruler_number_list_draw_list_item(
     return arm_fsm_rt_cpl;
 }
 
-
+ARM_NONNULL(1)
 user_scene_ruler_t *__arm_2d_scene_ruler_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_ruler_t *ptThis)
 {

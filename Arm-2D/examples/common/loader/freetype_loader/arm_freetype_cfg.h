@@ -16,7 +16,7 @@
 // <q> Support CFF (*.cff | *.otf)
 // <i> Support Compact Font Format (which requires pasux internally)
 #ifndef ARM_FREETYPE_CFG_SUPPORT_CFF
-#   define ARM_FREETYPE_CFG_SUPPORT_CFF       0
+#   define ARM_FREETYPE_CFG_SUPPORT_CFF       1
 #endif
 
 // <<< end of configuration section >>>

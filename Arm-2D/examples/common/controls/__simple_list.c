@@ -583,7 +583,7 @@ static arm_2d_list_item_t *__arm_2d_simple_list_iterator(
 }
 
 
-
+ARM_NONNULL(1,2)
 arm_2d_err_t __simple_list_init(__simple_list_t *ptThis, 
                                 __simple_list_cfg_t *ptCFG,
                                 arm_2d_i_list_region_calculator_t *ptCalculator)
@@ -695,7 +695,7 @@ arm_2d_err_t __simple_list_init(__simple_list_t *ptThis,
     return ARM_2D_ERR_NONE;
 }
 
-
+ARM_NONNULL(1,2)
 void __simple_list_set_draw_list_item_handler(
                                     __simple_list_t *ptThis,
                                     arm_2d_draw_list_item_handler_t *fnHandler)
@@ -706,7 +706,7 @@ void __simple_list_set_draw_list_item_handler(
     this.tTempItem.fnOnDrawItem = fnHandler;
 }
 
-
+ARM_NONNULL(1,2)
 void __simple_list_set_draw_list_background_handler(
                                     __simple_list_t *ptThis,
                                     arm_2d_helper_draw_handler_t *fnHandler)
@@ -717,7 +717,7 @@ void __simple_list_set_draw_list_background_handler(
     this.use_as____arm_2d_list_core_t.tCFG.fnOnDrawListBackground = fnHandler;
 }
 
-
+ARM_NONNULL(1,2)
 void __simple_list_set_draw_list_cover_handler(
                                     __simple_list_t *ptThis,
                                     arm_2d_helper_draw_handler_t *fnHandler)
@@ -729,7 +729,7 @@ void __simple_list_set_draw_list_cover_handler(
 }
 
 
-
+ARM_NONNULL(1)
 void __simple_list_depose(__simple_list_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -744,7 +744,7 @@ void __simple_list_depose(__simple_list_t *ptThis)
     }
 }
 
-
+ARM_NONNULL(1)
 void __simple_list_on_frame_start(__simple_list_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -805,7 +805,7 @@ void __simple_list_on_frame_start(__simple_list_t *ptThis)
     }
 }
 
-
+ARM_NONNULL(1,2)
 arm_fsm_rt_t __simple_list_show(  __simple_list_t *ptThis,
                                 const arm_2d_tile_t *ptTile, 
                                 const arm_2d_region_t *ptRegion, 
@@ -876,7 +876,7 @@ arm_fsm_rt_t __simple_list_show(  __simple_list_t *ptThis,
     
 }
 
-
+ARM_NONNULL(1,2,4)
 int __simple_list_item_printf(  __simple_list_t *ptThis, 
                                 const arm_2d_region_t *ptRegion,
                                 arm_2d_align_t tAlignment, 
@@ -903,7 +903,7 @@ int __simple_list_item_printf(  __simple_list_t *ptThis,
     return real_size;
 }
 
-
+ARM_NONNULL(1)
 void __simple_list_move_selection(__simple_list_t *ptThis,
                                 int16_t iSteps,
                                 int32_t nFinishInMs)
@@ -913,21 +913,21 @@ void __simple_list_move_selection(__simple_list_t *ptThis,
                                     nFinishInMs);
 }
 
-
+ARM_NONNULL(1)
 uint16_t __simple_list_get_selected_item_id(__simple_list_t *ptThis)
 {
     return __arm_2d_list_core_get_selected_item_id(
                                             &this.use_as____arm_2d_list_core_t);
 }
 
-
+ARM_NONNULL(1)
 uint16_t __simple_list_get_list_item_count(__simple_list_t *ptThis)
 {
     assert(NULL != ptThis);
     return this.tSimpleListCFG.hwCount;
 }
 
-
+ARM_NONNULL(1)
 void __simple_list_request_redraw_list(__simple_list_t *ptThis) 
 {
     assert(NULL != ptThis);
@@ -936,7 +936,7 @@ void __simple_list_request_redraw_list(__simple_list_t *ptThis)
     }
 }
 
-
+ARM_NONNULL(1)
 void __simple_list_request_redraw_selected_item(__simple_list_t *ptThis)
 {
     assert(NULL != ptThis);

@@ -85,11 +85,11 @@ enum {
 
 /*============================ GLOBAL VARIABLES ==============================*/
 /*============================ PROTOTYPES ====================================*/
-
+ARM_NONNULL(1)
 static
 arm_2d_err_t __waveform_view_decoder_init(arm_generic_loader_t *ptObj);
 
-
+ARM_NONNULL(1, 2, 3)
 static
 arm_2d_err_t __waveform_view_draw(  arm_generic_loader_t *ptObj,
                                     arm_2d_region_t *ptROI,
@@ -104,7 +104,7 @@ bool __waveform_view_get_sample_y(  waveform_view_t *ptThis,
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-
+ARM_NONNULL(1,2)
 arm_2d_err_t waveform_view_init(waveform_view_t *ptThis,
                                 waveform_view_cfg_t *ptCFG)
 {
@@ -242,7 +242,7 @@ arm_2d_err_t waveform_view_init(waveform_view_t *ptThis,
 
 }
 
-
+ARM_NONNULL(1)
 void waveform_view_depose( waveform_view_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -256,7 +256,7 @@ void waveform_view_depose( waveform_view_t *ptThis)
     arm_generic_loader_depose(&this.use_as__arm_generic_loader_t);
 }
 
-
+ARM_NONNULL(1)
 arm_2d_err_t waveform_view_update_chart_scale(  waveform_view_t *ptThis,
                                                 int32_t nUpperLimie, 
                                                 int32_t nLowerLimit)
@@ -285,7 +285,7 @@ arm_2d_err_t waveform_view_update_chart_scale(  waveform_view_t *ptThis,
     return ARM_2D_ERR_NONE;
 }
 
-
+ARM_NONNULL(1)
 void waveform_view_on_load( waveform_view_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -378,7 +378,7 @@ static void __waveform_view_update_dirty_bins(waveform_view_t *ptThis)
     }
 }
 
-
+ARM_NONNULL(1)
 void waveform_view_on_frame_start( waveform_view_t *ptThis, bool bUpdate)
 {
     assert(NULL != ptThis);
@@ -399,7 +399,7 @@ void waveform_view_on_frame_start( waveform_view_t *ptThis, bool bUpdate)
     }
 }
 
-
+ARM_NONNULL(1)
 void waveform_view_on_frame_complete( waveform_view_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -410,7 +410,7 @@ void waveform_view_on_frame_complete( waveform_view_t *ptThis)
     arm_generic_loader_on_frame_complete(&this.use_as__arm_generic_loader_t);
 }
 
-
+ARM_NONNULL(1,2)
 void waveform_view_show(waveform_view_t *ptThis,
                         const arm_2d_tile_t *ptTile,
                         const arm_2d_region_t *ptRegion,
@@ -522,7 +522,7 @@ void waveform_view_show(waveform_view_t *ptThis,
     }
 }
 
-
+ARM_NONNULL(1)
 static
 arm_2d_err_t __waveform_view_decoder_init(arm_generic_loader_t *ptObj)
 {
@@ -609,7 +609,7 @@ bool __waveform_view_get_sample_y(  waveform_view_t *ptThis,
 }
 
 
-
+ARM_NONNULL(1, 2, 3)
 static
 arm_2d_err_t __waveform_view_draw(  arm_generic_loader_t *ptObj,
                                     arm_2d_region_t *ptROI,

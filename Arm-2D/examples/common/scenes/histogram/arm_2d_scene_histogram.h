@@ -157,12 +157,12 @@ ARM_PRIVATE(
 /*============================ PROTOTYPES ====================================*/
 
 extern
-
+ARM_NONNULL(1)
 user_scene_histogram_t *__arm_2d_scene_histogram_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_histogram_t *ptScene);
 
 extern
-
+ARM_NONNULL(1)
 void user_scene_histogram_enqueue_new_value(user_scene_histogram_t *ptThis, 
                                             int_fast16_t iValue);
 #if defined(__clang__)

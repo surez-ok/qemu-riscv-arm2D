@@ -106,22 +106,22 @@ ARM_PRIVATE(
 #if defined(RTE_Acceleration_Arm_2D_Transform)
 
 extern
-
+ARM_NONNULL(1)
 void progress_wheel_init( progress_wheel_t *ptThis,
                           arm_2d_scene_t *ptTargetScene,
                           const progress_wheel_cfg_t *ptCFG);
 
 extern
-
+ARM_NONNULL(1)
 void progress_wheel_set_diameter(progress_wheel_t *ptThis, 
                                 int16_t iDiameter);
 
 extern
-
+ARM_NONNULL(1)
 void progress_wheel_on_frame_start(progress_wheel_t *ptThis);
 
 extern
-
+ARM_NONNULL(1,2)
 void progress_wheel_show(   progress_wheel_t *ptThis,
                             const arm_2d_tile_t *ptTarget,
                             const arm_2d_region_t *ptRegion,
@@ -130,11 +130,11 @@ void progress_wheel_show(   progress_wheel_t *ptThis,
                             bool bIsNewFrame);
 
 extern
-
+ARM_NONNULL(1)
 void progress_wheel_on_load(progress_wheel_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void progress_wheel_depose(progress_wheel_t *ptThis);
 
 #else

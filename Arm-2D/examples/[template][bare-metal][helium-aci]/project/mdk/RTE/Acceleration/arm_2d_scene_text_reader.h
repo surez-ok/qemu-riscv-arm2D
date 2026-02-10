@@ -100,7 +100,7 @@ ARM_PRIVATE(
 /*============================ GLOBAL VARIABLES ==============================*/
 /*============================ PROTOTYPES ====================================*/
 
-
+ARM_NONNULL(1)
 extern
 user_scene_text_reader_t *__arm_2d_scene_text_reader_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_text_reader_t *ptScene);

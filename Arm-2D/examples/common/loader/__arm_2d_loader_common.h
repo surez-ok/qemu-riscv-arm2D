@@ -130,12 +130,12 @@ size_t arm_loader_io_read(  const arm_loader_io_t *ptIO,
  * IO Class                                                                   *
  *----------------------------------------------------------------------------*/
 extern 
-
+ARM_NONNULL(1, 2)
 arm_2d_err_t arm_loader_io_file_init(   arm_loader_io_file_t *ptThis, 
                                         const char *pchFilePath);
 
 extern
-
+ARM_NONNULL(1, 2)
 arm_2d_err_t arm_loader_io_binary_init( arm_loader_io_binary_t *ptThis, 
                                         const uint8_t *pchBinary,
                                         size_t tSize);
@@ -151,7 +151,7 @@ arm_2d_err_t arm_loader_io_binary_init( arm_loader_io_binary_t *ptThis,
  *  }
  */
 extern
-
+ARM_NONNULL(1)
 arm_2d_err_t arm_loader_io_rom_init( arm_loader_io_binary_t *ptThis, 
                                      uintptr_t nAddress,
                                      size_t tSize);
@@ -167,14 +167,14 @@ arm_2d_err_t arm_loader_io_rom_init( arm_loader_io_binary_t *ptThis,
  * \return the error code for this initialization.
  */
 extern
-
+ARM_NONNULL(1)
 arm_2d_err_t arm_loader_io_window_init( arm_loader_io_window_t *ptThis, 
                                         uint8_t *pchBuffer,
                                         uint16_t hwSize,
                                         uint16_t hwWindowSize);
 
 extern
-
+ARM_NONNULL(1,2)
 void arm_loader_io_window_enqueue(  arm_loader_io_window_t *ptThis, 
                                     void *pBuffer, 
                                     size_t tSize);

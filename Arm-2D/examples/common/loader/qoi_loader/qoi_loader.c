@@ -99,13 +99,13 @@ arm_2d_err_t __arm_2d_qoi_decode(arm_qoi_loader_t *ptThis, arm_2d_region_t *ptRe
 static
 bool __arm_qoi_decode_prepare(arm_qoi_loader_t *ptThis);
 
-
+ARM_NONNULL(1,2)
 static
 void __arm_qoi_save_context_to( arm_qoi_loader_t *ptThis, 
                                 arm_qoi_context_t *ptContext,
                                 arm_2d_location_t *ptLocation);
 
-
+ARM_NONNULL(1,2)
 static
 void __arm_qoi_context_add_to_list(   arm_qoi_context_t **ppList, 
                                         arm_qoi_context_t *ptItem,
@@ -115,7 +115,7 @@ void __arm_qoi_context_add_to_list(   arm_qoi_context_t **ppList,
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-
+ARM_NONNULL(1,2)
 arm_2d_err_t arm_qoi_loader_init( arm_qoi_loader_t *ptThis,
                                   arm_qoi_loader_cfg_t *ptCFG)
 {
@@ -538,7 +538,7 @@ void __arm_qoi_decode_fully(arm_qoi_loader_t *ptThis,
     }
 }
 
-
+ARM_NONNULL(1,2,3)
 static
 void __arm_qoi_decode_partial(arm_qoi_loader_t *ptThis, 
                                 arm_2d_region_t *ptRegion,
@@ -597,7 +597,7 @@ void __arm_qoi_decode_partial(arm_qoi_loader_t *ptThis,
     }
 }
 
-
+ARM_NONNULL(1)
 void arm_qoi_loader_on_load( arm_qoi_loader_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -655,7 +655,7 @@ void arm_qoi_loader_on_load( arm_qoi_loader_t *ptThis)
 
 }
 
-
+ARM_NONNULL(1)
 void arm_qoi_loader_depose( arm_qoi_loader_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -715,7 +715,7 @@ void arm_qoi_loader_depose( arm_qoi_loader_t *ptThis)
 
 }
 
-
+ARM_NONNULL(1)
 void arm_qoi_loader_on_frame_start( arm_qoi_loader_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -728,7 +728,7 @@ void arm_qoi_loader_on_frame_start( arm_qoi_loader_t *ptThis)
 
 }
 
-
+ARM_NONNULL(1)
 void arm_qoi_loader_on_frame_complete( arm_qoi_loader_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -1012,7 +1012,7 @@ void  __arm_qoi_vres_buffer_deposer(  uintptr_t pTarget,
  * Context                                                                    *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(1,2)
 static
 void __arm_qoi_context_add_to_list(   arm_qoi_context_t **ppList, 
                                         arm_qoi_context_t *ptItem,
@@ -1088,7 +1088,7 @@ label_next_item:
     }
 }
 
-
+ARM_NONNULL(1)
 arm_2d_err_t arm_qoi_loader_add_reference_point_in_image( arm_qoi_loader_t *ptThis, 
                                                             arm_2d_location_t tLocation)
 {
@@ -1133,7 +1133,7 @@ arm_2d_err_t arm_qoi_loader_add_reference_point_in_image( arm_qoi_loader_t *ptTh
     return ARM_2D_ERR_NONE;
 }
 
-
+ARM_NONNULL(1)
 arm_2d_err_t arm_qoi_loader_add_reference_point_on_canvas(
                                             arm_qoi_loader_t *ptThis,
                                             arm_2d_location_t tImageLocation,
@@ -1146,7 +1146,7 @@ arm_2d_err_t arm_qoi_loader_add_reference_point_on_canvas(
                                                          tReferencePoint);
 }
 
-
+ARM_NONNULL(1,2)
 arm_2d_err_t arm_qoi_loader_add_reference_point_on_virtual_screen(
                             arm_qoi_loader_t *ptThis,
                             arm_2d_tile_t *ptTile,
@@ -1163,7 +1163,7 @@ arm_2d_err_t arm_qoi_loader_add_reference_point_on_virtual_screen(
 }
 
 
-
+ARM_NONNULL(1,2)
 static
 void __arm_qoi_save_context_to( arm_qoi_loader_t *ptThis, 
                                 arm_qoi_context_t *ptContext,

@@ -327,7 +327,7 @@ IMPL_PFB_ON_DRAW(__pfb_draw_scene_histogram_handler)
     return arm_fsm_rt_cpl;
 }
 
-
+ARM_NONNULL(1)
 void user_scene_histogram_enqueue_new_value(user_scene_histogram_t *ptThis, 
                                             int_fast16_t iValue)
 {
@@ -357,7 +357,7 @@ int32_t histogram_get_bin_value(void *pTarget,
 }
 
 
-//ARM_NONNULL(1)
+ARM_NONNULL(1)
 user_scene_histogram_t *__arm_2d_scene_histogram_init(
                                         arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_histogram_t *ptThis)

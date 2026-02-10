@@ -90,7 +90,7 @@ ARM_PRIVATE(
 /*============================ PROTOTYPES ====================================*/
 
 extern
-
+ARM_NONNULL(1,2)
 arm_2d_font_t *arm_freetype_loader_file_io_init(arm_freetype_loader_t *ptThis,
                                                 const char *pchPath,
                                                 int16_t iIndex,
@@ -100,7 +100,7 @@ extern
 void arm_freetype_loader_depose(arm_freetype_loader_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 arm_2d_err_t arm_freetype_get_error(arm_freetype_loader_t *ptThis);
 
 

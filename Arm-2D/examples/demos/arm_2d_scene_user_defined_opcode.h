@@ -112,7 +112,7 @@ ARM_PRIVATE(
 /*============================ GLOBAL VARIABLES ==============================*/
 /*============================ PROTOTYPES ====================================*/
 
-// ARM_NONNULL(1)
+ARM_NONNULL(1)
 extern
 user_scene_user_defined_opcode_t *__arm_2d_scene_user_defined_opcode_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_user_defined_opcode_t *ptScene);

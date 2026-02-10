@@ -105,7 +105,7 @@ const arm_2d_tile_t c_tileLineVerticalLineMask = {
 
 /*============================ IMPLEMENTATION ================================*/
 
-
+ARM_NONNULL(1,2)
 void histogram_init( histogram_t *ptThis,
                      histogram_cfg_t *ptCFG)
 {
@@ -194,7 +194,7 @@ void histogram_init( histogram_t *ptThis,
 
 }
 
-
+ARM_NONNULL(1)
 void histogram_depose( histogram_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -206,7 +206,7 @@ void histogram_depose( histogram_t *ptThis)
     }
 }
 
-
+ARM_NONNULL(1)
 arm_2d_size_t histogram_get_size(histogram_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -214,7 +214,7 @@ arm_2d_size_t histogram_get_size(histogram_t *ptThis)
     return this.tHistogramSize;
 }
 
-
+ARM_NONNULL(1)
 void histogram_on_frame_start( histogram_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -249,7 +249,7 @@ void histogram_on_frame_start( histogram_t *ptThis)
     }
 }
 
-
+ARM_NONNULL(1)
 void histogram_show(histogram_t *ptThis,
                     const arm_2d_tile_t *ptTile, 
                     const arm_2d_region_t *ptRegion,

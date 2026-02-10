@@ -131,7 +131,7 @@ bool __arm_tjpgd_decode_prepare(arm_tjpgd_loader_t *ptThis);
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-
+ARM_NONNULL(1,2)
 arm_2d_err_t arm_tjpgd_loader_init( arm_tjpgd_loader_t *ptThis,
                                     arm_tjpgd_loader_cfg_t *ptCFG)
 {
@@ -528,7 +528,7 @@ void __arm_tjpgd_decode_fully(arm_tjpgd_loader_t *ptThis,
     }
 }
 
-
+ARM_NONNULL(1,2,3)
 static
 void __arm_tjpgd_decode_partial(arm_tjpgd_loader_t *ptThis, 
                                 arm_2d_region_t *ptRegion,
@@ -589,7 +589,7 @@ void __arm_tjpgd_decode_partial(arm_tjpgd_loader_t *ptThis,
     }
 }
 
-
+ARM_NONNULL(1)
 void arm_tjpgd_loader_on_load( arm_tjpgd_loader_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -671,7 +671,7 @@ void arm_tjpgd_loader_on_load( arm_tjpgd_loader_t *ptThis)
 
 }
 
-
+ARM_NONNULL(1)
 void arm_tjpgd_loader_depose( arm_tjpgd_loader_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -731,7 +731,7 @@ void arm_tjpgd_loader_depose( arm_tjpgd_loader_t *ptThis)
 
 }
 
-
+ARM_NONNULL(1)
 void arm_tjpgd_loader_on_frame_start( arm_tjpgd_loader_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -747,7 +747,7 @@ void arm_tjpgd_loader_on_frame_start( arm_tjpgd_loader_t *ptThis)
     }
 }
 
-
+ARM_NONNULL(1)
 void arm_tjpgd_loader_on_frame_complete( arm_tjpgd_loader_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -1037,7 +1037,7 @@ void  __arm_tjpgd_vres_buffer_deposer(  uintptr_t pTarget,
  * Context                                                                    *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(1,2)
 static
 void __arm_tjpgd_context_add_to_list(   arm_tjpgd_context_t **ppList, 
                                         arm_tjpgd_context_t *ptItem,
@@ -1113,7 +1113,7 @@ label_next_item:
     }
 }
 
-
+ARM_NONNULL(1)
 arm_2d_err_t arm_tjpgd_loader_add_reference_point_in_image( arm_tjpgd_loader_t *ptThis, 
                                                             arm_2d_location_t tLocation)
 {
@@ -1161,7 +1161,7 @@ arm_2d_err_t arm_tjpgd_loader_add_reference_point_in_image( arm_tjpgd_loader_t *
     return ARM_2D_ERR_NONE;
 }
 
-
+ARM_NONNULL(1)
 arm_2d_err_t arm_tjpgd_loader_add_reference_point_on_canvas(
                                             arm_tjpgd_loader_t *ptThis,
                                             arm_2d_location_t tImageLocation,
@@ -1174,7 +1174,7 @@ arm_2d_err_t arm_tjpgd_loader_add_reference_point_on_canvas(
                                                          tReferencePoint);
 }
 
-
+ARM_NONNULL(1,2)
 arm_2d_err_t arm_tjpgd_loader_add_reference_point_on_virtual_screen(
                             arm_tjpgd_loader_t *ptThis,
                             arm_2d_tile_t *ptTile,
@@ -1192,7 +1192,7 @@ arm_2d_err_t arm_tjpgd_loader_add_reference_point_on_virtual_screen(
 
 
 
-
+ARM_NONNULL(1)
 static
 bool __arm_2d_tjpgd_is_context_before_the_target_region(arm_tjpgd_context_t *ptContext, 
                                                         arm_2d_location_t tLocation,

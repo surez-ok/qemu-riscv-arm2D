@@ -93,7 +93,7 @@ ARM_PRIVATE(
 /*============================ GLOBAL VARIABLES ==============================*/
 /*============================ PROTOTYPES ====================================*/
 
-
+ARM_NONNULL(1)
 extern
 user_scene_console_window_t *__arm_2d_scene_console_window_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_console_window_t *ptScene);

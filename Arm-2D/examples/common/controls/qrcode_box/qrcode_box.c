@@ -68,7 +68,7 @@
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-
+ARM_NONNULL(1,2)
 arm_2d_err_t qrcode_box_init(   qrcode_box_t *ptThis,
                                 qrcode_box_cfg_t *ptCFG)
 {
@@ -130,7 +130,7 @@ arm_2d_err_t qrcode_box_init(   qrcode_box_t *ptThis,
 
 }
 
-
+ARM_NONNULL(1)
 void qrcode_box_depose( qrcode_box_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -141,7 +141,7 @@ void qrcode_box_depose( qrcode_box_t *ptThis)
     }
 }
 
-
+ARM_NONNULL(1)
 void qrcode_box_on_load( qrcode_box_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -192,7 +192,7 @@ void qrcode_box_on_load( qrcode_box_t *ptThis)
     } while(0);
 }
 
-
+ARM_NONNULL(1)
 int16_t qrcode_box_get_size(qrcode_box_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -200,7 +200,7 @@ int16_t qrcode_box_get_size(qrcode_box_t *ptThis)
     return this.iQRCodePixelSize;
 }
 
-
+ARM_NONNULL(1)
 void qrcode_box_show(   qrcode_box_t *ptThis,
                         const arm_2d_tile_t *ptTile, 
                         const arm_2d_region_t *ptRegion, 

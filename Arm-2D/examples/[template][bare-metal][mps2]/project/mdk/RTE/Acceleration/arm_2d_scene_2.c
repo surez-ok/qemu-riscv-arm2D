@@ -393,7 +393,7 @@ IMPL_PFB_ON_DRAW(__arm_2d_number_list_draw_cover)
     return arm_fsm_rt_cpl;
 }
 
-
+ARM_NONNULL(1)
 user_scene_2_t *__arm_2d_scene2_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_2_t *ptScene)
 {

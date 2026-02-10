@@ -75,7 +75,7 @@ extern const arm_2d_tile_t c_tileWhiteNoiseGRAY8;
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-
+ARM_NONNULL(1,2)
 void crt_screen_init(   crt_screen_t *ptThis,
                         crt_screen_cfg_t *ptCFG)
 {
@@ -118,7 +118,7 @@ void crt_screen_init(   crt_screen_t *ptThis,
     image_box_init(&this.use_as__image_box_t, ptCFG->ptImageBoxCFG);
 }
 
-
+ARM_NONNULL(1)
 void crt_screen_depose( crt_screen_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -126,14 +126,14 @@ void crt_screen_depose( crt_screen_t *ptThis)
     image_box_depose(&this.use_as__image_box_t);
 }
 
-
+ARM_NONNULL(1)
 void crt_screen_on_load( crt_screen_t *ptThis)
 {
     assert(NULL != ptThis);
     image_box_on_load(&this.use_as__image_box_t);
 }
 
-
+ARM_NONNULL(1)
 void crt_screen_on_frame_start( crt_screen_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -198,7 +198,7 @@ void crt_screen_on_frame_start( crt_screen_t *ptThis)
     } while(0);
 }
 
-
+ARM_NONNULL(1)
 void crt_screen_on_frame_complete( crt_screen_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -206,7 +206,7 @@ void crt_screen_on_frame_complete( crt_screen_t *ptThis)
     image_box_on_frame_complete(&this.use_as__image_box_t);
 }
 
-
+ARM_NONNULL(1)
 void crt_screen_show(   crt_screen_t *ptThis,
                         const arm_2d_tile_t *ptTile, 
                         const arm_2d_region_t *ptRegion, 
@@ -268,7 +268,7 @@ void crt_screen_show(   crt_screen_t *ptThis,
     ARM_2D_OP_WAIT_ASYNC();
 }
 
-
+ARM_NONNULL(1)
 bool crt_screen_is_showing_noise( crt_screen_t *ptThis)
 {
     assert(NULL != ptThis);

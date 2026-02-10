@@ -122,7 +122,7 @@ arm_fsm_rt_t __arm_2d_icon_list_draw_list_core_item(
     return arm_fsm_rt_cpl;
 }
 
-
+ARM_NONNULL(1, 2, 3)
 arm_2d_err_t __icon_list_init(  icon_list_t *ptThis, 
                                 icon_list_cfg_t *ptCFG,
                                 arm_2d_i_list_region_calculator_t *ptCalculator)
@@ -158,7 +158,7 @@ arm_2d_err_t __icon_list_init(  icon_list_t *ptThis,
 }
 
 
-
+ARM_NONNULL(1)
 void icon_list_depose(icon_list_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -167,7 +167,7 @@ void icon_list_depose(icon_list_t *ptThis)
 }
 
 
-
+ARM_NONNULL(1)
 void icon_list_on_frame_start(icon_list_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -175,7 +175,7 @@ void icon_list_on_frame_start(icon_list_t *ptThis)
     __simple_list_on_frame_start(&this.use_as____simple_list_t);
 }
 
-
+ARM_NONNULL(1,2)
 arm_fsm_rt_t icon_list_show(  icon_list_t *ptThis,
                                 const arm_2d_tile_t *ptTile, 
                                 const arm_2d_region_t *ptRegion, 
@@ -191,7 +191,7 @@ arm_fsm_rt_t icon_list_show(  icon_list_t *ptThis,
 }
 
 
-
+ARM_NONNULL(1)
 void icon_list_move_selection( icon_list_t *ptThis,
                                 int16_t iSteps,
                                 int32_t nFinishInMs)
@@ -201,14 +201,14 @@ void icon_list_move_selection( icon_list_t *ptThis,
                                 nFinishInMs);
 }
 
-
+ARM_NONNULL(1)
 uint16_t icon_list_get_selected_item_id(icon_list_t *ptThis)
 {
     return __simple_list_get_selected_item_id(&this.use_as____simple_list_t);
 }
 
 
-
+ARM_NONNULL(1)
 const arm_2d_tile_t * icon_list_get_item_icon(icon_list_t *ptThis, uint_fast16_t hwItemID)
 {
     assert(NULL != ptThis);
@@ -219,20 +219,20 @@ const arm_2d_tile_t * icon_list_get_item_icon(icon_list_t *ptThis, uint_fast16_t
     return this.IconListCFG.pptileMasks[hwItemID];
 }
 
-
+ARM_NONNULL(1)
 uint16_t icon_list_get_list_item_count(icon_list_t *ptThis)
 {
     return __simple_list_get_list_item_count(&this.use_as____simple_list_t);
 }
 
-
+ARM_NONNULL(1)
 void icon_list_request_redraw_list(icon_list_t *ptThis) 
 {
     assert(NULL != ptThis);
     __simple_list_request_redraw_list(&this.use_as____simple_list_t);
 }
 
-
+ARM_NONNULL(1)
 void icon_list_request_redraw_selected_item(icon_list_t *ptThis)
 {
     assert(NULL != ptThis);

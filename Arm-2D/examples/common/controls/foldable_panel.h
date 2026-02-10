@@ -110,46 +110,46 @@ ARM_PRIVATE(
 /*============================ PROTOTYPES ====================================*/
 
 extern
-
+ARM_NONNULL(1)
 void foldable_panel_init( foldable_panel_t *ptThis,
                           foldable_panel_cfg_t *ptCFG);
 extern
-
+ARM_NONNULL(1)
 void foldable_panel_depose( foldable_panel_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void foldable_panel_on_load( foldable_panel_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void foldable_panel_on_frame_start( foldable_panel_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void foldable_panel_on_frame_complete( foldable_panel_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 arm_2d_tile_t * foldable_panel_show(foldable_panel_t *ptThis,
                                     const arm_2d_tile_t *ptTile, 
                                     const arm_2d_region_t *ptRegion, 
                                     bool bIsNewFrame);
 
 extern
-
+ARM_NONNULL(1)
 foldable_panel_status_t foldable_panel_status(foldable_panel_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void foldable_panel_unfold(foldable_panel_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void foldable_panel_fold(foldable_panel_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 arm_2d_region_t * foldable_panel_get_draw_region(foldable_panel_t *ptThis);
 
 #if defined(__clang__)

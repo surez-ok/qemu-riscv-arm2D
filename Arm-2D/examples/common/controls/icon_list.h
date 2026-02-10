@@ -83,52 +83,52 @@ typedef struct icon_list_t {
 /*============================ PROTOTYPES ====================================*/
 
 extern
-
+ARM_NONNULL(1, 2, 3)
 arm_2d_err_t __icon_list_init(
                             icon_list_t *ptThis, 
                             icon_list_cfg_t *ptCFG,
                             arm_2d_i_list_region_calculator_t *ptCalculator);
 
 extern
-
+ARM_NONNULL(1)
 void icon_list_depose(icon_list_t *ptThis);
 
 extern
-
+ARM_NONNULL(1,2)
 arm_fsm_rt_t icon_list_show(icon_list_t *ptThis,
                             const arm_2d_tile_t *ptTile, 
                             const arm_2d_region_t *ptRegion, 
                             bool bIsNewFrame);
 
 extern
-
+ARM_NONNULL(1)
 void icon_list_move_selection( icon_list_t *ptThis,
                                         int16_t iSteps,
                                         int32_t nFinishInMs);
 
 extern 
-
+ARM_NONNULL(1)
 void icon_list_on_frame_start(icon_list_t *ptThis);
 
 
 extern
-
+ARM_NONNULL(1)
 uint16_t icon_list_get_selected_item_id(icon_list_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 const arm_2d_tile_t * icon_list_get_item_icon(icon_list_t *ptThis, uint_fast16_t hwItemID);
 
 extern
-
+ARM_NONNULL(1)
 uint16_t icon_list_get_list_item_count(icon_list_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void icon_list_request_redraw_list(icon_list_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void icon_list_request_redraw_selected_item(icon_list_t *ptThis);
 
 #if defined(__clang__)

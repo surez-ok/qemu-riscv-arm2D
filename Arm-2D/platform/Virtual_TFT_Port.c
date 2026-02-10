@@ -107,7 +107,11 @@ int32_t Disp0_DrawBitmap(int16_t x,int16_t y,int16_t width,int16_t height,const 
 
 int64_t arm_2d_helper_get_system_timestamp(void)
 {
-    return (int64_t)1000000ul;
+    uint64_t time;
+
+    __asm__ volatile ("rdtime %0" : "=r"(time));
+    // virt timer freq = 10M
+    return (uint32_t)(time / 10000);
 }
 
 uint32_t arm_2d_helper_get_reference_clock_frequency(void)
@@ -121,7 +125,7 @@ void VT_Fill_Single_Color(int32_t x1, int32_t y1, int32_t x2, int32_t y2, color_
 {
     if (ramfb_intial == 0) {
         fb_info fb;
-        fb_setup(&fb, tft_fb, VT_WIDTH, VT_HEIGHT, FB_BPP);
+        fb_setup(&fb, (uint64_t)tft_fb, VT_WIDTH, VT_HEIGHT, FB_BPP);
         ramfb_intial = 1;
     }
     /*Return if the area is out the screen*/
@@ -150,7 +154,7 @@ void VT_Fill_Multiple_Colors(int32_t x1, int32_t y1, int32_t x2, int32_t y2, col
 {
     if (ramfb_intial == 0) {
         fb_info fb;
-        fb_setup(&fb, tft_fb, VT_WIDTH, VT_HEIGHT, FB_BPP);
+        fb_setup(&fb, (uint64_t)tft_fb, VT_WIDTH, VT_HEIGHT, FB_BPP);
         ramfb_intial = 1;
     }
     /*Return if the area is out the screen*/

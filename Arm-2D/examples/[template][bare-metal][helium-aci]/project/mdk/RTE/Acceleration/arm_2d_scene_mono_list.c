@@ -291,7 +291,7 @@ IMPL_PFB_ON_DRAW(__arm_2d_list_draw_cover)
     return arm_fsm_rt_cpl;
 }
 
-
+ARM_NONNULL(1)
 user_scene_mono_list_t *__arm_2d_scene_mono_list_init(   arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_mono_list_t *ptThis)
 {

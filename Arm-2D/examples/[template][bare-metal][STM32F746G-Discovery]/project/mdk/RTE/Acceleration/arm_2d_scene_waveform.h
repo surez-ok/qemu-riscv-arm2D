@@ -108,14 +108,14 @@ ARM_PRIVATE(
 /*============================ GLOBAL VARIABLES ==============================*/
 /*============================ PROTOTYPES ====================================*/
 
-
+ARM_NONNULL(1)
 extern
 user_scene_waveform_t *__arm_2d_scene_waveform_init(   
                                         arm_2d_scene_player_t *ptDispAdapter, 
                                         user_scene_waveform_t *ptScene);
 
 extern
-
+ARM_NONNULL(1)
 void arm_2d_scene_waveform_enqueue( user_scene_waveform_t *ptThis, 
                                     int16_t *piSamples, 
                                     uint16_t hwSampleCount);

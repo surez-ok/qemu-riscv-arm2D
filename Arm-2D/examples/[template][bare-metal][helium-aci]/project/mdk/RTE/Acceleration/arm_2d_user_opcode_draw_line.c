@@ -191,7 +191,7 @@ arm_2d_err_t arm_2dp_rgb565_user_draw_line_prepare(
  * the Frontend API
  */
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_user_draw_line(  
                             arm_2d_user_draw_line_descriptor_t *ptOP,
                             const arm_2d_tile_t *ptTarget,

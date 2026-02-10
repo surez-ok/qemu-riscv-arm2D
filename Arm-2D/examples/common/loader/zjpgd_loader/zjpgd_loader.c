@@ -24,7 +24,6 @@
 #include "zjpgd_loader.h"
 #include <assert.h>
 #include <string.h>
-#include "arm_zjpgd_cfg.h"
 
 #if defined(__clang__)
 #   pragma clang diagnostic push
@@ -102,14 +101,14 @@ zjd_res_t __arm_2d_zjpgd_decode(arm_zjpgd_loader_t *ptThis, arm_2d_region_t *ptR
 static
 bool __arm_zjpgd_decode_prepare(arm_zjpgd_loader_t *ptThis);
 
-
+ARM_NONNULL(1,2)
 static
 void __arm_zjpgd_save_context_to(   arm_zjpgd_loader_t *ptThis, 
                                     arm_zjpgd_context_t *ptContext,
                                     int16_t iX,
                                     int16_t iY);
 
-
+ARM_NONNULL(1,2)
 static
 void __arm_zjpgd_context_add_to_list(   arm_zjpgd_context_t **ppList, 
                                         arm_zjpgd_context_t *ptItem,
@@ -119,7 +118,7 @@ void __arm_zjpgd_context_add_to_list(   arm_zjpgd_context_t **ppList,
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-
+ARM_NONNULL(1,2)
 arm_2d_err_t arm_zjpgd_loader_init( arm_zjpgd_loader_t *ptThis,
                                     arm_zjpgd_loader_cfg_t *ptCFG)
 {
@@ -611,7 +610,7 @@ void __arm_zjpgd_decode_fully(arm_zjpgd_loader_t *ptThis,
     }
 }
 
-
+ARM_NONNULL(1,2,3)
 static
 void __arm_zjpgd_decode_partial(arm_zjpgd_loader_t *ptThis, 
                                 arm_2d_region_t *ptRegion,
@@ -668,7 +667,7 @@ void __arm_zjpgd_decode_partial(arm_zjpgd_loader_t *ptThis,
     }
 }
 
-
+ARM_NONNULL(1)
 void arm_zjpgd_loader_on_load( arm_zjpgd_loader_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -723,7 +722,7 @@ void arm_zjpgd_loader_on_load( arm_zjpgd_loader_t *ptThis)
 
 }
 
-
+ARM_NONNULL(1)
 void arm_zjpgd_loader_depose( arm_zjpgd_loader_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -783,7 +782,7 @@ void arm_zjpgd_loader_depose( arm_zjpgd_loader_t *ptThis)
 
 }
 
-
+ARM_NONNULL(1)
 void arm_zjpgd_loader_on_frame_start( arm_zjpgd_loader_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -796,7 +795,7 @@ void arm_zjpgd_loader_on_frame_start( arm_zjpgd_loader_t *ptThis)
 
 }
 
-
+ARM_NONNULL(1)
 void arm_zjpgd_loader_on_frame_complete( arm_zjpgd_loader_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -1013,7 +1012,7 @@ void  __arm_zjpgd_vres_buffer_deposer(  uintptr_t pTarget,
  * Context                                                                    *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(1,2)
 static
 void __arm_zjpgd_context_add_to_list(   arm_zjpgd_context_t **ppList, 
                                         arm_zjpgd_context_t *ptItem,
@@ -1089,7 +1088,7 @@ label_next_item:
     }
 }
 
-
+ARM_NONNULL(1)
 arm_2d_err_t arm_zjpgd_loader_add_reference_point_in_image( arm_zjpgd_loader_t *ptThis, 
                                                             arm_2d_location_t tLocation)
 {
@@ -1137,7 +1136,7 @@ arm_2d_err_t arm_zjpgd_loader_add_reference_point_in_image( arm_zjpgd_loader_t *
     return ARM_2D_ERR_NONE;
 }
 
-
+ARM_NONNULL(1)
 arm_2d_err_t arm_zjpgd_loader_add_reference_point_on_canvas(
                                             arm_zjpgd_loader_t *ptThis,
                                             arm_2d_location_t tImageLocation,
@@ -1150,7 +1149,7 @@ arm_2d_err_t arm_zjpgd_loader_add_reference_point_on_canvas(
                                                          tReferencePoint);
 }
 
-
+ARM_NONNULL(1,2)
 arm_2d_err_t arm_zjpgd_loader_add_reference_point_on_virtual_screen(
                             arm_zjpgd_loader_t *ptThis,
                             arm_2d_tile_t *ptTile,
@@ -1168,7 +1167,7 @@ arm_2d_err_t arm_zjpgd_loader_add_reference_point_on_virtual_screen(
 
 
 
-
+ARM_NONNULL(1)
 static
 bool __arm_2d_zjpgd_is_context_before_the_target_region(arm_zjpgd_context_t *ptContext, 
                                                         arm_2d_location_t tLocation,
@@ -1186,7 +1185,7 @@ bool __arm_2d_zjpgd_is_context_before_the_target_region(arm_zjpgd_context_t *ptC
     return false;
 }
 
-
+ARM_NONNULL(1,2)
 static
 void __arm_zjpgd_save_context_to(   arm_zjpgd_loader_t *ptThis, 
                                     arm_zjpgd_context_t *ptContext,

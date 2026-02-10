@@ -91,23 +91,23 @@ ARM_PRIVATE(
 /*============================ PROTOTYPES ====================================*/
 
 extern
-
+ARM_NONNULL(1)
 arm_2d_err_t qrcode_box_init(   qrcode_box_t *ptThis,
                                 qrcode_box_cfg_t *ptCFG);
 extern
-
+ARM_NONNULL(1)
 void qrcode_box_depose( qrcode_box_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void qrcode_box_on_load( qrcode_box_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 int16_t qrcode_box_get_size(qrcode_box_t *ptThis);
 
 extern 
-
+ARM_NONNULL(1)
 void qrcode_box_show(   qrcode_box_t *ptThis,
                         const arm_2d_tile_t *ptTile, 
                         const arm_2d_region_t *ptRegion, 

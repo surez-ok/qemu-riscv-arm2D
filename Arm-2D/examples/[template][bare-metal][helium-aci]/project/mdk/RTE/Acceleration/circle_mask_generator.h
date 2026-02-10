@@ -91,33 +91,33 @@ ARM_PRIVATE(
 /*============================ PROTOTYPES ====================================*/
 
 extern
-
+ARM_NONNULL(1, 2)
 arm_2d_err_t circle_mask_generator_init(circle_mask_generator_t *ptThis,
                                         circle_mask_generator_cfg_t *ptCFG);
 
 extern
-
+ARM_NONNULL(1)
 void circle_mask_generator_depose( circle_mask_generator_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void circle_mask_generator_on_load( circle_mask_generator_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void circle_mask_generator_on_frame_start( circle_mask_generator_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void circle_mask_generator_on_frame_complete( circle_mask_generator_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 arm_2d_err_t circle_mask_generator_set_radius(  circle_mask_generator_t *ptThis, 
                                                 int16_t iRadius);
 
 extern
-
+ARM_NONNULL(1)
 int16_t circle_mask_generator_get_radius(  circle_mask_generator_t *ptThis);
 
 #if defined(__clang__)
