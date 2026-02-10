@@ -148,21 +148,21 @@ extern "C" {
  * the Frontend API
  */
 {%- if variants_name == '_source_mask_target_mask_and_opacity' %}
-
+ARM_NONNULL(2,3,4,5)
 {%- elif variants_name == '_source_mask_and_target_mask' %}
-
+ARM_NONNULL(2,3,4,5)
 {%- elif variants_name == '_source_mask_and_opacity' %}
-
+ARM_NONNULL(2,3,4)
 {%- elif variants_name == '_and_source_mask' %}
-
+ARM_NONNULL(2,3,4)
 {%- elif variants_name == '_target_mask_and_opacity' %}
-
+ARM_NONNULL(2,3,4)
 {%- elif variants_name == '_and_target_mask' %}
-
+ARM_NONNULL(2,3,4)
 {%- elif variants_name == '_and_opacity' %}
-
+ARM_NONNULL(2,3)
 {%- elif variants_name == '' %}
-
+ARM_NONNULL(2,3)
 {%- endif %}
 arm_2d_err_t arm_2dp_{{colour_name}}_tile_copy_with_transformed_mask{{variants_name}}_prepare(
                                         arm_2d_op_tile_cp_src_msk_trans_msk_des_msk_opa_t *ptOP,

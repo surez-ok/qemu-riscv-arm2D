@@ -74,7 +74,7 @@
 /*============================ IMPLEMENTATION ================================*/
 
 
-
+ARM_NONNULL(1,2)
 arm_2d_helper_map_t *__arm_2d_helper_map_init(  arm_2d_helper_map_t *ptThis, 
                                                 arm_2d_helper_map_cfg_t *ptCFG)
 {

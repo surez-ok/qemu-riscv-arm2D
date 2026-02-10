@@ -5,26 +5,10 @@
 # 输出静态库
 TARGET_LIB = libarm2d.a
 
-# 交叉编译工具链
-CC      := riscv64-unknown-elf-gcc
-AR      := riscv64-unknown-elf-ar
-RM      := rm -f
-
-ARM2D_HOST               ?= 0
-ARM2D_HELPER             ?= 1
-ARM2D_CMSIS_RTOS2        ?= 0
-ARM2D_RT_THREAD          ?= 0
-ARM2D_LCD_PRINTF         ?= 1
-ARM2D_TJPGD_LOADER       ?= 0
-ARM2D_CONTROLS           ?= 0
-ARM2D_BENCHMARK_GENERIC  ?= 0
-ARM2D_BENCHMARK_WATCHPANEL ?= 0
-PLATFORM_VIRT            ?= platform
-
 ifeq ($(ARM2D_HOST),1)
 	DEFINES += -DHOST
 	DEFINES += -DARM_SECTION\(x\)= -D__va_list=va_list
-	CFLAGS += -fms-extensions -Wno-macro-redefined
+	CFLAGS := -fms-extensions -Wno-macro-redefined
 else
 	ifeq ($(PLATFORM_VIRT),)
 		$(error PLATFORM_VIRT must be set when ARM2D_HOST=0)
@@ -48,7 +32,7 @@ DEFINES += \
 	SOURCES += \
 	$(PLATFORM_VIRT)/qemu-display-ramfb/fb.c \
 	$(PLATFORM_VIRT)/qemu-display-ramfb/qemu_dma.c
-	CFLAGS += -Wno-nonnull-compare -Wno-unused-value -fms-extensions
+	CFLAGS := -Wno-nonnull-compare -Wno-unused-value -fms-extensions
 endif
 
 INCLUDES += -ILibrary/Include/template
@@ -74,8 +58,7 @@ SOURCES += \
 	Library/Source/arm_2d_transform.c \
 	Library/Source/arm_2d_filter.c
 
-INCLUDES += -ILibrary/Include/  
-
+INCLUDES += -ILibrary/Include/
 
 ifeq ($(ARM2D_HELPER),1)
 	INCLUDES += -IHelper/Include/ 
@@ -297,12 +280,10 @@ endif
 # 编译规则
 # ==============================
 
-MARCH_FLAG ?= -march=rv64imafdc -mabi=lp64d -mcmodel=medany 
-
 OBJECTS := $(SOURCES:.c=.o)
+DEPS := $(OBJECTS:.o=.d)
 
-CFLAGS += -g $(MARCH_FLAG) $(INCLUDES) $(DEFINES) -Wall -O2
-
+CFLAGS += -g $(SUBDIR_CFLAGS) $(MARCH_FLAG) $(INCLUDES) $(DEFINES)
 all: $(TARGET_LIB)
 
 %.o: %.c
@@ -312,6 +293,8 @@ $(TARGET_LIB): $(OBJECTS)
 	$(AR) rcs $@ $^
 
 clean:
-	$(RM) $(OBJECTS) $(TARGET_LIB)
+	$(RM) -rf $(OBJECTS) $(TARGET_LIB) $(DEPS)
+
+-include $(DEPS)
 
 .PHONY: all clean

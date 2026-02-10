@@ -109,7 +109,7 @@
             ___MFDMM_API_FUNC(__NAME, __API_MFDMM_COLOUR, __API_MFDMM_MIRROR_TYPE)
 
 
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t __MFDMM_API_FUNC(tile_fill_with_des_mask)(
                                         __API_MFDMM_OP_TYPE *ptOP,
                                         const arm_2d_tile_t *ptSource,

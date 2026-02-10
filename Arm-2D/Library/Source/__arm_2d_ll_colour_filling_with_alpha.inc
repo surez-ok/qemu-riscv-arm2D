@@ -401,7 +401,6 @@ void __ARM_2D_FUNC(colour_filling_a4_mask_opacity)(
     int_fast16_t iHeight = ptCopySize->iHeight;
     int_fast16_t iWidth  = ptCopySize->iWidth;
 
-
     for (int_fast16_t y = 0; y < iHeight; y++) {
 
         uint8_t *__RESTRICT pchMask = pchAlpha;

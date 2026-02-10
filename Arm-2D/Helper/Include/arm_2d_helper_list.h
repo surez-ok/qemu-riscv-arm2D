@@ -407,7 +407,7 @@ extern __arm_2d_list_item_iterator ARM_2D_LIST_ITERATOR_ARRAY;
  * \return arm_2d_err_t the operation result
  */
 extern
-
+ARM_NONNULL(1,2)
 arm_2d_err_t __arm_2d_list_core_init(   __arm_2d_list_core_t *ptThis,
                                         __arm_2d_list_core_cfg_t *ptCFG);
 
@@ -418,7 +418,7 @@ arm_2d_err_t __arm_2d_list_core_init(   __arm_2d_list_core_t *ptThis,
  * \return arm_2d_size_t the list size
  */
 extern
-
+ARM_NONNULL(1)
 arm_2d_size_t __arm_2d_list_core_get_list_size(__arm_2d_list_core_t *ptThis);
 
 /*!
@@ -429,7 +429,7 @@ arm_2d_size_t __arm_2d_list_core_get_list_size(__arm_2d_list_core_t *ptThis);
  * \return arm_2d_region_t* the address of the region buffer
  */
 extern
-
+ARM_NONNULL(1,2)
 arm_2d_region_t *__arm_2d_list_core_get_selection_region(
                                                 __arm_2d_list_core_t *ptThis,
                                                 arm_2d_region_t *ptRegionBuffer);
@@ -441,7 +441,7 @@ arm_2d_region_t *__arm_2d_list_core_get_selection_region(
  * \return arm_2d_tile_t* the inner list tile
  */
 extern
-
+ARM_NONNULL(1)
 arm_2d_tile_t *__arm_2d_list_core_get_inner_tile(__arm_2d_list_core_t *ptThis);
 
 /*!
@@ -457,7 +457,7 @@ arm_2d_tile_t *__arm_2d_list_core_get_inner_tile(__arm_2d_list_core_t *ptThis);
  * \return false the PI mode was previously disabled
  */
 extern
-
+ARM_NONNULL(1)
 bool __arm_2d_list_core_indicator_pi_mode_config(
                                     __arm_2d_list_core_t *ptThis, 
                                     bool bEnable, 
@@ -473,7 +473,7 @@ bool __arm_2d_list_core_indicator_pi_mode_config(
  * \return arm_fsm_rt_t the fsm status
  */
 extern
-
+ARM_NONNULL(1,2)
 arm_fsm_rt_t __arm_2d_list_core_show(   __arm_2d_list_core_t *ptThis,
                                         const arm_2d_tile_t *ptTarget,
                                         const arm_2d_region_t *ptRegion,
@@ -493,7 +493,7 @@ arm_fsm_rt_t __arm_2d_list_core_show(   __arm_2d_list_core_t *ptThis,
  *              - (nFinishInMs == 0) do not change current configuration
  */
 extern
-
+ARM_NONNULL(1)
 void __arm_2d_list_core_move_request(   __arm_2d_list_core_t *ptThis, 
                                         int16_t iSteps,
                                         int32_t nFinishInMs);
@@ -509,7 +509,7 @@ void __arm_2d_list_core_move_request(   __arm_2d_list_core_t *ptThis,
  * \return arm_2d_err_t the operation result
  */
 extern
-
+ARM_NONNULL(1)
 void __arm_2d_list_core_move_offset(__arm_2d_list_core_t *ptThis, 
                                     int16_t iOffset);
 #endif
@@ -521,7 +521,7 @@ void __arm_2d_list_core_move_offset(__arm_2d_list_core_t *ptThis,
  * \return uint16_t the item ID
  */
 extern
-
+ARM_NONNULL(1)
 uint16_t __arm_2d_list_core_get_selected_item_id(__arm_2d_list_core_t *ptThis);
 
 /*!
@@ -531,7 +531,7 @@ uint16_t __arm_2d_list_core_get_selected_item_id(__arm_2d_list_core_t *ptThis);
  * \return arm_2d_list_item_t* the selected item
  */
 extern
-
+ARM_NONNULL(1)
 arm_2d_list_item_t *__arm_2d_list_core_get_selected_item(__arm_2d_list_core_t *ptThis);
 
 /*!
@@ -544,7 +544,7 @@ arm_2d_list_item_t *__arm_2d_list_core_get_selected_item(__arm_2d_list_core_t *p
  * \return false the list has no change.
  */
 extern
-
+ARM_NONNULL(1)
 bool __arm_2d_list_core_need_redraw(__arm_2d_list_core_t *ptThis, bool bAutoreset);
 
 /*!
@@ -557,7 +557,7 @@ bool __arm_2d_list_core_need_redraw(__arm_2d_list_core_t *ptThis, bool bAutorese
  * \return false the list has no change.
  */
 extern
-
+ARM_NONNULL(1)
 bool __arm_2d_list_core_is_list_moving(__arm_2d_list_core_t *ptThis);
 
 /*!
@@ -570,11 +570,11 @@ bool __arm_2d_list_core_is_list_moving(__arm_2d_list_core_t *ptThis);
  * \return false the list isn't scrolling.
  */
 extern
-
+ARM_NONNULL(1)
 bool __arm_2d_list_core_is_list_scrolling(__arm_2d_list_core_t *ptThis);
 
 extern
-
+ARM_NONNULL(1,2)
 /*!
  * \brief get list item with a specified direction instruction
  * 

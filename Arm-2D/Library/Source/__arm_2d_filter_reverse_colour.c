@@ -85,7 +85,7 @@ extern "C" {
  * the Frontend API
  */
 
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_gray8_filter_reverse_colour(  
                                                 arm_2d_op_fill_cl_msk_t *ptOP,
                                                 const arm_2d_tile_t *ptTarget,
@@ -174,7 +174,7 @@ const __arm_2d_op_info_t ARM_2D_OP_FILTER_REVERSE_COLOUR_GRAY8 = {
  * the Frontend API
  */
 
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_rgb565_filter_reverse_colour(  
                                                 arm_2d_op_fill_cl_msk_t *ptOP,
                                                 const arm_2d_tile_t *ptTarget,
@@ -263,7 +263,7 @@ const __arm_2d_op_info_t ARM_2D_OP_FILTER_REVERSE_COLOUR_RGB565 = {
  * the Frontend API
  */
 
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_cccn888_filter_reverse_colour(  
                                                 arm_2d_op_fill_cl_msk_t *ptOP,
                                                 const arm_2d_tile_t *ptTarget,

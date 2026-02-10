@@ -116,17 +116,17 @@ ARM_PRIVATE(
 /*============================ PROTOTYPES ====================================*/
 
 extern
-
+ARM_NONNULL(1,3)
 bool console_box_init(  console_box_t *ptThis,
                         arm_2d_scene_t *ptTargetScene,
                         console_box_cfg_t *ptCFG);
 
 extern
-
+ARM_NONNULL(1)
 void console_box_depose( console_box_t *ptThis);
 
 extern
-
+ARM_NONNULL(1)
 void console_box_show(  console_box_t *ptThis,
                         const arm_2d_tile_t *ptTile, 
                         const arm_2d_region_t *ptRegion, 
@@ -140,19 +140,19 @@ void console_box_show(  console_box_t *ptThis,
  * \retval true the console is updated.
  */
 extern
-
+ARM_NONNULL(1)
 bool console_box_on_frame_start(console_box_t *ptThis);
 
 extern
-
+ARM_NONNULL(1,2)
 int console_box_printf(console_box_t *ptThis, const char *format, ...);
 
 extern
-
+ARM_NONNULL(1)
 bool console_box_putchar(console_box_t *ptThis, uint8_t chChar);
 
 extern
-
+ARM_NONNULL(1)
 void console_box_clear_screen(console_box_t *ptThis);
 
 #if defined(__clang__)

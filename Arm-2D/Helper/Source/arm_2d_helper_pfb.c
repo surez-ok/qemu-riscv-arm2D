@@ -87,7 +87,7 @@
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ PROTOTYPES ====================================*/
 
-
+ARM_NONNULL(1)
 static void __arm_2d_helper_dirty_region_pool_free(
                                             arm_2d_helper_pfb_t *ptThis,
                                             arm_2d_region_list_item_t *ptItem);
@@ -99,7 +99,7 @@ static void __arm_2d_helper_dirty_region_pool_free(
  * PFB Helper                                                                 *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(1)
 arm_2d_pfb_t *__arm_2d_helper_pfb_new(arm_2d_helper_pfb_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -137,7 +137,7 @@ arm_2d_pfb_t *__arm_2d_helper_pfb_new(arm_2d_helper_pfb_t *ptThis)
     return ptPFB;
 }
 
-
+ARM_NONNULL(1)
 void __arm_2d_helper_pfb_free(arm_2d_helper_pfb_t *ptThis, arm_2d_pfb_t *ptPFB)
 {
     assert(NULL != ptThis);
@@ -166,7 +166,7 @@ void __arm_2d_helper_pfb_free(arm_2d_helper_pfb_t *ptThis, arm_2d_pfb_t *ptPFB)
     );
 }
 
-
+ARM_NONNULL(1,2)
 arm_2d_err_t arm_2d_helper_pfb_init(arm_2d_helper_pfb_t *ptThis, 
                                     arm_2d_helper_pfb_cfg_t *ptCFG)
 {
@@ -351,14 +351,14 @@ arm_2d_err_t arm_2d_helper_pfb_init(arm_2d_helper_pfb_t *ptThis,
     return ARM_2D_ERR_NONE;
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_pfb_deinit(arm_2d_helper_pfb_t *ptThis) 
 {
     assert(NULL != ptThis);
     arm_2d_port_free_semaphore(this.Adapter.pFPBPoolAvailable);
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_pfb_policy(arm_2d_helper_pfb_t *ptThis, uint8_t chPolicyMask)
 {
     assert(NULL != ptThis);
@@ -367,7 +367,7 @@ void arm_2d_helper_pfb_policy(arm_2d_helper_pfb_t *ptThis, uint8_t chPolicyMask)
         = chPolicyMask & ARM_2D_PFB_SCAN_POLICY_VERTICAL_FIRST;
 }
 
-
+ARM_NONNULL(1)
 arm_2d_region_t arm_2d_helper_pfb_get_display_area(arm_2d_helper_pfb_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -375,7 +375,7 @@ arm_2d_region_t arm_2d_helper_pfb_get_display_area(arm_2d_helper_pfb_t *ptThis)
     return this.tCFG.tDisplayArea;
 }
 
-
+ARM_NONNULL(1)
 arm_2d_size_t arm_2d_helper_pfb_get_pfb_size(arm_2d_helper_pfb_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -383,7 +383,7 @@ arm_2d_size_t arm_2d_helper_pfb_get_pfb_size(arm_2d_helper_pfb_t *ptThis)
     return this.tCFG.FrameBuffer.tFrameSize;
 }
 
-
+ARM_NONNULL(1)
 arm_2d_location_t arm_2d_helper_pfb_get_absolute_location(  
                                                     arm_2d_tile_t *ptTile, 
                                                     arm_2d_location_t tLocation)
@@ -393,21 +393,21 @@ arm_2d_location_t arm_2d_helper_pfb_get_absolute_location(
     return arm_2d_get_absolute_location(ptTile, tLocation, true);
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_pfb_ignore_low_level_flush(arm_2d_helper_pfb_t *ptThis)
 {
     assert(NULL != ptThis);
     this.Adapter.bIgnoreLowLevelFlush = true;
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_pfb_resume_low_level_flush(arm_2d_helper_pfb_t *ptThis)
 {
     assert(NULL != ptThis);
     this.Adapter.bIgnoreLowLevelFlush = false;
 }
 
-
+ARM_NONNULL(1)
 bool arm_2d_helper_pfb_full_frame_refresh_mode(arm_2d_helper_pfb_t *ptThis, bool bEnabled)
 {
     bool bOldStatus = false;
@@ -419,7 +419,7 @@ bool arm_2d_helper_pfb_full_frame_refresh_mode(arm_2d_helper_pfb_t *ptThis, bool
     return bOldStatus;
 }
 
-
+ARM_NONNULL(1)
 bool arm_2d_helper_pfb_anti_noise_scan_mode(arm_2d_helper_pfb_t *ptThis, bool bEnabled)
 {
     bool bOldStatus = false;
@@ -431,21 +431,21 @@ bool arm_2d_helper_pfb_anti_noise_scan_mode(arm_2d_helper_pfb_t *ptThis, bool bE
     return bOldStatus;
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_hide_navigation_layer(arm_2d_helper_pfb_t *ptThis)
 {
     assert(NULL != ptThis);
     this.Adapter.bHideNavigationLayer = true;
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_show_navigation_layer(arm_2d_helper_pfb_t *ptThis)
 {
     assert(NULL != ptThis);
     this.Adapter.bHideNavigationLayer = false;
 }
 
-
+ARM_NONNULL(1)
 void __arm_2d_helper_pfb_enable_drawing_canvas_colour(arm_2d_helper_pfb_t *ptThis,
                                                       arm_2d_colour_t tColour)
 {
@@ -457,14 +457,14 @@ void __arm_2d_helper_pfb_enable_drawing_canvas_colour(arm_2d_helper_pfb_t *ptThi
     }
 }
 
-
+ARM_NONNULL(1)
 void __arm_2d_helper_pfb_disable_drawing_canvas_colour(arm_2d_helper_pfb_t *ptThis)
 {
     assert(NULL != ptThis);
     this.Adapter.bIgnoreCanvasColour = true;
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_pfb_flush(arm_2d_helper_pfb_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -527,7 +527,7 @@ void __arm_2d_helper_enqueue_pfb(arm_2d_helper_pfb_t *ptThis)
     arm_2d_helper_pfb_flush(ptThis);
 }
 
-
+ARM_NONNULL(1)
 void __arm_2d_helper_pfb_report_rendering_complete( arm_2d_helper_pfb_t *ptThis,
                                                     arm_2d_pfb_t *ptPFB)
 {
@@ -633,7 +633,7 @@ void __arm_2d_helper_low_level_rendering(arm_2d_helper_pfb_t *ptThis)
 
 }
 
-
+ARM_NONNULL(1)
 bool arm_2d_helper_is_frame_skipped(arm_2d_helper_pfb_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -784,7 +784,7 @@ static bool __arm_2d_helper_pfb_get_next_dirty_region(arm_2d_helper_pfb_t *ptThi
  * Optimized Dirty Regions                                                    *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_pfb_enable_dirty_region_optimization(
                                         arm_2d_helper_pfb_t *ptThis,
                                         arm_2d_region_list_item_t *ptRegions,
@@ -809,7 +809,7 @@ void arm_2d_helper_pfb_enable_dirty_region_optimization(
     } while(--chCount);
 }
 
-
+ARM_NONNULL(1)
 bool arm_2d_helper_pfb_disable_dirty_region_optimization(
                                                 arm_2d_helper_pfb_t *ptThis)
 {
@@ -824,7 +824,7 @@ bool arm_2d_helper_pfb_disable_dirty_region_optimization(
 }
 
 
-
+ARM_NONNULL(1)
 static void __arm_2d_helper_dirty_region_pool_free(
                                             arm_2d_helper_pfb_t *ptThis,
                                             arm_2d_region_list_item_t *ptItem)
@@ -863,7 +863,7 @@ static void __arm_2d_helper_dirty_region_pool_free(
     }
 }
 
-
+ARM_NONNULL(1)
 static 
 arm_2d_region_list_item_t *__arm_2d_helper_dirty_region_pool_new(
                                             arm_2d_helper_pfb_t *ptThis)
@@ -924,7 +924,7 @@ arm_2d_region_list_item_t *__arm_2d_helper_dirty_region_pool_new(
     return ptItem;
 }
 
-
+ARM_NONNULL(1)
 static 
 void __arm_2d_helper_free_dirty_region_working_list(arm_2d_helper_pfb_t *ptThis, 
                                                     arm_2d_region_list_item_t *ptList)
@@ -945,7 +945,7 @@ void __arm_2d_helper_free_dirty_region_working_list(arm_2d_helper_pfb_t *ptThis,
     }
 }
 
-
+ARM_NONNULL(1,2)
 static 
 void __arm_2d_helper_add_item_to_weighted_dirty_region_list(  
                                                 arm_2d_region_list_item_t **pptList,
@@ -1000,7 +1000,7 @@ void __arm_2d_helper_add_item_to_weighted_dirty_region_list(
     *pptList = ptItem;
 }
 
-
+ARM_NONNULL(1,2)
 static 
 arm_2d_region_list_item_t * __arm_2d_helper_remove_item_from_weighted_dirty_region_list(  
                                                 arm_2d_region_list_item_t **pptList,
@@ -1050,7 +1050,7 @@ arm_2d_region_list_item_t * __arm_2d_helper_remove_item_from_weighted_dirty_regi
     return ptItem;
 }
 
-
+ARM_NONNULL(1,2,3)
 static 
 arm_2d_region_t * __arm_2d_remove_overlapped_region_vertically (
                                          const arm_2d_region_t *ptOriginal,
@@ -1098,7 +1098,7 @@ arm_2d_region_t * __arm_2d_remove_overlapped_region_vertically (
 
 
 
-
+ARM_NONNULL(1,2,3)
 static 
 arm_2d_region_t * __arm_2d_remove_overlapped_region_horizontally (
                                          const arm_2d_region_t *ptOriginal,
@@ -1146,7 +1146,7 @@ arm_2d_region_t * __arm_2d_remove_overlapped_region_horizontally (
 }
 
 
-
+ARM_NONNULL(1,2)
 static 
 void __arm_2d_helper_update_dirty_region_working_list(  
                                                 arm_2d_helper_pfb_t *ptThis, 
@@ -2725,7 +2725,7 @@ __WEAK int32_t __arm_2d_helper_perf_counter_stop(int64_t *plTimestamp,
 
 
 
-
+ARM_NONNULL(1,3)
 arm_2d_err_t arm_2d_helper_pfb_update_dependency(
                             arm_2d_helper_pfb_t *ptThis, 
                             uint_fast8_t chMask,
@@ -2763,7 +2763,7 @@ arm_2d_err_t arm_2d_helper_pfb_update_dependency(
     return ARM_2D_ERR_NONE;
 }
 
-
+ARM_NONNULL(1)
 bool arm_2d_helper_pfb_get_current_framebuffer( arm_2d_helper_pfb_t *ptThis,
                                                 const arm_2d_tile_t **pptTile)
 {
@@ -2776,7 +2776,7 @@ bool arm_2d_helper_pfb_get_current_framebuffer( arm_2d_helper_pfb_t *ptThis,
     return this.Adapter.bIsNewFrame;
 }
 
-
+ARM_NONNULL(1)
 arm_fsm_rt_t arm_2d_helper_pfb_task(arm_2d_helper_pfb_t *ptThis, 
                                     arm_2d_region_list_item_t *ptDirtyRegions) 
 {   
@@ -3292,7 +3292,7 @@ ARM_PT_END()
  * 3FB (Direct Mode) Helper                                                   *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(1)
 static
 void __arm_2d_helper_3fb_dma_copy(  arm_2d_helper_3fb_t *ptThis,
                                     void *pObj,
@@ -3335,7 +3335,7 @@ bool __arm_2d_helper_3fb_dma_2d_copy(   arm_2d_helper_3fb_t *ptThis,
     return true;
 }
 
-
+ARM_NONNULL(1,2)
 void arm_2d_helper_3fb_init(arm_2d_helper_3fb_t *ptThis, 
                             const arm_2d_helper_3fb_cfg_t *ptCFG)
 {
@@ -3379,7 +3379,7 @@ void arm_2d_helper_3fb_init(arm_2d_helper_3fb_t *ptThis,
     }
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_3fb_report_dma_copy_complete(arm_2d_helper_3fb_t *ptThis)
 {
     this.Runtime.bFBCopyComplete = true;
@@ -3388,7 +3388,7 @@ void arm_2d_helper_3fb_report_dma_copy_complete(arm_2d_helper_3fb_t *ptThis)
 
 
 
-
+ARM_NONNULL(1)
 void * arm_2d_helper_3fb_get_flush_pointer(arm_2d_helper_3fb_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -3421,7 +3421,7 @@ void * arm_2d_helper_3fb_get_flush_pointer(arm_2d_helper_3fb_t *ptThis)
     return (void *)this.tCFG.pnAddress[this.Runtime.u2Flushing];
 }
 
-
+ARM_NONNULL(1)
 static uintptr_t 
 __arm_2d_helper_3fb_get_drawing_pointer(arm_2d_helper_3fb_t *ptThis, bool bIsFrameComplete)
 {
@@ -3510,14 +3510,14 @@ __arm_2d_helper_3fb_get_drawing_pointer(arm_2d_helper_3fb_t *ptThis, bool bIsFra
     return pnAddress;
 }
 
-
+ARM_NONNULL(1)
 uintptr_t arm_2d_helper_3fb_flush_frame(arm_2d_helper_3fb_t *ptThis)
 {
     return __arm_2d_helper_3fb_get_drawing_pointer(ptThis, true);
 }
 
 
-
+ARM_NONNULL(1,2)
 bool __arm_2d_helper_3fb_draw_bitmap( arm_2d_helper_3fb_t *ptThis, 
                                       const arm_2d_pfb_t *ptPFB)
 {
@@ -3706,7 +3706,7 @@ void __arm_2d_rotate_90_rgb32(  uint32_t * __restrict pwOrigin,
     } while(iOriginY--);
 }
 
-
+ARM_NONNULL(1,2,3)
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate90_c8bit(  arm_2d_pfb_t *ptOrigin, 
                                                     arm_2d_pfb_t *ptScratch,
                                                     const arm_2d_size_t *ptScreenSize)
@@ -3739,7 +3739,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate90_c8bit(  arm_2d_pfb_t *ptOrigin,
     return ptScratch;
 }
 
-
+ARM_NONNULL(1,2,3)
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate90_rgb16(  arm_2d_pfb_t *ptOrigin, 
                                                     arm_2d_pfb_t *ptScratch,
                                                     const arm_2d_size_t *ptScreenSize)
@@ -3772,7 +3772,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate90_rgb16(  arm_2d_pfb_t *ptOrigin,
     return ptScratch;
 }
 
-
+ARM_NONNULL(1,2,3)
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate90_rgb32(  arm_2d_pfb_t *ptOrigin, 
                                                     arm_2d_pfb_t *ptScratch,
                                                     const arm_2d_size_t *ptScreenSize)
@@ -3983,7 +3983,7 @@ void __arm_2d_rotate_270_rgb32(  uint32_t * __restrict pwOrigin,
 
 }
 
-
+ARM_NONNULL(1,2,3)
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate270_c8bit(  arm_2d_pfb_t *ptOrigin, 
                                                     arm_2d_pfb_t *ptScratch,
                                                     const arm_2d_size_t *ptScreenSize)
@@ -4016,7 +4016,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate270_c8bit(  arm_2d_pfb_t *ptOrigin,
     return ptScratch;
 }
 
-
+ARM_NONNULL(1,2,3)
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate270_rgb16(  arm_2d_pfb_t *ptOrigin, 
                                                     arm_2d_pfb_t *ptScratch,
                                                     const arm_2d_size_t *ptScreenSize)
@@ -4049,7 +4049,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate270_rgb16(  arm_2d_pfb_t *ptOrigin,
     return ptScratch;
 }
 
-
+ARM_NONNULL(1,2,3)
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate270_rgb32(  arm_2d_pfb_t *ptOrigin, 
                                                     arm_2d_pfb_t *ptScratch,
                                                     const arm_2d_size_t *ptScreenSize)
@@ -4087,7 +4087,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate270_rgb32(  arm_2d_pfb_t *ptOrigin,
  * PFB Rotate Screen 180 PFB Helper                                           *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(1,2,3)
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate180_c8bit(  arm_2d_pfb_t *ptOrigin, 
                                                     arm_2d_pfb_t *ptScratch,
                                                     const arm_2d_size_t *ptScreenSize)
@@ -4125,7 +4125,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate180_c8bit(  arm_2d_pfb_t *ptOrigin,
     return ptScratch;
 }
 
-
+ARM_NONNULL(1,2,3)
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate180_rgb16(  arm_2d_pfb_t *ptOrigin, 
                                                     arm_2d_pfb_t *ptScratch,
                                                     const arm_2d_size_t *ptScreenSize)
@@ -4163,7 +4163,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate180_rgb16(  arm_2d_pfb_t *ptOrigin,
     return ptScratch;
 }
 
-
+ARM_NONNULL(1,2,3)
 arm_2d_pfb_t * __arm_2d_helper_pfb_rotate180_rgb32( arm_2d_pfb_t *ptOrigin, 
                                                     arm_2d_pfb_t *ptScratch,
                                                     const arm_2d_size_t *ptScreenSize)
@@ -4205,7 +4205,7 @@ arm_2d_pfb_t * __arm_2d_helper_pfb_rotate180_rgb32( arm_2d_pfb_t *ptOrigin,
  * API for Dirty Region List                                                  *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(1)
 bool arm_2d_dirty_region_item_ignore_set(arm_2d_region_list_item_t *ptThis, bool bIgnore)
 {
     bool bOrigin = false;
@@ -4225,7 +4225,7 @@ bool arm_2d_dirty_region_item_ignore_set(arm_2d_region_list_item_t *ptThis, bool
     return bOrigin;
 }
 
-
+ARM_NONNULL(1)
 bool arm_2d_dirty_region_item_ignore_get(arm_2d_region_list_item_t *ptThis)
 {
     bool bIgnore = false;
@@ -4242,7 +4242,7 @@ bool arm_2d_dirty_region_item_ignore_get(arm_2d_region_list_item_t *ptThis)
     return bIgnore;
 }
 
-
+ARM_NONNULL(1,2)
 bool arm_2d_helper_pfb_append_dirty_regions_to_list(
                                 arm_2d_region_list_item_t **ppDirtyRegionList, 
                                 arm_2d_region_list_item_t *ptItems,
@@ -4272,7 +4272,7 @@ bool arm_2d_helper_pfb_append_dirty_regions_to_list(
     return false;
 }
 
-
+ARM_NONNULL(1,2)
 bool arm_2d_helper_pfb_remove_dirty_regions_from_list(
                                     arm_2d_region_list_item_t **ppDirtyRegionList, 
                                     arm_2d_region_list_item_t *ptItems,
@@ -4340,7 +4340,7 @@ arm_2d_region_list_item_t *arm_2d_dynamic_dirty_region_init(
 }
 
 
-
+ARM_NONNULL(1)
 void arm_2d_dynamic_dirty_region_depose(
                                 arm_2d_region_list_item_t *ptThis)
 {
@@ -4364,7 +4364,7 @@ void arm_2d_dynamic_dirty_region_depose(
     }
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_dynamic_dirty_region_on_frame_start(
                                             arm_2d_region_list_item_t *ptThis,
                                             uint8_t chUserRegionIndex)
@@ -4394,7 +4394,7 @@ void arm_2d_dynamic_dirty_region_on_frame_start(
     this.u2UpdateState = START;
 }
 
-
+ARM_NONNULL(1)
 uint_fast8_t arm_2d_dynamic_dirty_region_wait_next(
                                             arm_2d_region_list_item_t *ptThis)
 {
@@ -4435,7 +4435,7 @@ uint_fast8_t arm_2d_dynamic_dirty_region_wait_next(
     return chUserRegionIndex;
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_dynamic_dirty_region_change_user_region_index_only(
                                             arm_2d_region_list_item_t *ptThis,
                                             uint8_t chNextUserIndex)
@@ -4454,7 +4454,7 @@ void arm_2d_dynamic_dirty_region_change_user_region_index_only(
 
 
 
-
+ARM_NONNULL(1)
 static
 void __arm_2d_dynamic_dirty_region_update(  arm_2d_region_list_item_t *ptThis,
                                             arm_2d_tile_t *ptTarget,
@@ -4536,7 +4536,7 @@ enum {
     DIRTY_REGION_HELPER_DONE,
 };
 
-
+ARM_NONNULL(1,2)
 void arm_2d_helper_dirty_region_init(
                                 arm_2d_helper_dirty_region_t *ptThis,
                                 arm_2d_region_list_item_t **ppDirtyRegionList)
@@ -4559,7 +4559,7 @@ void arm_2d_helper_dirty_region_init(
 
 }
 
-
+ARM_NONNULL(1,2)
 void arm_2d_helper_dirty_region_add_items(
                                 arm_2d_helper_dirty_region_t *ptThis,
                                 arm_2d_helper_dirty_region_item_t *ptItems,
@@ -4590,7 +4590,7 @@ void arm_2d_helper_dirty_region_add_items(
 
 }
 
-
+ARM_NONNULL(1,2)
 void arm_2d_helper_dirty_region_remove_items(
                                 arm_2d_helper_dirty_region_t *ptThis,
                                 arm_2d_helper_dirty_region_item_t *ptItems,
@@ -4629,7 +4629,7 @@ void arm_2d_helper_dirty_region_remove_items(
     }
 }
 
-
+ARM_NONNULL(1)
 arm_2d_helper_dirty_region_item_t * arm_2d_helper_dirty_region_depose(
                                         arm_2d_helper_dirty_region_t *ptThis)
 {
@@ -4647,7 +4647,7 @@ arm_2d_helper_dirty_region_item_t * arm_2d_helper_dirty_region_depose(
     return this.tDefaultItem.ptNext;
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_dirty_region_on_frame_start( 
                                         arm_2d_helper_dirty_region_t *ptThis)
 {
@@ -4660,7 +4660,7 @@ void arm_2d_helper_dirty_region_on_frame_start(
                                                 DIRTY_REGION_HELPER_START);
 }
 
-
+ARM_NONNULL(1,2)
 void arm_2d_helper_dirty_region_item_set_extra_region(
                                         arm_2d_helper_dirty_region_item_t *ptThis,
                                         const arm_2d_tile_t *ptTargetTile,
@@ -4703,7 +4703,7 @@ void arm_2d_helper_dirty_region_item_set_extra_region(
 }
 
 
-
+ARM_NONNULL(1,2)
 bool __arm_2d_helper_dirty_region_item_update(
                                         arm_2d_helper_dirty_region_item_t *ptThis,
                                         const arm_2d_tile_t *ptTargetTile,
@@ -4855,7 +4855,7 @@ bool __arm_2d_helper_dirty_region_item_update(
 
 }
 
-
+ARM_NONNULL(1,2)
 void __arm_2d_helper_dirty_region_update_dirty_regions2(
                                         arm_2d_helper_dirty_region_t *ptThis,
                                         const arm_2d_tile_t *ptTargetTile,
@@ -4874,7 +4874,7 @@ void __arm_2d_helper_dirty_region_update_dirty_regions2(
     __arm_2d_helper_dirty_region_update_dirty_regions(ptThis, ptTargetTile);
 }
 
-
+ARM_NONNULL(1,2)
 void __arm_2d_helper_dirty_region_update_dirty_regions(
                                         arm_2d_helper_dirty_region_t *ptThis,
                                         const arm_2d_tile_t *ptTargetTile)
@@ -4953,7 +4953,7 @@ void __arm_2d_helper_dirty_region_update_dirty_regions(
 
 }
 
-
+ARM_NONNULL(1)
 bool arm_2d_helper_dirty_region_item_force_to_use_minimal_enclosure(
                                         arm_2d_helper_dirty_region_item_t *ptThis,
                                         bool bEnable)
@@ -4969,7 +4969,7 @@ bool arm_2d_helper_dirty_region_item_force_to_use_minimal_enclosure(
     return bOrigin;
 }
 
-
+ARM_NONNULL(1)
 bool arm_2d_helper_dirty_region_force_to_use_minimal_enclosure(
                                         arm_2d_helper_dirty_region_t *ptThis,
                                         bool bEnable)
@@ -4982,7 +4982,7 @@ bool arm_2d_helper_dirty_region_force_to_use_minimal_enclosure(
                                                             bEnable);
 }
 
-
+ARM_NONNULL(1)
 bool arm_2d_helper_dirty_region_item_suspend_update(
                                         arm_2d_helper_dirty_region_item_t *ptThis,
                                         bool bSuspend)
@@ -4998,7 +4998,7 @@ bool arm_2d_helper_dirty_region_item_suspend_update(
     return bOrigin;
 }
 
-
+ARM_NONNULL(1)
 bool arm_2d_helper_dirty_region_suspend_update(
                                         arm_2d_helper_dirty_region_t *ptThis,
                                         bool bSuspend)
@@ -5014,7 +5014,7 @@ bool arm_2d_helper_dirty_region_suspend_update(
  * Dirty Region Transform Helper                                              *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(1,2,3)
 void arm_2d_helper_dirty_region_transform_init(
                                   arm_2d_helper_dirty_region_transform_t *ptThis,
                                   arm_2d_helper_dirty_region_t *ptHelper,
@@ -5043,7 +5043,7 @@ void arm_2d_helper_dirty_region_transform_init(
     arm_2d_helper_dirty_region_add_items(ptHelper, &this.tItem, 1);
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_dirty_region_transform_depose(arm_2d_helper_dirty_region_transform_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -5055,7 +5055,7 @@ void arm_2d_helper_dirty_region_transform_depose(arm_2d_helper_dirty_region_tran
     }
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_dirty_region_transform_update(
                                     arm_2d_helper_dirty_region_transform_t *ptThis,
                                     const arm_2d_region_t *ptCanvas,
@@ -5117,7 +5117,7 @@ void arm_2d_helper_dirty_region_transform_update(
 }
 
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_dirty_region_transform_on_frame_start(
                                 arm_2d_helper_dirty_region_transform_t *ptThis)
 {
@@ -5136,7 +5136,7 @@ void arm_2d_helper_dirty_region_transform_on_frame_start(
     }
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_dirty_region_transform_force_update(
                                 arm_2d_helper_dirty_region_transform_t *ptThis)
 {
@@ -5144,7 +5144,7 @@ void arm_2d_helper_dirty_region_transform_force_update(
     this.bNeedUpdate = true;
 }
 
-
+ARM_NONNULL(1)
 bool arm_2d_helper_dirty_region_transform_force_to_use_minimal_enclosure(
                                 arm_2d_helper_dirty_region_transform_t *ptThis,
                                 bool bEnable)
@@ -5156,7 +5156,7 @@ bool arm_2d_helper_dirty_region_transform_force_to_use_minimal_enclosure(
                                                         bEnable);
 }
 
-
+ARM_NONNULL(1)
 bool arm_2d_helper_dirty_region_transform_suspend_update(
                                 arm_2d_helper_dirty_region_transform_t *ptThis,
                                 bool bEnable)
@@ -5169,7 +5169,7 @@ bool arm_2d_helper_dirty_region_transform_suspend_update(
 }
 
 
-
+ARM_NONNULL(1)
 void __arm_2d_helper_dirty_region_transform_update_value0(  
                                 arm_2d_helper_dirty_region_transform_t *ptThis,
                                 float fAngle,
@@ -5200,7 +5200,7 @@ void __arm_2d_helper_dirty_region_transform_update_value0(
     }
 }
 
-
+ARM_NONNULL(1)
 void __arm_2d_helper_dirty_region_transform_update_value1(  
                                 arm_2d_helper_dirty_region_transform_t *ptThis,
                                 float fAngle,
@@ -5246,7 +5246,7 @@ void __arm_2d_helper_dirty_region_transform_update_value1(
  * Transform Helper (Deprecated)                                              *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(1,2,5)
 void arm_2d_helper_transform_init(arm_2d_helper_transform_t *ptThis,
                                   arm_2d_op_t *ptTransformOP,
                                   float fAngleStep,
@@ -5270,7 +5270,7 @@ void arm_2d_helper_transform_init(arm_2d_helper_transform_t *ptThis,
     arm_2d_helper_dirty_region_init(&this.tHelper, ppDirtyRegionList);
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_transform_depose(arm_2d_helper_transform_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -5279,7 +5279,7 @@ void arm_2d_helper_transform_depose(arm_2d_helper_transform_t *ptThis)
 
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_transform_update_dirty_regions(
                                     arm_2d_helper_transform_t *ptThis,
                                     const arm_2d_region_t *ptCanvas,
@@ -5316,7 +5316,7 @@ void arm_2d_helper_transform_update_dirty_regions(
 }
 
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_transform_on_frame_begin(arm_2d_helper_transform_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -5334,14 +5334,14 @@ void arm_2d_helper_transform_on_frame_begin(arm_2d_helper_transform_t *ptThis)
     }
 }
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_transform_force_update(arm_2d_helper_transform_t *ptThis)
 {
     assert(NULL != ptThis);
     this.bNeedUpdate = true;
 }
 
-
+ARM_NONNULL(1)
 bool arm_2d_helper_transform_force_to_use_minimal_enclosure(
                                             arm_2d_helper_transform_t *ptThis,
                                             bool bEnable)
@@ -5353,7 +5353,7 @@ bool arm_2d_helper_transform_force_to_use_minimal_enclosure(
                                                                 bEnable);
 }
 
-
+ARM_NONNULL(1)
 bool arm_2d_helper_transform_suspend_update(
                                             arm_2d_helper_transform_t *ptThis,
                                             bool bEnable)
@@ -5364,7 +5364,7 @@ bool arm_2d_helper_transform_suspend_update(
 }
 
 
-
+ARM_NONNULL(1)
 void arm_2d_helper_transform_update_value(  arm_2d_helper_transform_t *ptThis,
                                             float fAngle,
                                             float fScale)
@@ -5432,7 +5432,7 @@ bool arm_2d_helper_pfb_is_region_being_drawing(
     return bResult;
 }
 
-
+ARM_NONNULL(2)
 bool __arm_2d_helper_pfb_is_region_active0( const arm_2d_tile_t *ptTarget,
                                             const arm_2d_region_t *ptRegion,
                                             bool bConsiderDryRun)
@@ -5468,7 +5468,7 @@ bool __arm_2d_helper_pfb_is_region_active0( const arm_2d_tile_t *ptTarget,
     return bResult;
 }
 
-
+ARM_NONNULL(2,4)
 bool __arm_2d_helper_pfb_is_region_active1( const arm_2d_tile_t *ptTarget,
                                             const arm_2d_region_t *ptRegion,
                                             bool bConsiderDryRun,

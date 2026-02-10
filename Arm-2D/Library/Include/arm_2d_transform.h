@@ -4368,7 +4368,7 @@ typedef struct arm_2d_op_trans_msk_opa_t {
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_gray8_tile_transform_with_colour_keying_prepare(
                                         arm_2d_op_trans_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4389,7 +4389,7 @@ arm_2d_err_t arm_2dp_gray8_tile_transform_with_colour_keying_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_gray8_tile_transform_xy_with_colour_keying_prepare(
                                             arm_2d_op_trans_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -4411,7 +4411,7 @@ arm_2d_err_t arm_2dp_gray8_tile_transform_xy_with_colour_keying_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_rgb565_tile_transform_with_colour_keying_prepare(
                                         arm_2d_op_trans_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4432,7 +4432,7 @@ arm_2d_err_t arm_2dp_rgb565_tile_transform_with_colour_keying_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_rgb565_tile_transform_xy_with_colour_keying_prepare(
                                             arm_2d_op_trans_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -4454,7 +4454,7 @@ arm_2d_err_t arm_2dp_rgb565_tile_transform_xy_with_colour_keying_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_cccn888_tile_transform_with_colour_keying_prepare(
                                         arm_2d_op_trans_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4475,7 +4475,7 @@ arm_2d_err_t arm_2dp_cccn888_tile_transform_with_colour_keying_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_cccn888_tile_transform_xy_with_colour_keying_prepare(
                                             arm_2d_op_trans_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -4496,7 +4496,7 @@ arm_2d_err_t arm_2dp_cccn888_tile_transform_xy_with_colour_keying_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_gray8_tile_transform_only_prepare(
                                         arm_2d_op_trans_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4515,7 +4515,7 @@ arm_2d_err_t arm_2dp_gray8_tile_transform_only_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_gray8_tile_transform_xy_only_prepare(
                                             arm_2d_op_trans_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -4535,7 +4535,7 @@ arm_2d_err_t arm_2dp_gray8_tile_transform_xy_only_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_rgb565_tile_transform_only_prepare(
                                         arm_2d_op_trans_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4554,7 +4554,7 @@ arm_2d_err_t arm_2dp_rgb565_tile_transform_only_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_rgb565_tile_transform_xy_only_prepare(
                                             arm_2d_op_trans_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -4574,7 +4574,7 @@ arm_2d_err_t arm_2dp_rgb565_tile_transform_xy_only_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_cccn888_tile_transform_only_prepare(
                                         arm_2d_op_trans_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4593,7 +4593,7 @@ arm_2d_err_t arm_2dp_cccn888_tile_transform_only_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_cccn888_tile_transform_xy_only_prepare(
                                             arm_2d_op_trans_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -4615,7 +4615,7 @@ arm_2d_err_t arm_2dp_cccn888_tile_transform_xy_only_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_gray8_tile_transform_with_colour_keying_and_opacity_prepare(
                                         arm_2d_op_trans_opa_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4638,7 +4638,7 @@ arm_2d_err_t arm_2dp_gray8_tile_transform_with_colour_keying_and_opacity_prepare
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_gray8_tile_transform_xy_with_colour_keying_and_opacity_prepare(
                                         arm_2d_op_trans_opa_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4662,7 +4662,7 @@ arm_2d_err_t arm_2dp_gray8_tile_transform_xy_with_colour_keying_and_opacity_prep
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_rgb565_tile_transform_with_colour_keying_and_opacity_prepare(
                                         arm_2d_op_trans_opa_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4685,7 +4685,7 @@ arm_2d_err_t arm_2dp_rgb565_tile_transform_with_colour_keying_and_opacity_prepar
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_rgb565_tile_transform_xy_with_colour_keying_and_opacity_prepare(
                                         arm_2d_op_trans_opa_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4709,7 +4709,7 @@ arm_2d_err_t arm_2dp_rgb565_tile_transform_xy_with_colour_keying_and_opacity_pre
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_cccn888_tile_transform_with_colour_keying_and_opacity_prepare(
                                         arm_2d_op_trans_opa_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4732,7 +4732,7 @@ arm_2d_err_t arm_2dp_cccn888_tile_transform_with_colour_keying_and_opacity_prepa
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_cccn888_tile_transform_xy_with_colour_keying_and_opacity_prepare(
                                         arm_2d_op_trans_opa_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4755,7 +4755,7 @@ arm_2d_err_t arm_2dp_cccn888_tile_transform_xy_with_colour_keying_and_opacity_pr
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_gray8_tile_transform_only_with_opacity_prepare(
                                         arm_2d_op_trans_opa_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4775,7 +4775,7 @@ arm_2d_err_t arm_2dp_gray8_tile_transform_only_with_opacity_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_gray8_tile_transform_xy_only_with_opacity_prepare(
                                         arm_2d_op_trans_opa_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4797,7 +4797,7 @@ arm_2d_err_t arm_2dp_gray8_tile_transform_xy_only_with_opacity_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_rgb565_tile_transform_only_with_opacity_prepare(
                                         arm_2d_op_trans_opa_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4817,7 +4817,7 @@ arm_2d_err_t arm_2dp_rgb565_tile_transform_only_with_opacity_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_rgb565_tile_transform_xy_only_with_opacity_prepare(
                                         arm_2d_op_trans_opa_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4839,7 +4839,7 @@ arm_2d_err_t arm_2dp_rgb565_tile_transform_xy_only_with_opacity_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_cccn888_tile_transform_only_with_opacity_prepare(
                                         arm_2d_op_trans_opa_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4859,7 +4859,7 @@ arm_2d_err_t arm_2dp_cccn888_tile_transform_only_with_opacity_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_cccn888_tile_transform_xy_only_with_opacity_prepare(
                                         arm_2d_op_trans_opa_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4881,7 +4881,7 @@ arm_2d_err_t arm_2dp_cccn888_tile_transform_xy_only_with_opacity_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_2d_err_t arm_2dp_gray8_tile_transform_with_src_mask_prepare(
                                         arm_2d_op_trans_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4902,7 +4902,7 @@ arm_2d_err_t arm_2dp_gray8_tile_transform_with_src_mask_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_2d_err_t arm_2dp_gray8_tile_transform_xy_with_src_mask_prepare(
                                             arm_2d_op_trans_msk_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -4924,7 +4924,7 @@ arm_2d_err_t arm_2dp_gray8_tile_transform_xy_with_src_mask_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_2d_err_t arm_2dp_rgb565_tile_transform_with_src_mask_prepare(
                                         arm_2d_op_trans_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4945,7 +4945,7 @@ arm_2d_err_t arm_2dp_rgb565_tile_transform_with_src_mask_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_2d_err_t arm_2dp_rgb565_tile_transform_xy_with_src_mask_prepare(
                                             arm_2d_op_trans_msk_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -4967,7 +4967,7 @@ arm_2d_err_t arm_2dp_rgb565_tile_transform_xy_with_src_mask_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_2d_err_t arm_2dp_cccn888_tile_transform_with_src_mask_prepare(
                                         arm_2d_op_trans_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4988,7 +4988,7 @@ arm_2d_err_t arm_2dp_cccn888_tile_transform_with_src_mask_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_2d_err_t arm_2dp_cccn888_tile_transform_xy_with_src_mask_prepare(
                                             arm_2d_op_trans_msk_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -5011,7 +5011,7 @@ arm_2d_err_t arm_2dp_cccn888_tile_transform_xy_with_src_mask_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_2d_err_t arm_2dp_gray8_tile_transform_with_src_mask_and_opacity_prepare(
                                         arm_2d_op_trans_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5034,7 +5034,7 @@ arm_2d_err_t arm_2dp_gray8_tile_transform_with_src_mask_and_opacity_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_2d_err_t arm_2dp_gray8_tile_transform_xy_with_src_mask_and_opacity_prepare(
                                             arm_2d_op_trans_msk_opa_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -5058,7 +5058,7 @@ arm_2d_err_t arm_2dp_gray8_tile_transform_xy_with_src_mask_and_opacity_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_2d_err_t arm_2dp_rgb565_tile_transform_with_src_mask_and_opacity_prepare(
                                         arm_2d_op_trans_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5081,7 +5081,7 @@ arm_2d_err_t arm_2dp_rgb565_tile_transform_with_src_mask_and_opacity_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_2d_err_t arm_2dp_rgb565_tile_transform_xy_with_src_mask_and_opacity_prepare(
                                             arm_2d_op_trans_msk_opa_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -5105,7 +5105,7 @@ arm_2d_err_t arm_2dp_rgb565_tile_transform_xy_with_src_mask_and_opacity_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_2d_err_t arm_2dp_cccn888_tile_transform_with_src_mask_and_opacity_prepare(
                                         arm_2d_op_trans_msk_opa_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5128,7 +5128,7 @@ arm_2d_err_t arm_2dp_cccn888_tile_transform_with_src_mask_and_opacity_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_2d_err_t arm_2dp_cccn888_tile_transform_xy_with_src_mask_and_opacity_prepare(
                                             arm_2d_op_trans_msk_opa_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -5155,7 +5155,7 @@ arm_2d_err_t arm_2dp_cccn888_tile_transform_xy_with_src_mask_and_opacity_prepare
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_gray8_fill_colour_with_mask_opacity_and_transform_prepare(
                                         arm_2d_op_fill_cl_msk_opa_trans_t *ptOP,
                                         const arm_2d_tile_t *ptMask,
@@ -5180,7 +5180,7 @@ arm_2d_err_t arm_2dp_gray8_fill_colour_with_mask_opacity_and_transform_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_gray8_fill_colour_with_transformed_mask_and_opacity_prepare(
                                         arm_2d_op_fill_cl_msk_opa_trans_t *ptOP,
                                         const arm_2d_tile_t *ptMask,
@@ -5207,7 +5207,7 @@ arm_2d_err_t arm_2dp_gray8_fill_colour_with_transformed_mask_and_opacity_prepare
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_rgb565_fill_colour_with_mask_opacity_and_transform_prepare(
                                         arm_2d_op_fill_cl_msk_opa_trans_t *ptOP,
                                         const arm_2d_tile_t *ptMask,
@@ -5231,7 +5231,7 @@ arm_2d_err_t arm_2dp_rgb565_fill_colour_with_mask_opacity_and_transform_prepare(
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_rgb565_fill_colour_with_transformed_mask_and_opacity_prepare(
                                         arm_2d_op_fill_cl_msk_opa_trans_t *ptOP,
                                         const arm_2d_tile_t *ptMask,
@@ -5258,7 +5258,7 @@ arm_2d_err_t arm_2dp_rgb565_fill_colour_with_transformed_mask_and_opacity_prepar
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_cccn888_fill_colour_with_mask_opacity_and_transform_prepare(
                                         arm_2d_op_fill_cl_msk_opa_trans_t *ptOP,
                                         const arm_2d_tile_t *ptMask,
@@ -5282,7 +5282,7 @@ arm_2d_err_t arm_2dp_cccn888_fill_colour_with_mask_opacity_and_transform_prepare
  * \return arm_2d_err_t the result of the preparing process
  */
 extern
-
+ARM_NONNULL(2)
 arm_2d_err_t arm_2dp_cccn888_fill_colour_with_transformed_mask_and_opacity_prepare(
                                         arm_2d_op_fill_cl_msk_opa_trans_t *ptOP,
                                         const arm_2d_tile_t *ptMask,
@@ -5303,7 +5303,7 @@ arm_2d_err_t arm_2dp_cccn888_fill_colour_with_transformed_mask_and_opacity_prepa
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_tile_transform( arm_2d_op_trans_t *ptOP,
                                      const arm_2d_tile_t *ptTarget,
                                      const arm_2d_region_t *ptRegion,
@@ -5318,7 +5318,7 @@ arm_fsm_rt_t arm_2dp_tile_transform( arm_2d_op_trans_t *ptOP,
  * \param[in] ptTargetCentre the pivot in the target region
  * \return arm_fsm_rt_t the operation result
  */
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_tile_transform_xy( arm_2d_op_trans_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
                                         const arm_2d_region_t *ptRegion,
@@ -5336,7 +5336,7 @@ arm_fsm_rt_t arm_2dp_tile_transform_xy( arm_2d_op_trans_t *ptOP,
  * \return arm_2d_region_t * the reference region
  */
 extern
-
+ARM_NONNULL(1,2)
 arm_2d_region_t *arm_2d_calculate_reference_target_region_after_transform(
                                                     arm_2d_op_trans_t *ptOP,
                                                     arm_2d_region_t *ptOutput,

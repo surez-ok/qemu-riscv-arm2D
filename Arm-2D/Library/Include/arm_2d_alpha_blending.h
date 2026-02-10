@@ -3254,7 +3254,7 @@ typedef arm_2d_op_src_msk_t arm_2d_op_cp_msk_t;
  * \return arm_fsm_rt_t the operation result
  */
 extern 
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_opacity_only(  arm_2d_op_alpha_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
                                             const arm_2d_tile_t *ptTarget,
@@ -3271,7 +3271,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_opacity_only(  arm_2d_op_alpha_t *ptOP
  * \return arm_fsm_rt_t the operation result
  */
 extern 
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_opacity_only( arm_2d_op_alpha_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
                                             const arm_2d_tile_t *ptTarget,
@@ -3288,7 +3288,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_opacity_only( arm_2d_op_alpha_t *ptOP
  * \return arm_fsm_rt_t the operation result
  */
 extern 
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_opacity_only( arm_2d_op_alpha_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
                                             const arm_2d_tile_t *ptTarget,
@@ -3310,7 +3310,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_opacity_only( arm_2d_op_alpha_t *ptO
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_opacity( 
                                                 arm_2d_op_fill_cl_opc_t *ptOP,
                                                 const arm_2d_tile_t *ptTarget,
@@ -3328,7 +3328,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_opacity(
  * \return arm_fsm_rt_t the operation result
  */
 extern 
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_opacity( 
                                                 arm_2d_op_fill_cl_opc_t *ptOP,
                                                 const arm_2d_tile_t *ptTarget,
@@ -3346,7 +3346,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_opacity(
  * \return arm_fsm_rt_t the operation result
  */
 extern 
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_opacity( 
                                                 arm_2d_op_fill_cl_opc_t *ptOP,
                                                 const arm_2d_tile_t *ptTarget,
@@ -3368,7 +3368,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_opacity(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a1_mask(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3386,7 +3386,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a1_mask(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a1_mask( 
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3404,7 +3404,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a1_mask(
  * \return arm_fsm_rt_t the operation result
  */
 extern                                  
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a1_mask( 
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3426,7 +3426,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a1_mask(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a2_mask(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3444,7 +3444,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a2_mask(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a2_mask( 
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3462,7 +3462,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a2_mask(
  * \return arm_fsm_rt_t the operation result
  */
 extern                                  
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a2_mask( 
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3485,7 +3485,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a2_mask(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a4_mask(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3503,7 +3503,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a4_mask(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a4_mask( 
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3521,7 +3521,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a4_mask(
  * \return arm_fsm_rt_t the operation result
  */
 extern                                  
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a4_mask( 
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3543,7 +3543,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a4_mask(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_only(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3561,7 +3561,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_only( 
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3579,7 +3579,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern                                  
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_only( 
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3602,7 +3602,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a1_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3622,7 +3622,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a1_mask_and_opacity(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a1_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3642,7 +3642,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a1_mask_and_opacity(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a1_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3666,7 +3666,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a1_mask_and_opacity(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a2_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3686,7 +3686,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a2_mask_and_opacity(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a2_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3706,7 +3706,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a2_mask_and_opacity(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a2_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3730,7 +3730,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a2_mask_and_opacity(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a4_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3750,7 +3750,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a4_mask_and_opacity(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a4_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3770,7 +3770,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a4_mask_and_opacity(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a4_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3794,7 +3794,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a4_mask_and_opacity(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_and_opacity_only(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3814,7 +3814,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_and_opacity_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_and_opacity_only(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3834,7 +3834,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_and_opacity_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_and_opacity_only(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -3859,7 +3859,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_and_opacity_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern 
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_colour_keying_and_opacity(
                                             arm_2d_op_alpha_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -3879,7 +3879,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_colour_keying_and_opacity(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_colour_keying_and_opacity(
                                                 arm_2d_op_alpha_cl_key_t *ptOP,
                                                 const arm_2d_tile_t *ptSource, 
@@ -3899,7 +3899,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_colour_keying_and_opacity(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_colour_keying_and_opacity(
                                                 arm_2d_op_alpha_cl_key_t *ptOP,
                                                 const arm_2d_tile_t *ptSource, 
@@ -3923,7 +3923,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_colour_keying_and_opacity(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_masks_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -3943,7 +3943,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_masks_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_masks_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -3963,7 +3963,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_masks_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_masks_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -3988,7 +3988,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_masks_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_masks_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4008,7 +4008,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_masks_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_masks_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4028,7 +4028,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_masks_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_masks_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4053,7 +4053,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_masks_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_masks_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4073,7 +4073,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_masks_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_masks_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4093,7 +4093,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_masks_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_masks_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4118,7 +4118,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_masks_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_masks_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4138,7 +4138,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_masks_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_masks_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4158,7 +4158,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_masks_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_masks_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4182,7 +4182,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_masks_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_masks_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4202,7 +4202,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_masks_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_masks_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4222,7 +4222,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_masks_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_masks_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4247,7 +4247,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_masks_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_masks_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4267,7 +4267,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_masks_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_masks_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4287,7 +4287,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_masks_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_masks_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4312,7 +4312,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_masks_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_masks_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4332,7 +4332,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_masks_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_masks_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4352,7 +4352,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_masks_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_masks_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4377,7 +4377,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_masks_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_masks_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4397,7 +4397,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_masks_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_masks_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4417,7 +4417,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_masks_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4,5)
 arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_masks_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4440,7 +4440,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_masks_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_src_mask_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4458,7 +4458,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_src_mask_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_src_mask_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4477,7 +4477,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_src_mask_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_src_mask_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4499,7 +4499,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_src_mask_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_src_mask_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4517,7 +4517,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_src_mask_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_src_mask_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4536,7 +4536,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_src_mask_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_src_mask_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4557,7 +4557,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_src_mask_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_src_mask_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4575,7 +4575,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_src_mask_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_src_mask_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4594,7 +4594,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_src_mask_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_src_mask_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4616,7 +4616,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_src_mask_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_src_mask_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4634,7 +4634,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_src_mask_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_src_mask_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4653,7 +4653,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_src_mask_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_src_mask_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4674,7 +4674,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_src_mask_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_src_mask_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4692,7 +4692,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_src_mask_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_src_mask_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4711,7 +4711,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_src_mask_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_src_mask_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4733,7 +4733,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_src_mask_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_src_mask_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4751,7 +4751,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_src_mask_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_src_mask_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4770,7 +4770,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_src_mask_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_src_mask_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4791,7 +4791,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_src_mask_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_src_mask_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4809,7 +4809,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_src_mask_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_src_mask_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4828,7 +4828,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_src_mask_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_src_mask_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4850,7 +4850,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_src_mask_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_src_mask_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4868,7 +4868,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_src_mask_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_src_mask_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4887,7 +4887,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_src_mask_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_src_mask_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4909,7 +4909,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_src_mask_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_des_mask_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4927,7 +4927,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_des_mask_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_des_mask_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4945,7 +4945,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_des_mask_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_des_mask_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4968,7 +4968,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_des_mask_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_des_mask_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -4986,7 +4986,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_des_mask_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_des_mask_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5004,7 +5004,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_des_mask_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_des_mask_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5027,7 +5027,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_des_mask_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_des_mask_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5045,7 +5045,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_des_mask_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_des_mask_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5063,7 +5063,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_des_mask_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_des_mask_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5086,7 +5086,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_des_mask_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_des_mask_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5104,7 +5104,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_copy_with_des_mask_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_des_mask_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5122,7 +5122,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_copy_with_des_mask_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_des_mask_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5144,7 +5144,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_copy_with_des_mask_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_des_mask_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5162,7 +5162,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_des_mask_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_des_mask_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5180,7 +5180,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_des_mask_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_des_mask_only(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5203,7 +5203,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_des_mask_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_des_mask_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5221,7 +5221,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_des_mask_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_des_mask_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5239,7 +5239,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_des_mask_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_des_mask_and_x_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5262,7 +5262,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_des_mask_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_des_mask_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5280,7 +5280,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_des_mask_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_des_mask_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5298,7 +5298,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_des_mask_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_des_mask_and_y_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5321,7 +5321,7 @@ arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_des_mask_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_des_mask_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5339,7 +5339,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_des_mask_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_des_mask_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,
@@ -5357,7 +5357,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_des_mask_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3,4)
 arm_fsm_rt_t arm_2dp_cccn888_tile_fill_with_des_mask_and_xy_mirror(
                                         arm_2d_op_cp_msk_t *ptOP,
                                         const arm_2d_tile_t *ptSource,

@@ -1583,7 +1583,7 @@ typedef struct arm_2d_op_cp_cl_key_t {
  * \retval true the target tile is a root tile
  * \retval false the target tile is a child tile
  */
-
+ARM_NONNULL(1)
 __STATIC_INLINE bool arm_2d_is_root_tile(const arm_2d_tile_t *ptTile)
 {
     return ptTile->tInfo.bIsRoot;
@@ -1619,7 +1619,7 @@ __STATIC_INLINE bool arm_2d_is_root_tile(const arm_2d_tile_t *ptTile)
  *  \endcode
  */
 extern
-
+ARM_NONNULL(1,2)
 bool arm_2d_region_intersect(   const arm_2d_region_t *ptRegionIn0,
                                 const arm_2d_region_t *ptRegionIn1,
                                 arm_2d_region_t *ptRegionOut);
@@ -1653,14 +1653,14 @@ bool arm_2d_region_intersect(   const arm_2d_region_t *ptRegionIn0,
  *  \endcode
  */
 extern
-
+ARM_NONNULL(1,2,3)
 arm_2d_region_t *arm_2d_region_get_minimal_enclosure(
                                 const arm_2d_region_t *ptInput0,
                                 const arm_2d_region_t *ptInput1,
                                 arm_2d_region_t *ptOutput);
 
 extern
-
+ARM_NONNULL(1)
 arm_2d_region_t *arm_2d_create_region_from_corner_points(
                                                     arm_2d_region_t *ptOutput, 
                                                     arm_2d_location_t tPointA, 
@@ -1674,7 +1674,7 @@ arm_2d_region_t *arm_2d_create_region_from_corner_points(
  * \retval false the point is outside the target region
  */
 extern
-
+ARM_NONNULL(1,2)
 bool arm_2d_is_point_inside_region( const arm_2d_region_t *ptRegion,
                                     const arm_2d_location_t *ptPoint);
 
@@ -1688,7 +1688,7 @@ bool arm_2d_is_point_inside_region( const arm_2d_region_t *ptRegion,
  *           it only partially overlaps with the target region
  */
 extern
-
+ARM_NONNULL(1,2)
 int_fast8_t arm_2d_is_region_inside_target(const arm_2d_region_t *ptRegion,
                                            const arm_2d_region_t *ptTarget);
 
@@ -1765,7 +1765,7 @@ const arm_2d_tile_t *__arm_2d_tile_get_virtual_screen_or_root(
                                             bool bQuitWhenFindVirtualScreen);
 
 extern
-
+ARM_NONNULL(1)
 /*!
  * \brief check whether a given target tile contains the boolean value of 
  *        bIsNewFrame, if it is, return the bIsNewFrame value
@@ -1813,7 +1813,7 @@ arm_2d_err_t arm_2d_target_tile_is_new_frame(const arm_2d_tile_t *ptTarget);
    \endcode
  */
 extern
-
+ARM_NONNULL(1,2,3)
 arm_2d_tile_t *__arm_2d_tile_generate_child(const arm_2d_tile_t *ptParentTile,
                                             const arm_2d_region_t *ptRegion,
                                             arm_2d_tile_t *ptOutput,
@@ -1821,7 +1821,7 @@ arm_2d_tile_t *__arm_2d_tile_generate_child(const arm_2d_tile_t *ptParentTile,
                                             bool bValidateBeforeReturn);
 
 extern 
-
+ARM_NONNULL(1,2,3)
 arm_2d_tile_t *arm_2d_tile_generate_child(
                                         const arm_2d_tile_t *ptTargetTile,
                                         const arm_2d_region_t *ptRegion,
@@ -1829,7 +1829,7 @@ arm_2d_tile_t *arm_2d_tile_generate_child(
                                         bool bClipRegion);
 
 extern
-
+ARM_NONNULL(1,2,3,4)
 arm_2d_tile_t *arm_2d_tile_create_peephole(const arm_2d_tile_t *ptTile, 
                                            arm_2d_region_t *ptRegion,
                                            arm_2d_tile_t *ptPeepholeOut,
@@ -1845,7 +1845,7 @@ arm_2d_tile_t *arm_2d_tile_create_peephole(const arm_2d_tile_t *ptTile,
  * \return arm_2d_location_t the absolute location
  */
 extern
-
+ARM_NONNULL(1)
 arm_2d_location_t arm_2d_get_absolute_location( const arm_2d_tile_t *ptTile, 
                                                 arm_2d_location_t tLocation,
                                                 bool bOnVirtualScreen);
@@ -1858,7 +1858,7 @@ arm_2d_location_t arm_2d_get_absolute_location( const arm_2d_tile_t *ptTile,
  * \return arm_2d_cmp_t the comparision result
  */
 extern
-
+ARM_NONNULL(1,2)
 arm_2d_cmp_t __arm_2d_tile_width_compare(   const arm_2d_tile_t *ptTarget,
                                             const arm_2d_tile_t *ptReference,
                                             bool bClipBeforeCompare);
@@ -1870,7 +1870,7 @@ arm_2d_cmp_t __arm_2d_tile_width_compare(   const arm_2d_tile_t *ptTarget,
  * \return arm_2d_cmp_t the comparision result
  */
 extern
-
+ARM_NONNULL(1,2)
 arm_2d_cmp_t __arm_2d_tile_height_compare(  const arm_2d_tile_t *ptTarget,
                                             const arm_2d_tile_t *ptReference,
                                             bool bClipBeforeCompare);
@@ -1882,7 +1882,7 @@ arm_2d_cmp_t __arm_2d_tile_height_compare(  const arm_2d_tile_t *ptTarget,
  * \return arm_2d_cmp_t the comparision result
  */
 extern
-
+ARM_NONNULL(1,2)
 arm_2d_cmp_t arm_2d_tile_shape_compare( const arm_2d_tile_t *ptTarget,
                                         const arm_2d_tile_t *ptReference);
 
@@ -1893,7 +1893,7 @@ arm_2d_cmp_t arm_2d_tile_shape_compare( const arm_2d_tile_t *ptTarget,
  * \return const arm_2d_tile_t * the root tile
  */
 extern
-
+ARM_NONNULL(1,2)
 const arm_2d_tile_t * arm_2d_tile_get_absolute_location(
                                         const arm_2d_tile_t *ptTile, 
                                         arm_2d_location_t *ptLocation);
@@ -1906,13 +1906,13 @@ const arm_2d_tile_t * arm_2d_tile_get_absolute_location(
  * \return arm_2d_region_t * the ptBuffer passed to this function
  */
 extern
-
+ARM_NONNULL(1,2,3)
 arm_2d_region_t *arm_2d_tile_region_diff(   const arm_2d_tile_t *ptTarget,
                                             const arm_2d_tile_t *ptReference,
                                             arm_2d_region_t *ptBuffer);
 
 extern
-
+ARM_NONNULL(1,2)
 /*!
  * \brief generic software tile copy for root tiles. 
  * \note This API only supports normal tiles but not virtual resources.
@@ -1958,7 +1958,7 @@ enum __arm_2d_copy_mode_t {
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_c8bit_tile_copy_only(  arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
                                             const arm_2d_tile_t *ptTarget,
@@ -1974,7 +1974,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_copy_only(  arm_2d_op_cp_t *ptOP,
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb16_tile_copy_only(  arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
                                             const arm_2d_tile_t *ptTarget,
@@ -1990,7 +1990,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_copy_only(  arm_2d_op_cp_t *ptOP,
  * \return arm_fsm_rt_t the operation result
  */                
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb32_tile_copy_only(  arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
                                             const arm_2d_tile_t *ptTarget,
@@ -2009,7 +2009,7 @@ arm_fsm_rt_t arm_2dp_rgb32_tile_copy_only(  arm_2d_op_cp_t *ptOP,
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_c8bit_tile_copy_with_x_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2026,7 +2026,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_copy_with_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb16_tile_copy_with_x_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2043,7 +2043,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_copy_with_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */                  
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb32_tile_copy_with_x_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2064,7 +2064,7 @@ arm_fsm_rt_t arm_2dp_rgb32_tile_copy_with_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_c8bit_tile_copy_with_y_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2081,7 +2081,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_copy_with_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb16_tile_copy_with_y_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2098,7 +2098,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_copy_with_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb32_tile_copy_with_y_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2119,7 +2119,7 @@ arm_fsm_rt_t arm_2dp_rgb32_tile_copy_with_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_c8bit_tile_copy_with_xy_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2136,7 +2136,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_copy_with_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb16_tile_copy_with_xy_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2153,7 +2153,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_copy_with_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */        
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb32_tile_copy_with_xy_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2174,7 +2174,7 @@ arm_fsm_rt_t arm_2dp_rgb32_tile_copy_with_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_c8bit_tile_fill_only(  arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
                                             const arm_2d_tile_t *ptTarget,
@@ -2190,7 +2190,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_fill_only(  arm_2d_op_cp_t *ptOP,
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb16_tile_fill_only(  arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
                                             const arm_2d_tile_t *ptTarget,
@@ -2206,7 +2206,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_fill_only(  arm_2d_op_cp_t *ptOP,
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb32_tile_fill_only(  arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
                                             const arm_2d_tile_t *ptTarget,
@@ -2226,7 +2226,7 @@ arm_fsm_rt_t arm_2dp_rgb32_tile_fill_only(  arm_2d_op_cp_t *ptOP,
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_c8bit_tile_fill_with_x_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2243,7 +2243,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_fill_with_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb16_tile_fill_with_x_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2260,7 +2260,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_fill_with_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb32_tile_fill_with_x_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2281,7 +2281,7 @@ arm_fsm_rt_t arm_2dp_rgb32_tile_fill_with_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_c8bit_tile_fill_with_y_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2298,7 +2298,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_fill_with_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb16_tile_fill_with_y_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2315,7 +2315,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_fill_with_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb32_tile_fill_with_y_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2336,7 +2336,7 @@ arm_fsm_rt_t arm_2dp_rgb32_tile_fill_with_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_c8bit_tile_fill_with_xy_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2353,7 +2353,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_fill_with_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb16_tile_fill_with_xy_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2370,7 +2370,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_fill_with_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb32_tile_fill_with_xy_mirror(
                                             arm_2d_op_cp_t *ptOP,
                                             const arm_2d_tile_t *ptSource,
@@ -2392,7 +2392,7 @@ arm_fsm_rt_t arm_2dp_rgb32_tile_fill_with_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_c8bit_tile_copy_with_colour_keying_only(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2413,7 +2413,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_copy_with_colour_keying_only(
  * \note  alpha channel is not handled, i.e. rgba5551
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb16_tile_copy_with_colour_keying_only(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2434,7 +2434,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_copy_with_colour_keying_only(
  * \note  alpha channel is not handled
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb32_tile_copy_with_colour_keying_only(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2457,7 +2457,7 @@ arm_fsm_rt_t arm_2dp_rgb32_tile_copy_with_colour_keying_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_c8bit_tile_copy_with_colour_keying_and_x_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2478,7 +2478,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_copy_with_colour_keying_and_x_mirror(
  * \note  alpha channel is not handled, i.e. rgba5551
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb16_tile_copy_with_colour_keying_and_x_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2499,7 +2499,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_copy_with_colour_keying_and_x_mirror(
  * \note  alpha channel is not handled
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb32_tile_copy_with_colour_keying_and_x_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2523,7 +2523,7 @@ arm_fsm_rt_t arm_2dp_rgb32_tile_copy_with_colour_keying_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_c8bit_tile_copy_with_colour_keying_and_y_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2544,7 +2544,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_copy_with_colour_keying_and_y_mirror(
  * \note  alpha channel is not handled, i.e. rgba5551
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb16_tile_copy_with_colour_keying_and_y_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2565,7 +2565,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_copy_with_colour_keying_and_y_mirror(
  * \note  alpha channel is not handled
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb32_tile_copy_with_colour_keying_and_y_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2588,7 +2588,7 @@ arm_fsm_rt_t arm_2dp_rgb32_tile_copy_with_colour_keying_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_c8bit_tile_copy_with_colour_keying_and_xy_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2609,7 +2609,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_copy_with_colour_keying_and_xy_mirror(
  * \note  alpha channel is not handled, i.e. rgba5551
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb16_tile_copy_with_colour_keying_and_xy_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2630,7 +2630,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_copy_with_colour_keying_and_xy_mirror(
  * \note  alpha channel is not handled
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb32_tile_copy_with_colour_keying_and_xy_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2654,7 +2654,7 @@ arm_fsm_rt_t arm_2dp_rgb32_tile_copy_with_colour_keying_and_xy_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_c8bit_tile_fill_with_colour_keying_only(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2675,7 +2675,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_fill_with_colour_keying_only(
  * \note  alpha channel is not handled, i.e. rgba5551
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb16_tile_fill_with_colour_keying_only(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2696,7 +2696,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_fill_with_colour_keying_only(
  * \note  alpha channel is not handled
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb32_tile_fill_with_colour_keying_only(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2719,7 +2719,7 @@ arm_fsm_rt_t arm_2dp_rgb32_tile_fill_with_colour_keying_only(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_c8bit_tile_fill_with_colour_keying_and_x_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2740,7 +2740,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_fill_with_colour_keying_and_x_mirror(
  * \note  alpha channel is not handled, i.e. rgba5551
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb16_tile_fill_with_colour_keying_and_x_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2761,7 +2761,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_fill_with_colour_keying_and_x_mirror(
  * \note  alpha channel is not handled
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb32_tile_fill_with_colour_keying_and_x_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2784,7 +2784,7 @@ arm_fsm_rt_t arm_2dp_rgb32_tile_fill_with_colour_keying_and_x_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_c8bit_tile_fill_with_colour_keying_and_y_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2805,7 +2805,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_fill_with_colour_keying_and_y_mirror(
  * \note  alpha channel is not handled, i.e. rgba5551
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb16_tile_fill_with_colour_keying_and_y_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2827,7 +2827,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_fill_with_colour_keying_and_y_mirror(
  * \note  alpha channel is not handled
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb32_tile_fill_with_colour_keying_and_y_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2850,7 +2850,7 @@ arm_fsm_rt_t arm_2dp_rgb32_tile_fill_with_colour_keying_and_y_mirror(
  * \return arm_fsm_rt_t the operation result
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_c8bit_tile_fill_with_colour_keying_and_xy_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2871,7 +2871,7 @@ arm_fsm_rt_t arm_2dp_c8bit_tile_fill_with_colour_keying_and_xy_mirror(
  * \note  alpha channel is not handled, i.e. rgba5551
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb16_tile_fill_with_colour_keying_and_xy_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 
@@ -2892,7 +2892,7 @@ arm_fsm_rt_t arm_2dp_rgb16_tile_fill_with_colour_keying_and_xy_mirror(
  * \note  alpha channel is not handled
  */
 extern
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t arm_2dp_rgb32_tile_fill_with_colour_keying_and_xy_mirror(
                                             arm_2d_op_cp_cl_key_t *ptOP,
                                             const arm_2d_tile_t *ptSource, 

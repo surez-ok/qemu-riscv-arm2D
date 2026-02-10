@@ -18,8 +18,7 @@
 
 /*============================ INCLUDES ======================================*/
 
-//#include "arm_2d_disp_adapter_%Instance%.h"
-#include "arm_2d_disp_adapter_0.h"
+#include "arm_2d_disp_adapter_%Instance%.h"
 
 #ifdef RTE_Acceleration_Arm_2D_Helper_Disp_Adapter%Instance%
 
@@ -876,7 +875,7 @@ void disp_adapter%Instance%_navigator_init(void)
 #define __va_list    va_list
 #endif
 
-
+ARM_NONNULL(1)
 int disp_adapter%Instance%_printf(const char *format, ...)
 {
     int real_size, n;

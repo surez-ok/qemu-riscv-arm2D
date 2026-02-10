@@ -189,7 +189,7 @@ static struct {
             ARM_CONNECT2(__UTF8_TO_UNICODE,                                     \
                          __ARM_VA_NUM_ARGS(__VA_ARGS__))(__VA_ARGS__)
 
-
+ARM_NONNULL(1)
 uint32_t arm_2d_helper_utf8_to_unicode(const uint8_t *pchUTF8)
 {
     uint32_t wUTF16 = 0;
@@ -215,7 +215,7 @@ uint32_t arm_2d_helper_utf8_to_unicode(const uint8_t *pchUTF8)
     return wUTF16;
 }
 
-
+ARM_NONNULL(1,2,3)
 arm_2d_char_descriptor_t *
 arm_2d_helper_get_char_descriptor(  const arm_2d_font_t *ptFont, 
                                     arm_2d_char_descriptor_t *ptDescriptor, 
@@ -542,7 +542,7 @@ int16_t __arm_lcd_get_char_advance( const arm_2d_font_t *ptFont,
     return iAdvance;
 }
 
-
+ARM_NONNULL(1)
 int16_t arm_lcd_get_char_advance(uint8_t *pchChar)
 {
     assert(NULL != pchChar);
@@ -952,7 +952,7 @@ static void __arm_lcd_draw_region_line_wrapping(arm_2d_size_t *ptCharSize,
     }
 }
 
-
+ARM_NONNULL(1)
 arm_2d_size_t __arm_lcd_get_string_line_box(const char *str, const arm_2d_font_t *ptFont)
 {
     if (NULL == ptFont) {
@@ -1064,7 +1064,7 @@ arm_2d_size_t __arm_lcd_get_string_line_box(const char *str, const arm_2d_font_t
 }
 
 
-
+ARM_NONNULL(1)
 arm_2d_size_t __arm_lcd_get_string_box(const char *str, const arm_2d_font_t *ptFont)
 {
     if (NULL == ptFont) {
@@ -1369,7 +1369,7 @@ arm_2d_size_t arm_lcd_printf_to_buffer( const arm_2d_font_t *ptFont,
     return __arm_lcd_get_string_box(s_tLCDTextControl.TXBuf.chBuffer, ptFont);
 }
 
-
+ARM_NONNULL(1)
 bool arm_lcd_putchar_to_buffer(uint8_t *pchChar, uint_fast8_t chUTF8Size)
 {
     assert(NULL != pchChar);
@@ -1497,7 +1497,7 @@ void arm_lcd_clear_text_buffer(void)
     s_tLCDTextControl.TXBuf.chBuffer[0] = '\0';
 }
 
-
+ARM_NONNULL(1)
 void arm_lcd_puts_label(const char *pchString,
                         arm_2d_align_t tAlignment)
 {
@@ -1538,7 +1538,7 @@ void arm_lcd_puts_label(const char *pchString,
     arm_lcd_text_set_draw_region(&tOriginalDrawRegion);
 }
 
-
+ARM_NONNULL(2)
 int arm_lcd_printf_label(   arm_2d_align_t tAlignment, 
                             const char *format, 
                             ...)

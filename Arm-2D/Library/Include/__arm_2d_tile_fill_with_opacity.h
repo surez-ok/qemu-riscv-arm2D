@@ -98,7 +98,7 @@ extern "C" {
 /*============================ PROTOTYPES ====================================*/
 
 extern
-
+ARM_NONNULL(2,3)
 /*!
  * \brief Fill the target tile with a given source tile and an opacity
  *
@@ -117,7 +117,7 @@ arm_fsm_rt_t arm_2dp_gray8_tile_fill_with_opacity_only(
                                         uint8_t chOpacity);
 
 extern
-
+ARM_NONNULL(2,3)
 /*!
  * \brief Fill the target tile with a given source tile and an opacity
  *
@@ -136,7 +136,7 @@ arm_fsm_rt_t arm_2dp_rgb565_tile_fill_with_opacity_only(
                                         uint8_t chOpacity);
 
 extern
-
+ARM_NONNULL(2,3)
 /*!
  * \brief Fill the target tile with a given source tile and an opacity
  *

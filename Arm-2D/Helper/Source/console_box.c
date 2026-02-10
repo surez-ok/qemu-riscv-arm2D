@@ -89,7 +89,7 @@ enum {
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ IMPLEMENTATION ================================*/
 
-
+ARM_NONNULL(1,3)
 bool console_box_init(  console_box_t *ptThis,
                         arm_2d_scene_t *ptTargetScene,
                         console_box_cfg_t *ptCFG)
@@ -161,7 +161,7 @@ bool console_box_init(  console_box_t *ptThis,
     return true;
 }
 
-
+ARM_NONNULL(1)
 void console_box_depose( console_box_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -323,7 +323,7 @@ void __console_box_remove_top_line(console_box_t *ptThis)
     this.u2RTRefreshMode = REFRESH_MODE_WHOLE;
 }
 
-
+ARM_NONNULL(1)
 static 
 void __console_box_force_to_write_console_fifo( console_box_t *ptThis, 
                                                 uint8_t chInputChar)
@@ -386,7 +386,7 @@ void __console_box_force_to_write_console_fifo( console_box_t *ptThis,
 
 }
 
-
+ARM_NONNULL(1)
 bool console_box_putchar(console_box_t *ptThis, uint8_t chChar)
 {
     assert(NULL!= ptThis);
@@ -399,7 +399,7 @@ bool console_box_putchar(console_box_t *ptThis, uint8_t chChar)
     return arm_2d_byte_fifo_enqueue(&this.tInputFIFO, chChar);
 }
 
-
+ARM_NONNULL(1)
 void console_box_clear_screen(console_box_t *ptThis)
 {
     arm_irq_safe {
@@ -407,7 +407,7 @@ void console_box_clear_screen(console_box_t *ptThis)
     }
 }
 
-
+ARM_NONNULL(1)
 bool console_box_on_frame_start(console_box_t *ptThis)
 {
     assert(NULL != ptThis);
@@ -522,7 +522,7 @@ bool console_box_on_frame_start(console_box_t *ptThis)
 #define __va_list    va_list
 #endif
 
-
+ARM_NONNULL(1,2)
 int console_box_printf(console_box_t *ptThis, const char *format, ...)
 {
     int real_size, n;
@@ -548,7 +548,7 @@ int console_box_printf(console_box_t *ptThis, const char *format, ...)
 
 
 
-
+ARM_NONNULL(1)
 void console_box_show(  console_box_t *ptThis,
                         const arm_2d_tile_t *ptTile, 
                         const arm_2d_region_t *ptRegion, 

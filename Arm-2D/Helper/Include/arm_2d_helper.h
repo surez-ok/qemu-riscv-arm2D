@@ -322,7 +322,7 @@ int64_t arm_2d_helper_get_system_timestamp(void);
  * \return int64_t the timestamp in ticks
  */
 extern
-
+ARM_NONNULL(1)
 int64_t __arm_2d_helper_time_elapsed(int64_t *plTimestamp);
 
 /*!
@@ -333,7 +333,7 @@ int64_t __arm_2d_helper_time_elapsed(int64_t *plTimestamp);
  *            passed, an static local variable inside the function will be used
  * \return bool whether it is timeout or not
  */
-
+ARM_NONNULL(2)
 extern
 bool __arm_2d_helper_is_time_out(int64_t lPeriod, int64_t *plTimestamp);
 
@@ -381,7 +381,7 @@ void arm_2d_port_set_semaphore(uintptr_t pSemaphore);
  * \retval false the slider hasn't reach the target end
  */
 extern
-
+ARM_NONNULL(4,5)
 bool __arm_2d_helper_time_liner_slider( int32_t nFrom, 
                                         int32_t nTo, 
                                         int64_t lPeriod,
@@ -402,7 +402,7 @@ bool __arm_2d_helper_time_liner_slider( int32_t nFrom,
  * \retval false the slider hasn't reach the target end
  */
 extern
-
+ARM_NONNULL(4,5)
 bool __arm_2d_helper_time_liner_slider_i64( int64_t lFrom, 
                                             int64_t lTo, 
                                             int64_t lPeriod,
@@ -422,7 +422,7 @@ bool __arm_2d_helper_time_liner_slider_i64( int64_t lFrom,
  * \retval true the slider has finished the whole stroke
  * \retval false the slider hasn't reach the target end
  */
-
+ARM_NONNULL(4,5)
 extern
 bool __arm_2d_helper_time_half_cos_slider(  int32_t nFrom, 
                                             int32_t nTo, 
@@ -444,7 +444,7 @@ bool __arm_2d_helper_time_half_cos_slider(  int32_t nFrom,
  * \retval true the slider has finished the whole stroke
  * \retval false the slider hasn't reach the target end
  */
-
+ARM_NONNULL(5,6)
 extern
 bool __arm_2d_helper_time_cos_slider(   int32_t nFrom, 
                                         int32_t nTo, 
@@ -488,7 +488,7 @@ void arm_2d_helper_draw_box( const arm_2d_tile_t *ptTarget,
  * \return bool whether the film reaches the end or not
  */
 extern
-
+ARM_NONNULL(1)
 bool arm_2d_helper_film_next_frame(arm_2d_helper_film_t *ptThis);
 
 /*!
@@ -496,7 +496,7 @@ bool arm_2d_helper_film_next_frame(arm_2d_helper_film_t *ptThis);
  * \param[in] ptThis the target film
  */
 extern
-
+ARM_NONNULL(1)
 void arm_2d_helper_film_reset(arm_2d_helper_film_t *ptThis);
 
 /*!
@@ -506,7 +506,7 @@ void arm_2d_helper_film_reset(arm_2d_helper_film_t *ptThis);
  * \param[in] nIndex the given index
  */
 extern
-
+ARM_NONNULL(1)
 void arm_2d_helper_film_set_frame(arm_2d_helper_film_t *ptThis, int32_t nIndex);
 
 /*----------------------------------------------------------------------------*
@@ -522,7 +522,7 @@ void arm_2d_helper_film_set_frame(arm_2d_helper_film_t *ptThis, int32_t nIndex);
  * \retval true the target FIFO is initialized
  */
 extern
-
+ARM_NONNULL(1,2)
 bool arm_2d_byte_fifo_init( arm_2d_byte_fifo_t *ptThis, 
                             void *pBuffer, 
                             uint16_t hwSize);
@@ -532,7 +532,7 @@ bool arm_2d_byte_fifo_init( arm_2d_byte_fifo_t *ptThis,
  * \param[in] ptThis the target byte fifo
  */
 extern
-
+ARM_NONNULL(1)
 void arm_2d_byte_fifo_drop_all( arm_2d_byte_fifo_t *ptThis);
 
 /*!
@@ -543,7 +543,7 @@ void arm_2d_byte_fifo_drop_all( arm_2d_byte_fifo_t *ptThis);
  * \retval true operation is successful
  */
 extern
-
+ARM_NONNULL(1)
 bool arm_2d_byte_fifo_enqueue(arm_2d_byte_fifo_t *ptThis, uint8_t chChar);
 
 /*!
@@ -552,7 +552,7 @@ bool arm_2d_byte_fifo_enqueue(arm_2d_byte_fifo_t *ptThis, uint8_t chChar);
  * \param[in] chChar the target byte
  */
 extern
-
+ARM_NONNULL(1)
 void arm_2d_byte_fifo_squeeze(arm_2d_byte_fifo_t *ptThis, uint8_t chChar);
 
 /*!
@@ -560,7 +560,7 @@ void arm_2d_byte_fifo_squeeze(arm_2d_byte_fifo_t *ptThis, uint8_t chChar);
  * \param[in] ptThis the target FIFO control block
  * \return uint16_t the byte count
  */
-
+ARM_NONNULL(1)
 uint16_t arm_2d_byte_fifo_get_item_count(arm_2d_byte_fifo_t *ptThis);
 
 /*!
@@ -569,7 +569,7 @@ uint16_t arm_2d_byte_fifo_get_item_count(arm_2d_byte_fifo_t *ptThis);
  * \return uint16_t the byte count
  */
 extern
-
+ARM_NONNULL(1)
 uint16_t arm_2d_byte_fifo_get_capcity(arm_2d_byte_fifo_t *ptThis);
 
 /*
@@ -578,7 +578,7 @@ uint16_t arm_2d_byte_fifo_get_capcity(arm_2d_byte_fifo_t *ptThis);
  * \param[in] iOffset the offset for a given mode
  * \param[in] whence one of the seek mode: SEEK_SET, SEEK_END and SEEK_CUR
  */
-
+ARM_NONNULL(1)
 int16_t arm_2d_byte_fifo_peek_seek( arm_2d_byte_fifo_t *ptThis,
                                     int16_t iOffset,
                                     int32_t whence);
@@ -590,7 +590,7 @@ int16_t arm_2d_byte_fifo_peek_seek( arm_2d_byte_fifo_t *ptThis,
  * \retval true operation is successful
  */
 extern
-
+ARM_NONNULL(1)
 bool arm_2d_byte_fifo_dequeue(arm_2d_byte_fifo_t *ptThis, uint8_t *pchChar);
 
 /*!
@@ -601,7 +601,7 @@ bool arm_2d_byte_fifo_dequeue(arm_2d_byte_fifo_t *ptThis, uint8_t *pchChar);
  * \retval true operation is successful
  */
 extern
-
+ARM_NONNULL(1)
 bool arm_2d_byte_fifo_peek( arm_2d_byte_fifo_t *ptThis, 
                             uint8_t *pchChar, 
                             bool bMovePointer);
@@ -613,7 +613,7 @@ bool arm_2d_byte_fifo_peek( arm_2d_byte_fifo_t *ptThis,
  * \return size_t the number of bytes actually read out
  */
 extern
-
+ARM_NONNULL(1)
 size_t arm_2d_byte_fifo_peek_bytes( arm_2d_byte_fifo_t *ptThis, 
                                     uint8_t *pchChar,
                                     size_t tLength);
@@ -624,7 +624,7 @@ size_t arm_2d_byte_fifo_peek_bytes( arm_2d_byte_fifo_t *ptThis,
  * \return none
  */
 extern
-
+ARM_NONNULL(1)
 void arm_2d_byte_fifo_get_all_peeked(arm_2d_byte_fifo_t *ptThis);
 
 /*!
@@ -632,7 +632,7 @@ void arm_2d_byte_fifo_get_all_peeked(arm_2d_byte_fifo_t *ptThis);
  * \param[in] ptThis the target FIFO control block
  * \return none
  */
-
+ARM_NONNULL(1)
 void arm_2d_byte_fifo_reset_peeked(arm_2d_byte_fifo_t *ptThis);
 
 /*----------------------------------------------------------------------------*
@@ -651,7 +651,7 @@ extern
 void arm_2d_helper_swap_rgb16(uint16_t *phwBuffer, uint32_t wCount);
 
 extern
-
+ARM_NONNULL(1)
 /*!
  * \brief fill the target tile with a specified colour
  * 
@@ -665,7 +665,7 @@ void arm_2d_helper_fill_tile_colour(const arm_2d_tile_t *ptTile,
 
 #if __ARM_2D_HELPER_CFG_LAYOUT_DEBUG_MODE__
 extern
-
+ARM_NONNULL(1)
 void __arm_2d_helper_layout_debug_print_label(const arm_2d_tile_t *ptTile, 
                                               arm_2d_region_t *ptRegion,
                                               const char *pchString);

@@ -105,7 +105,7 @@
             ___MCMM_API_FUNC(__NAME, __API_MCMM_COLOUR, __API_MCMM_MIRROR_TYPE)
 
 
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t __MCMM_API_FUNC(tile_copy_with_masks)(
                                         __API_MCMM_OP_TYPE *ptOP,
                                         const arm_2d_tile_t *ptSource,

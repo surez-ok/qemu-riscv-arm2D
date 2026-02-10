@@ -648,7 +648,7 @@ extern "C" {
 /*============================ GLOBAL VARIABLES ==============================*/
 /*============================ PROTOTYPES ====================================*/
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_and_x_mirror(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -657,7 +657,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_and_x_mirror(
                                         arm_2d_color_gray8_t tColour);
 
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_x_mirror_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -666,7 +666,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_x_mirror_and_opacity(
                                         arm_2d_color_gray8_t tColour,
                                         uint8_t chOpacity);
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_and_y_mirror(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -675,7 +675,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_and_y_mirror(
                                         arm_2d_color_gray8_t tColour);
 
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_y_mirror_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -684,7 +684,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_y_mirror_and_opacity(
                                         arm_2d_color_gray8_t tColour,
                                         uint8_t chOpacity);
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_and_xy_mirror(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -693,7 +693,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_and_xy_mirror(
                                         arm_2d_color_gray8_t tColour);
 
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_xy_mirror_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -702,7 +702,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_xy_mirror_and_opacity(
                                         arm_2d_color_gray8_t tColour,
                                         uint8_t chOpacity);
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_and_x_mirror(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -711,7 +711,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_and_x_mirror(
                                         arm_2d_color_rgb565_t tColour);
 
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_x_mirror_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -720,7 +720,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_x_mirror_and_opacity(
                                         arm_2d_color_rgb565_t tColour,
                                         uint8_t chOpacity);
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_and_y_mirror(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -729,7 +729,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_and_y_mirror(
                                         arm_2d_color_rgb565_t tColour);
 
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_y_mirror_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -738,7 +738,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_y_mirror_and_opacity(
                                         arm_2d_color_rgb565_t tColour,
                                         uint8_t chOpacity);
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_and_xy_mirror(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -747,7 +747,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_and_xy_mirror(
                                         arm_2d_color_rgb565_t tColour);
 
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_xy_mirror_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -756,7 +756,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_xy_mirror_and_opacity(
                                         arm_2d_color_rgb565_t tColour,
                                         uint8_t chOpacity);
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_and_x_mirror(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -765,7 +765,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_and_x_mirror(
                                         arm_2d_color_cccn888_t tColour);
 
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_x_mirror_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -774,7 +774,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_x_mirror_and_opacity(
                                         arm_2d_color_cccn888_t tColour,
                                         uint8_t chOpacity);
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_and_y_mirror(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -783,7 +783,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_and_y_mirror(
                                         arm_2d_color_cccn888_t tColour);
 
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_y_mirror_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -792,7 +792,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_y_mirror_and_opacity(
                                         arm_2d_color_cccn888_t tColour,
                                         uint8_t chOpacity);
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_and_xy_mirror(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -801,7 +801,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_and_xy_mirror(
                                         arm_2d_color_cccn888_t tColour);
 
 extern
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_xy_mirror_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,

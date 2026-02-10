@@ -116,7 +116,7 @@ extern "C" {
  * Fill a specified region with a given colour and transparency ratio (0~255) *
  *----------------------------------------------------------------------------*/
  
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_opacity( 
                                                 arm_2d_op_fill_cl_opc_t *ptOP,
                                                 const arm_2d_tile_t *ptTarget,
@@ -144,7 +144,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_opacity(
     return __arm_2d_op_invoke((arm_2d_op_core_t *)ptThis);
 } 
 
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_opacity( 
                                                 arm_2d_op_fill_cl_opc_t *ptOP,
                                                 const arm_2d_tile_t *ptTarget,
@@ -172,7 +172,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_opacity(
     return __arm_2d_op_invoke((arm_2d_op_core_t *)ptThis);
 }
  
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_opacity( 
                                                 arm_2d_op_fill_cl_opc_t *ptOP,
                                                 const arm_2d_tile_t *ptTarget,
@@ -285,7 +285,7 @@ arm_fsm_rt_t __arm_2d_cccn888_sw_colour_filling_with_opacity(
  * Fill tile with a specified colour and an 8bit alpha mask                   *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_only(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -327,7 +327,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_only(
 }
 
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_only(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -368,7 +368,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_only(
 
 }
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_only(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -507,7 +507,7 @@ arm_fsm_rt_t __arm_2d_cccn888_sw_colour_filling_with_mask(
  * Fill tile with a specified colour and an 1bit alpha mask                   *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a1_mask(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -541,7 +541,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a1_mask(
 
 }
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a1_mask(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -576,7 +576,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a1_mask(
 
 }
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a1_mask(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -670,7 +670,7 @@ arm_fsm_rt_t __arm_2d_cccn888_sw_colour_filling_with_a1_mask(
  * Fill tile with a specified colour and an 2bit alpha mask                   *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a2_mask(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -706,7 +706,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a2_mask(
 
 }
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a2_mask(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -743,7 +743,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a2_mask(
 
 }
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a2_mask(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -840,7 +840,7 @@ arm_fsm_rt_t __arm_2d_cccn888_sw_colour_filling_with_a2_mask(
  * Fill tile with a specified colour and a 4bit alpha mask                   *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a4_mask(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -876,7 +876,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a4_mask(
 
 }
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a4_mask(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -912,7 +912,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a4_mask(
 
 }
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a4_mask(
                                         arm_2d_op_fill_cl_msk_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -1007,7 +1007,7 @@ arm_fsm_rt_t __arm_2d_cccn888_sw_colour_filling_with_a4_mask(
  * Fill tile with a specified colour, an a1 mask and a specified opacity      *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a1_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -1044,7 +1044,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a1_mask_and_opacity(
 
 }
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a1_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -1081,7 +1081,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a1_mask_and_opacity(
 
 }
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a1_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -1217,7 +1217,7 @@ arm_fsm_rt_t __arm_2d_cccn888_sw_colour_filling_with_a1_mask_and_opacity(
  * Fill tile with a specified colour, an a2 mask and a specified opacity      *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a2_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -1253,7 +1253,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a2_mask_and_opacity(
 
 }
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a2_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -1290,7 +1290,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a2_mask_and_opacity(
 
 }
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a2_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -1430,7 +1430,7 @@ arm_fsm_rt_t __arm_2d_cccn888_sw_colour_filling_with_a2_mask_and_opacity(
  * Fill tile with a specified colour, an a4 mask and a specified opacity      *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a4_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -1469,7 +1469,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_a4_mask_and_opacity(
 
 }
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a4_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -1508,7 +1508,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_a4_mask_and_opacity(
 
 }
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_a4_mask_and_opacity(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -1651,7 +1651,7 @@ arm_fsm_rt_t __arm_2d_cccn888_sw_colour_filling_with_a4_mask_and_opacity(
  * Fill tile with a specified colour, an alpha mask and a specified opacity   *
  *----------------------------------------------------------------------------*/
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_and_opacity_only(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -1695,7 +1695,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_mask_and_opacity_only(
 
 }
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_and_opacity_only(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,
@@ -1739,7 +1739,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_mask_and_opacity_only(
 
 }
 
-
+ARM_NONNULL(2,4)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_mask_and_opacity_only(
                                         arm_2d_op_fill_cl_msk_opc_t *ptOP,
                                         const arm_2d_tile_t *ptTarget,

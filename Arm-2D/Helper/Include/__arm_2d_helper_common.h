@@ -3636,12 +3636,12 @@ uint8_t arm_2d_helper_alpha_mix(uint_fast8_t chAlpha1,
 }
 
 extern
-
+ARM_NONNULL(2)
 void __arm_2d_layout_wrap_horizontal(   int16_t iTempX, 
                                         __arm_2d_layout_t *ptLayout);
 
 extern
-
+ARM_NONNULL(2)
 void __arm_2d_layout_wrap_vertical( int16_t iTempX, 
                                     __arm_2d_layout_t *ptLayout);
 
@@ -3654,7 +3654,7 @@ void __arm_2d_layout_wrap_vertical( int16_t iTempX,
  * \return arm_2d_helper_pi_slider_t* the control block
  */
 extern
-
+ARM_NONNULL(1)
 arm_2d_helper_pi_slider_t *arm_2d_helper_pi_slider_init(  
                                     arm_2d_helper_pi_slider_t *ptThis, 
                                     arm_2d_helper_pi_slider_cfg_t *ptCFG, 
@@ -3669,7 +3669,7 @@ arm_2d_helper_pi_slider_t *arm_2d_helper_pi_slider_init(
  * \retval false the slider is still moving
  */
 extern
-
+ARM_NONNULL( 1, 3 )
 bool arm_2d_helper_pi_slider(   arm_2d_helper_pi_slider_t *ptThis,
                                 int16_t iTargetPosition,
                                 int16_t *piResult);
@@ -3680,7 +3680,7 @@ bool arm_2d_helper_pi_slider(   arm_2d_helper_pi_slider_t *ptThis,
  * \param[in] iCurrent the new current value
  */
 extern
-
+ARM_NONNULL(1)
 void arm_2d_helper_pi_slider_set_current(arm_2d_helper_pi_slider_t *ptThis,
                                         int16_t iCurrent);
 
@@ -3693,7 +3693,7 @@ void arm_2d_helper_pi_slider_set_current(arm_2d_helper_pi_slider_t *ptThis,
  * \retval false the slider is still moving
  */
 extern
-
+ARM_NONNULL( 1, 3 )
 bool arm_2d_helper_pi_slider_f32(arm_2d_helper_pi_slider_t *ptThis,
                                  float fTargetPosition,
                                  float *pfResult);
@@ -3704,7 +3704,7 @@ bool arm_2d_helper_pi_slider_f32(arm_2d_helper_pi_slider_t *ptThis,
  * \param[in] fCurrent the new current value
  */
 extern
-
+ARM_NONNULL(1)
 void arm_2d_helper_pi_slider_set_current_f32(
                                 arm_2d_helper_pi_slider_t *ptThis,
                                 float fCurrent);

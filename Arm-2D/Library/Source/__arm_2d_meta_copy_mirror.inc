@@ -152,7 +152,7 @@ const __arm_2d_op_info_t __MCM_OPCODE = {
 };
 #endif
 
-
+ARM_NONNULL(2,3)
 arm_fsm_rt_t __MCM_API_FUNC(tile_copy)( __API_MCM_OP_TYPE *ptOP,
                                         const arm_2d_tile_t *ptSource,
                                         const arm_2d_tile_t *ptTarget,

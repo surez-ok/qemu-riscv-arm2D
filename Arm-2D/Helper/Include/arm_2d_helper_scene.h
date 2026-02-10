@@ -463,7 +463,7 @@ arm_2d_scene_switch_mode_t ARM_2D_SCENE_SWITCH_MODE_FLY_IN_FROM_BOTTOM;
  * \param[in] ptThis the target scene player
  */
 extern
-
+ARM_NONNULL(1)
 void arm_2d_scene_player_flush_fifo(arm_2d_scene_player_t *ptThis);
 
 /*!
@@ -474,7 +474,7 @@ void arm_2d_scene_player_flush_fifo(arm_2d_scene_player_t *ptThis);
  * \param[in] hwCount the number of scenes in the array
  */
 extern
-
+ARM_NONNULL(1)
 void arm_2d_scene_player_append_scenes(arm_2d_scene_player_t *ptThis, 
                                             arm_2d_scene_t *ptScenes,
                                             int_fast16_t hwCount);
@@ -483,7 +483,7 @@ void arm_2d_scene_player_append_scenes(arm_2d_scene_player_t *ptThis,
  * \brief request updating the background of the current scene
  * \param[in] ptThis the target scene player
  */
-
+ARM_NONNULL(1)
 void arm_2d_scene_player_update_scene_background(arm_2d_scene_player_t *ptThis);
 
 
@@ -494,7 +494,7 @@ void arm_2d_scene_player_update_scene_background(arm_2d_scene_player_t *ptThis);
  * \return arm_2d_size_t the screen size
  */
 extern
-
+ARM_NONNULL(1)
 arm_2d_size_t arm_2d_scene_player_get_screen_size(arm_2d_scene_player_t *ptThis);
 
 /*!
@@ -506,7 +506,7 @@ arm_2d_size_t arm_2d_scene_player_get_screen_size(arm_2d_scene_player_t *ptThis)
  *       next scene at the end of a frame. 
  */
 extern
-
+ARM_NONNULL(1)
 void arm_2d_scene_player_switch_to_next_scene(arm_2d_scene_player_t *ptThis);
 
 /*!
@@ -517,7 +517,7 @@ void arm_2d_scene_player_switch_to_next_scene(arm_2d_scene_player_t *ptThis);
  * \param[in] hwSettings configurations for the switching
  */
 extern
-
+ARM_NONNULL(1)
 void __arm_2d_scene_player_set_switching_mode(arm_2d_scene_player_t *ptThis,
                                               arm_2d_scene_switch_mode_t *ptMode,
                                               uint16_t hwSettings);
@@ -529,7 +529,7 @@ void __arm_2d_scene_player_set_switching_mode(arm_2d_scene_player_t *ptThis,
  * \return uint16_t the current setting value for the scene switching mode
  */
 extern
-
+ARM_NONNULL(1)
 uint16_t arm_2d_scene_player_get_switching_cfg(arm_2d_scene_player_t *ptThis);
 
 /*!
@@ -539,12 +539,12 @@ uint16_t arm_2d_scene_player_get_switching_cfg(arm_2d_scene_player_t *ptThis);
  * \param[in] iMS period in millisecond
  */
 extern
-
+ARM_NONNULL(1)
 void arm_2d_scene_player_set_auto_switching_period( arm_2d_scene_player_t *ptThis,
                                                     int_fast16_t iMS);
 
 extern
-
+ARM_NONNULL(1)
 /*!
  * \brief use manual switch mode and set the offset
  * 
@@ -555,7 +555,7 @@ void arm_2d_scene_player_set_manual_switching_offset(   arm_2d_scene_player_t *p
                                                         arm_2d_location_t tPointer);
 
 extern
-
+ARM_NONNULL(1)
 /*!
  * \brief end the manual switching and finish the left part in a specific period (ms)
  * 
@@ -577,7 +577,7 @@ arm_2d_err_t arm_2d_scene_player_finish_manual_switching(   arm_2d_scene_player_
  * \return false the scene player stays in tge current scene.
  */
 extern
-
+ARM_NONNULL(1)
 bool arm_2d_scene_player_is_switching(arm_2d_scene_player_t *ptThis);
 
 /*!
@@ -587,7 +587,7 @@ bool arm_2d_scene_player_is_switching(arm_2d_scene_player_t *ptThis);
  * \return arm_2d_scene_player_switch_status_t the switching status
  */
 extern
-
+ARM_NONNULL(1)
 arm_2d_scene_player_switch_status_t
 arm_2d_scene_player_get_switching_status(arm_2d_scene_player_t *ptThis);
 
@@ -606,7 +606,7 @@ arm_2d_scene_player_get_switching_status(arm_2d_scene_player_t *ptThis);
  * \return arm_2d_err_t the operation result
  */
 extern
-
+ARM_NONNULL(1)
 arm_2d_err_t __arm_2d_scene_player_register_on_draw_navigation_event_handler(
                                     arm_2d_scene_player_t *ptThis,
                                     arm_2d_helper_draw_handler_t *fnHandler,
@@ -618,7 +618,7 @@ arm_2d_err_t __arm_2d_scene_player_register_on_draw_navigation_event_handler(
  * \param[in] ptThis an initialised scene player
  */
 extern
-
+ARM_NONNULL(1)
 void arm_2d_scene_player_hide_navigation_layer(arm_2d_scene_player_t *ptThis);
 
 /*!
@@ -626,7 +626,7 @@ void arm_2d_scene_player_hide_navigation_layer(arm_2d_scene_player_t *ptThis);
  * \param[in] ptThis an initialised scene player
  */
 extern
-
+ARM_NONNULL(1)
 void arm_2d_scene_player_show_navigation_layer(arm_2d_scene_player_t *ptThis);
 
 /*!
@@ -639,7 +639,7 @@ void arm_2d_scene_player_show_navigation_layer(arm_2d_scene_player_t *ptThis);
  * \return arm_2d_err_t the operation result
  */
 extern
-
+ARM_NONNULL(1)
 arm_2d_err_t __arm_2d_scene_player_register_before_switching_event_handler(
                                         arm_2d_scene_player_t *ptThis,
                                         arm_2d_scene_evt_handler_t *fnHandler,
@@ -655,7 +655,7 @@ arm_2d_err_t __arm_2d_scene_player_register_before_switching_event_handler(
  * \return arm_2d_err_t the operation result
  */
 extern
-
+ARM_NONNULL(1)
 arm_2d_err_t __arm_2d_scene_player_register_before_deposing_event_handler(
                                         arm_2d_scene_player_t *ptThis,
                                         arm_2d_scene_evt_handler_t *fnHandler,
@@ -680,7 +680,7 @@ arm_2d_err_t __arm_2d_scene_player_register_before_deposing_event_handler(
  *          
  */
 extern
-
+ARM_NONNULL(1)
 arm_fsm_rt_t arm_2d_scene_player_task(arm_2d_scene_player_t *ptThis);
 
 /*!
@@ -692,7 +692,7 @@ arm_fsm_rt_t arm_2d_scene_player_task(arm_2d_scene_player_t *ptThis);
  * \retval false the operation is failed.
  */
 extern
-
+ARM_NONNULL(1,2)
 bool arm_2d_scene_player_append_dirty_regions(arm_2d_scene_t *ptScene, 
                                               arm_2d_region_list_item_t *ptItems,
                                               size_t tCount);
@@ -706,7 +706,7 @@ bool arm_2d_scene_player_append_dirty_regions(arm_2d_scene_t *ptScene,
  * \retval false the operation is failed.
  */
 extern
-
+ARM_NONNULL(1,2)
 bool arm_2d_scene_player_remove_dirty_regions(arm_2d_scene_t *ptScene, 
                                               arm_2d_region_list_item_t *ptItems,
                                               size_t tCount);
@@ -717,7 +717,7 @@ bool arm_2d_scene_player_remove_dirty_regions(arm_2d_scene_t *ptScene,
  * \return arm_2d_scene_t * the current scene
  */
 extern
-
+ARM_NONNULL(1)
 arm_2d_scene_t * 
 arm_2d_scene_player_get_the_current_scene(arm_2d_scene_player_t *ptThis);
 
@@ -746,7 +746,7 @@ arm_2d_region_list_item_t *arm_2d_scene_player_dynamic_dirty_region_init(
  * \param[in] ptScene the target scene.
  */
 extern
-
+ARM_NONNULL(1)
 void arm_2d_scene_player_dynamic_dirty_region_depose(
                                             arm_2d_region_list_item_t *ptThis,
                                             arm_2d_scene_t *ptScene);

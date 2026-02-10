@@ -309,7 +309,7 @@ void __arm_2d_free_scratch_memory( arm_2d_mem_type_t tType,
  *            address. NULL means failed to allocate scratch memory
  */
 extern
-
+ARM_NONNULL(1)
 arm_2d_scratch_mem_t *arm_2d_scratch_memory_new(arm_2d_scratch_mem_t *ptMemory,
                                                 uint16_t hwItemSize,
                                                 uint16_t hwItemCount, 
@@ -324,7 +324,7 @@ arm_2d_scratch_mem_t *arm_2d_scratch_memory_new(arm_2d_scratch_mem_t *ptMemory,
  * \return arm_2d_scratch_mem_t * the de-initialized the scratch memory descriptor
  */
 extern
-
+ARM_NONNULL(1)
 arm_2d_scratch_mem_t *arm_2d_scratch_memory_free(arm_2d_scratch_mem_t *ptMemory);
 
 /*! @} */

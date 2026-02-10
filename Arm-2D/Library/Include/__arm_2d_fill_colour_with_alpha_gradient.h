@@ -435,7 +435,7 @@ ARM_PRIVATE(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_4pts_alpha_gradient(  
                             arm_2d_fill_cl_4p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -455,7 +455,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_4pts_alpha_gradient(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_4pts_alpha_gradient_and_opacity(  
                             arm_2d_fill_cl_4p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -475,7 +475,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_4pts_alpha_gradient_and_opacity(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_3pts_alpha_gradient(  
                             arm_2d_fill_cl_3p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -495,7 +495,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_3pts_alpha_gradient(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_3pts_alpha_gradient_and_opacity(  
                             arm_2d_fill_cl_3p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -516,7 +516,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_3pts_alpha_gradient_and_opacity(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_vertical_alpha_gradient(  
                             arm_2d_fill_cl_2p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -536,7 +536,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_vertical_alpha_gradient(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_vertical_alpha_gradient_and_opacity(  
                             arm_2d_fill_cl_2p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -556,7 +556,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_vertical_alpha_gradient_and_opacity(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_horizontal_alpha_gradient(
                             arm_2d_fill_cl_2p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -576,7 +576,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_horizontal_alpha_gradient(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_horizontal_alpha_gradient_and_opacity(  
                             arm_2d_fill_cl_2p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -596,7 +596,7 @@ arm_fsm_rt_t arm_2dp_gray8_fill_colour_with_horizontal_alpha_gradient_and_opacit
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_4pts_alpha_gradient(  
                             arm_2d_fill_cl_4p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -616,7 +616,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_4pts_alpha_gradient(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_4pts_alpha_gradient_and_opacity(  
                             arm_2d_fill_cl_4p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -636,7 +636,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_4pts_alpha_gradient_and_opacity(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_3pts_alpha_gradient(  
                             arm_2d_fill_cl_3p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -656,7 +656,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_3pts_alpha_gradient(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_3pts_alpha_gradient_and_opacity(  
                             arm_2d_fill_cl_3p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -677,7 +677,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_3pts_alpha_gradient_and_opacity(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_vertical_alpha_gradient(  
                             arm_2d_fill_cl_2p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -697,7 +697,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_vertical_alpha_gradient(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_vertical_alpha_gradient_and_opacity(  
                             arm_2d_fill_cl_2p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -717,7 +717,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_vertical_alpha_gradient_and_opacity
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_horizontal_alpha_gradient(
                             arm_2d_fill_cl_2p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -737,7 +737,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_horizontal_alpha_gradient(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_horizontal_alpha_gradient_and_opacity(  
                             arm_2d_fill_cl_2p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -757,7 +757,7 @@ arm_fsm_rt_t arm_2dp_rgb565_fill_colour_with_horizontal_alpha_gradient_and_opaci
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_4pts_alpha_gradient(  
                             arm_2d_fill_cl_4p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -777,7 +777,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_4pts_alpha_gradient(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_4pts_alpha_gradient_and_opacity(  
                             arm_2d_fill_cl_4p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -797,7 +797,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_4pts_alpha_gradient_and_opacity(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_3pts_alpha_gradient(  
                             arm_2d_fill_cl_3p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -817,7 +817,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_3pts_alpha_gradient(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_3pts_alpha_gradient_and_opacity(  
                             arm_2d_fill_cl_3p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -838,7 +838,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_3pts_alpha_gradient_and_opacity(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_vertical_alpha_gradient(  
                             arm_2d_fill_cl_2p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -858,7 +858,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_vertical_alpha_gradient(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_vertical_alpha_gradient_and_opacity(  
                             arm_2d_fill_cl_2p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -878,7 +878,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_vertical_alpha_gradient_and_opacit
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_horizontal_alpha_gradient(
                             arm_2d_fill_cl_2p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,
@@ -898,7 +898,7 @@ arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_horizontal_alpha_gradient(
  *  \return arm_fsm_rt_t the operations result
  */
 extern
-
+ARM_NONNULL(2)
 arm_fsm_rt_t arm_2dp_cccn888_fill_colour_with_horizontal_alpha_gradient_and_opacity(  
                             arm_2d_fill_cl_2p_al_grd_t *ptOP,
                             const arm_2d_tile_t *ptTarget,

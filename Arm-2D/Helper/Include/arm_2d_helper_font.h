@@ -244,7 +244,7 @@ arm_2d_font_get_char_descriptor_handler_t
  * \retval >0 the UTF8 char length
  */
 __STATIC_INLINE
-
+ARM_NONNULL(1)
 int8_t arm_2d_helper_get_utf8_byte_valid_length(const uint8_t *pchChar)
 {
 
@@ -285,7 +285,7 @@ int8_t arm_2d_helper_get_utf8_byte_valid_length(const uint8_t *pchChar)
  * \retval >0 the UTF8 char length
  */
 __STATIC_INLINE
-
+ARM_NONNULL(1)
 int8_t arm_2d_helper_get_utf8_byte_length(const uint8_t *pchChar)
 {
     switch(__CLZ( ~((uint32_t)pchChar[0] << 24) )) {
@@ -312,7 +312,7 @@ int8_t arm_2d_helper_get_utf8_byte_length(const uint8_t *pchChar)
  * \param[in] pchUTF8 
  * \return uint32_t generated unicode
  */
-
+ARM_NONNULL(1)
 extern
 uint32_t arm_2d_helper_utf8_to_unicode(const uint8_t *pchUTF8);
 
@@ -323,7 +323,7 @@ uint32_t arm_2d_helper_utf8_to_unicode(const uint8_t *pchUTF8);
  * \param[in] pchCharCode an UTF8 Char
  * \return arm_2d_char_descriptor_t * the descriptor
  */
-
+ARM_NONNULL(1,2,3)
 arm_2d_char_descriptor_t *
 arm_2d_helper_get_char_descriptor(  const arm_2d_font_t *ptFont, 
                                     arm_2d_char_descriptor_t *ptDescriptor, 
@@ -335,7 +335,7 @@ arm_2d_helper_get_char_descriptor(  const arm_2d_font_t *ptFont,
  * \return int16_t the advance
  */
 extern
-
+ARM_NONNULL(1)
 int16_t arm_lcd_get_char_advance(uint8_t *pchChar);
                             
 /*!
@@ -362,7 +362,7 @@ arm_2d_size_t arm_lcd_printf_to_buffer(const arm_2d_font_t *ptFont,
                                        ...);
 
 extern
-
+ARM_NONNULL(1)
 /*!
  * \brief put a char to line buffer
  * 
@@ -403,13 +403,13 @@ extern
 void arm_lcd_clear_text_buffer(void);
 
 extern
-
+ARM_NONNULL(1)
 void arm_lcd_puts_label( const char *pchString,
                         arm_2d_align_t tAlignment);
 
 
 extern
-
+ARM_NONNULL(2)
 int arm_lcd_printf_label(arm_2d_align_t tAlignment, const char *format, ...);
 
 extern
@@ -518,7 +518,7 @@ extern
  * \param[in] ptFont the target Font, NULL means using the current font
  * return arm_2d_size_t the string line size
  */
-
+ARM_NONNULL(1)
 arm_2d_size_t __arm_lcd_get_string_line_box(const char *pchString, const arm_2d_font_t *ptFont);
 
 extern
@@ -529,7 +529,7 @@ extern
  * \param[in] ptFont the target Font, NULL means using the current font
  * return arm_2d_size_t the string line size
  */
-
+ARM_NONNULL(1)
 arm_2d_size_t __arm_lcd_get_string_box(const char *pchString, const arm_2d_font_t *ptFont);
 
 extern

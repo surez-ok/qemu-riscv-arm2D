@@ -1,33 +1,79 @@
 TARGET_EXEC := qemu_riscv_arm2D
 
-CC := riscv64-unknown-elf-gcc
-CXX := riscv64-unknown-elf-g++
-
-QEMU_ARM2D_ROOT := .
-
 VNC_PORT := 31
 TCP_PORT := 1234
 
-BUILD_DIR := ./build
-SRC_DIRS := . \
-            $(QEMU_ARM2D_ROOT)/boot \
-            $(QEMU_ARM2D_ROOT)/examples/eg1_display_cmsislog
+QEMU_ARM2D_ROOT := ../../
 
-INC_FLAGS := \
-           -DRTE_Acceleration_Arm_2D_Scene0 \
-           -DRTE_Acceleration_Arm_2D_Helper_PFB \
-           -DRTE_Acceleration_Arm_2D_Helper_Disp_Adapter0 \
-           -DRTE_Acceleration_Arm_2D \
-           -DRTE_Acceleration_Arm_2D_Alpha_Blending \
-           -DRTE_Acceleration_Arm_2D_Transform \
-           -DRTE_Acceleration_Arm_2D_Filter \
-           -DRTE_Acceleration_Arm_2D_Extra_TJpgDec_Loader \
-           -DRTE_Acceleration_Arm_2D_Extra_ZJpgDec_Loader \
-           -DRTE_Acceleration_Arm_2D_Extra_JPEG_Loader \
-           -DRTE_Acceleration_Arm_2D_Extra_Loader \
-           -DRTE_Acceleration_Arm_2D_Extra_QOI_Loader \
-           -DRTE_Acceleration_Arm_2D_Extra_FreeType_Loader \
-           -DRTE_Acceleration_Arm_2D_Extra_Controls
+# 交叉编译工具链
+CC      := riscv64-unknown-elf-gcc
+CXX     := riscv64-unknown-elf-g++
+AR      := riscv64-unknown-elf-ar
+RM      := rm
+QEMU    := qemu-system-riscv64
+OBJDUMP := riscv64-unknown-elf-objdump
+
+LINKER := $(QEMU_ARM2D_ROOT)/boot/linker.ld
+
+ARM2D_HOST               ?= 0
+ARM2D_HELPER             ?= 1
+ARM2D_CMSIS_RTOS2        ?= 0
+ARM2D_RT_THREAD          ?= 0
+ARM2D_LCD_PRINTF         ?= 1
+ARM2D_TJPGD_LOADER       ?= 0
+ARM2D_CONTROLS           ?= 0
+ARM2D_BENCHMARK_GENERIC  ?= 0
+ARM2D_BENCHMARK_WATCHPANEL ?= 0
+PLATFORM_VIRT            ?= platform
+
+SUBDIR_VARS := \
+              CC=$(CC) \
+              CXX=$(CXX) \
+              AR=$(AR) \
+              RM=$(RM) \
+              ARM2D_HOST=$(ARM2D_HOST) \
+              ARM2D_HELPER=$(ARM2D_HELPER) \
+              ARM2D_CMSIS_RTOS2=$(ARM2D_CMSIS_RTOS2) \
+              ARM2D_RT_THREAD=$(ARM2D_RT_THREAD) \
+              ARM2D_LCD_PRINTF=$(ARM2D_LCD_PRINTF) \
+              ARM2D_TJPGD_LOADER=$(ARM2D_TJPGD_LOADER) \
+              ARM2D_CONTROLS=$(ARM2D_CONTROLS) \
+              ARM2D_BENCHMARK_GENERIC=$(ARM2D_BENCHMARK_GENERIC) \
+              ARM2D_BENCHMARK_WATCHPANEL=$(ARM2D_BENCHMARK_WATCHPANEL) \
+              PLATFORM_VIRT=$(PLATFORM_VIRT)
+
+SRC_DIRS := . \
+            $(QEMU_ARM2D_ROOT)/boot
+
+ifeq ($(ARM2D_HELPER),1)
+	DEFINES += -DRTE_Acceleration_Arm_2D_Helper_PFB
+endif
+
+ifeq ($(ARM2D_HOST),0)
+	DEFINES += -DRTE_Acceleration_Arm_2D_Helper_Disp_Adapter0
+endif
+
+DEFINES += -DRTE_Acceleration_Arm_2D_Scene0  
+
+DEFINES += \
+	-DRTE_Acceleration_Arm_2D \
+	-DRTE_Acceleration_Arm_2D_Alpha_Blending \
+	-DRTE_Acceleration_Arm_2D_Transform \
+	-DRTE_Acceleration_Arm_2D_Filter
+
+ifeq ($(ARM2D_TJPGD_LOADER),1)
+	DEFINES += \
+		-DRTE_Acceleration_Arm_2D_Extra_TJpgDec_Loader \
+		-DRTE_Acceleration_Arm_2D_Extra_ZJpgDec_Loader \
+		-DRTE_Acceleration_Arm_2D_Extra_JPEG_Loader \
+		-DRTE_Acceleration_Arm_2D_Extra_Loader \
+		-DRTE_Acceleration_Arm_2D_Extra_QOI_Loader \
+		-DRTE_Acceleration_Arm_2D_Extra_FreeType_Loader
+endif
+
+ifeq ($(ARM2D_CONTROLS),1)
+	DEFINES += -DRTE_Acceleration_Arm_2D_Extra_Controls
+endif
 
 INC_DIRS := \
             $(QEMU_ARM2D_ROOT)/Arm-2D/Library/Include \
@@ -73,68 +119,76 @@ SRCS := $(sort $(wildcard $(addsuffix /*.c, $(SRC_DIRS))))
 SRCS += $(sort $(wildcard $(addsuffix /*.S, $(SRC_DIRS))))
 
 # String substitution for every C/C++ file.
-# As an example, hello.cpp turns into ./build/hello.cpp.o
-OBJS := $(SRCS:%=$(BUILD_DIR)/%.o)
+OBJS := $(SRCS:%=%.o)
 
 # String substitution (suffix version without %).
-# As an example, ./build/hello.cpp.o turns into ./build/hello.cpp.d
 DEPS := $(OBJS:.o=.d)
 
 
 # The -MMD and -MP flags together generate Makefiles for us!
 # These files will have .d instead of .o as the output.
-CFLAGS := -march=rv64imafdc -mabi=lp64d -mcmodel=medany $(INC_FLAGS) -MMD -MP -g -O2 -Wno-int-conversion
-CPPFLAGS := -march=rv64imafdc -mabi=lp64d -mcmodel=medany $(INC_FLAGS) -MMD -MP -g -O2
-# LDFLAGS := -g -march=rv64imafdc -mabi=lp64d -static -mcmodel=medany -nostartfiles -lm -lc -lgcc -T linker.ld
+ARCH_FLAG ?= -march=rv64imafdc -mabi=lp64d -mcmodel=medany 
+
+CFLAGS := $(ARCH_FLAG) \
+          $(DEFINES)   \
+          $(INC_FLAGS) \
+          -MMD -MP -g -O2 -Wno-int-conversion
+CPPFLAGS := $(CFLAGS)
+
+SUBDIR_CFLAGS := $(ARCH_FLAG) -MMD -MP -g -O2
+
+SUBDIR_VARS += \
+              SUBDIR_CFLAGS="$(SUBDIR_CFLAGS)"
+
 LDFLAGS := -g \
-           -march=rv64imafdc \
-           -mabi=lp64d \
+           $(ARCH_FLAG) \
            -static \
-           -mcmodel=medany \
            -nostartfiles \
            -Wl,--start-group \
            -lm \
            -lc \
            -lgcc \
-           -LArm-2D \
-           -larm2d \
            -Wl,--end-group \
-           -T linker.ld
+           -T $(LINKER) \
+           -Wl,-Map=$(TARGET_EXEC).map
+
+Arm2D_LIB := $(QEMU_ARM2D_ROOT)/Arm-2D/libarm2d.a
 
 # The final build step.
-$(BUILD_DIR)/$(TARGET_EXEC): $(OBJS)
-	$(CC) $(OBJS) -o $@ $(LDFLAGS)
+$(TARGET_EXEC): $(OBJS) $(Arm2D_LIB)
+	$(CC) $(OBJS) $(Arm2D_LIB) -o $@ $(LDFLAGS)
 
 # Build step for asm source
-$(BUILD_DIR)/%.S.o: %.S
-	mkdir -p $(dir $@)
+%.S.o: %.S
 	$(CC) $(CFLAGS) -c $< -o $@
 
 # Build step for C source
-$(BUILD_DIR)/%.c.o: %.c
-	mkdir -p $(dir $@)
+%.c.o: %.c
 	$(CC) $(CFLAGS) -c $< -o $@
 
 # Build step for C++ source
-$(BUILD_DIR)/%.cpp.o: %.cpp
-	mkdir -p $(dir $@)
+%.cpp.o: %.cpp
 	$(CXX) $(CPPFLAGS) $(CXXFLAGS) -c $< -o $@
+
+$(Arm2D_LIB):
+	make -C $(QEMU_ARM2D_ROOT)/Arm-2D $(SUBDIR_VARS)
 
 
 .PHONY: clean all run run_qemu_debug
-all: $(BUILD_DIR)/$(TARGET_EXEC)
+all: $(TARGET_EXEC)
 
-run: $(BUILD_DIR)/$(TARGET_EXEC)
-	qemu-system-riscv64 -machine virt -cpu rv64,g=true,c=true -kernel $< -device ramfb -bios none -serial stdio  -vnc :$(VNC_PORT)
+run: $(TARGET_EXEC)
+	$(QEMU) -machine virt -cpu rv64,g=true,c=true -kernel $< -device ramfb -bios none -serial stdio  -vnc :$(VNC_PORT)
 
-run_qemu_debug: $(BUILD_DIR)/$(TARGET_EXEC)
-	qemu-system-riscv64 -machine virt -cpu rv64,g=true,c=true -kernel $< -device ramfb -bios none -serial stdio  -vnc :$(VNC_PORT) -S -gdb tcp::$(TCP_PORT)
+run_qemu_debug: $(TARGET_EXEC)
+	$(QEMU) -machine virt -cpu rv64,g=true,c=true -kernel $< -device ramfb -bios none -serial stdio  -vnc :$(VNC_PORT) -S -gdb tcp::$(TCP_PORT)
 
-dasm: $(BUILD_DIR)/$(TARGET_EXEC)
-	riscv64-unknown-elf-objdump -d $< > $(TARGET_EXEC).dasm
+dasm: $(TARGET_EXEC)
+	$(OBJDUMP) -d $< > $(TARGET_EXEC).dasm
 
 clean:
-	-rm -r $(BUILD_DIR)
+	$(RM) -rf $(OBJS) $(DEPS) $(TARGET_EXEC)
+	make clean -C $(QEMU_ARM2D_ROOT)/Arm-2D $(SUBDIR_VARS)
 
 # Include the .d makefiles. The - at the front suppresses the errors of missing
 # Makefiles. Initially, all the .d files will be missing, and we don't want those
