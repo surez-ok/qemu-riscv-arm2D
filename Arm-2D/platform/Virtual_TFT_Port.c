@@ -111,7 +111,7 @@ int64_t arm_2d_helper_get_system_timestamp(void)
 
     __asm__ volatile ("rdtime %0" : "=r"(time));
     // virt timer freq = 10M
-    return (uint32_t)(time / 10000);
+    return (int64_t)(time / 10);
 }
 
 uint32_t arm_2d_helper_get_reference_clock_frequency(void)
