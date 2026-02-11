@@ -78,6 +78,30 @@ ifeq ($(ARM2D_HELPER),1)
 	DEFINES += -DRTE_Acceleration_Arm_2D_Helper_PFB
 endif
 
+ifeq ($(ARM2D_HELPER),1)
+	INCLUDES += \
+		-Iexamples/common/scenes/alarm_clock \
+		-Iexamples/common/scenes/animate_background \
+		-Iexamples/common/scenes/bubble_charging \
+		-Iexamples/common/scenes/fan \
+		-Iexamples/common/scenes/fitness \
+		-Iexamples/common/scenes/histogram \
+		-Iexamples/common/scenes/knob \
+		-Iexamples/common/scenes/meter \
+		-Iexamples/common/scenes/watch
+	SOURCES += \
+		examples/common/scenes/alarm_clock/arm_2d_scene_alarm_clock.c \
+		examples/common/scenes/animate_background/arm_2d_scene_animate_background.c \
+		examples/common/scenes/animate_background/arm_2d_scene_animate_background_vres.c \
+		examples/common/scenes/bubble_charging/arm_2d_scene_bubble_charging.c \
+		examples/common/scenes/fan/arm_2d_scene_fan.c \
+		examples/common/scenes/fitness/arm_2d_scene_fitness.c \
+		examples/common/scenes/histogram/arm_2d_scene_histogram.c \
+		examples/common/scenes/knob/arm_2d_scene_knob.c \
+		examples/common/scenes/meter/arm_2d_scene_meter.c \
+		examples/common/scenes/watch/arm_2d_scene_watch.c
+endif
+
 # ==============================
 # RTOS 支持
 # ==============================
@@ -99,18 +123,25 @@ ifeq ($(ARM2D_LCD_PRINTF),1)
 	SOURCES += \
 		Helper/Source/arm_2d_helper_font.c \
 		Helper/Source/GLCD_Fonts.c
-	DEFINES += -DRTE_Acceleration_Arm_2D_Extra_LCD_printf__
+	DEFINES += -DRTE_Acceleration_Arm_2D_Extra_LCD_printf
 endif
 
 # ==============================
 # 图像加载器支持（TJPGD 等）
 # ==============================
 ifeq ($(ARM2D_TJPGD_LOADER),1)
-	INCLUDES += -Iexamples/common/loader/tjpgd_loader
+	INCLUDES += \
+		-Iexamples/common/loader \
+		-Iexamples/common/loader/tjpgd_loader \
+		-Iexamples/common/loader/qoi_loader \
+		-Iexamples/common/loader/freetype_loader/freetype/include \
+		-Iexamples/common/loader/zjpgd_loader
+
 	SOURCES += \
 		examples/common/opcodes/arm_2d_user_opcode_draw_circle.c \
 		examples/common/opcodes/arm_2d_user_opcode_draw_line.c \
-		examples/common/loader/generic_loader/generic_loader.c \
+		examples/common/loader/generic_loader/arm_2d_generic_loader.c \
+		examples/common/loader/__arm_2d_loader_common.c \
 		examples/common/loader/tjpgd_loader/tjpgd_loader.c \
 		examples/common/loader/tjpgd_loader/tjpgd/tjpgd.c \
 		examples/common/loader/zjpgd_loader/zjpgd_loader.c \
@@ -157,6 +188,7 @@ ifeq ($(ARM2D_CONTROLS),1)
 		examples/common/controls/text_tracking_list.c \
 		examples/common/controls/progress_wheel.c \
 		examples/common/controls/list_view.c \
+		examples/common/controls/icon_list.c \
 		examples/common/controls/battery_gasgauge.c \
 		examples/common/controls/dynamic_nebula.c \
 		examples/common/controls/histogram.c \
@@ -276,6 +308,64 @@ ifeq ($(ARM2D_BENCHMARK_WATCHPANEL),1)
 		-DRTE_Acceleration_Arm_2D_Extra_Benchmark_Watch_Panel
 endif
 
+# ==============================
+# Demo 支持
+# ==============================
+INCLUDES += \
+		-Iexamples/demos \
+		-Iexamples/common/opcodes
+	SOURCES += \
+		examples/demos/album_cover.c \
+		examples/demos/arm_2d_scene_atom.c \
+		examples/demos/arm_2d_scene_audiomark.c \
+		examples/demos/arm_2d_scene_balls.c \
+		examples/demos/arm_2d_scene_basics.c \
+		examples/demos/arm_2d_scene_blink.c \
+		examples/demos/arm_2d_scene_compass.c \
+		examples/demos/arm_2d_scene_console.c \
+		examples/demos/arm_2d_scene_console_window.c \
+		examples/demos/arm_2d_scene_filters.c \
+		examples/demos/arm_2d_scene_flight_attitude_instrument.c \
+		examples/demos/arm_2d_scene_font.c \
+		examples/demos/arm_2d_scene_gas_gauge.c \
+		examples/demos/arm_2d_scene_hollow_out_list.c \
+		examples/demos/arm_2d_scene_iir_blur.c \
+		examples/demos/arm_2d_scene_listview.c \
+		examples/demos/arm_2d_scene_matrix.c \
+		examples/demos/arm_2d_scene_menu.c \
+		examples/demos/arm_2d_scene_music_player.c \
+		examples/demos/arm_2d_scene_panel.c \
+		examples/demos/arm_2d_scene_pave.c \
+		examples/demos/arm_2d_scene_progress_status.c \
+		examples/demos/arm_2d_scene_qoi.c \
+		examples/demos/arm_2d_scene_qrcode.c \
+		examples/demos/arm_2d_scene_radars.c \
+		examples/demos/arm_2d_scene_rickrolling.c \
+		examples/demos/arm_2d_scene_ring_indicator.c \
+		examples/demos/arm_2d_scene_ruler.c \
+		examples/demos/arm_2d_scene_shaped_panel.c \
+		examples/demos/arm_2d_scene_space_badge.c \
+		examples/demos/arm_2d_scene_text_reader.c \
+		examples/demos/arm_2d_scene_tjpgd.c \
+		examples/demos/arm_2d_scene_transform.c \
+		examples/demos/arm_2d_scene_user_defined_opcode.c \
+		examples/demos/arm_2d_scene_virtual_resource.c \
+		examples/demos/arm_2d_scene_watch_face_01.c \
+		examples/demos/arm_2d_scene_waveform.c \
+		examples/demos/Battleship.c \
+		examples/demos/doge_dance.c \
+		examples/demos/Eyeball.c \
+		examples/demos/film_mask.c \
+		examples/demos/girl_dance.c \
+		examples/demos/hollow_out_mask.c \
+		examples/demos/LeftEye.c \
+		examples/demos/pitch_scale_marker.c \
+		examples/demos/rick_rolling_jpg_75.c \
+		examples/demos/ring_indicator.c \
+		examples/demos/roll_scale_marker.c \
+		examples/demos/solid_line.c \
+		examples/demos/solid_square.c \
+		examples/demos/space_fleet.c
 # ==============================
 # 编译规则
 # ==============================

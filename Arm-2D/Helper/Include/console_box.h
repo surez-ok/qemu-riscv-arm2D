@@ -23,7 +23,6 @@
 /*============================ INCLUDES ======================================*/
 
 #include "arm_2d_helper.h"
-
 #if defined(RTE_Acceleration_Arm_2D_Extra_LCD_printf)
 #ifdef   __cplusplus
 extern "C" {

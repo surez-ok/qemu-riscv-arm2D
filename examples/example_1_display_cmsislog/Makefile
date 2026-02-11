@@ -187,7 +187,7 @@ dasm: $(TARGET_EXEC)
 	$(OBJDUMP) -d $< > $(TARGET_EXEC).dasm
 
 clean:
-	$(RM) -rf $(OBJS) $(DEPS) $(TARGET_EXEC)
+	$(RM) -rf $(OBJS) $(DEPS) $(TARGET_EXEC) $(TARGET_EXEC).map
 	make clean -C $(QEMU_ARM2D_ROOT)/Arm-2D $(SUBDIR_VARS)
 
 # Include the .d makefiles. The - at the front suppresses the errors of missing

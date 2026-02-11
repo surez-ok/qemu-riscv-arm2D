@@ -97,7 +97,7 @@ void VT_leave_global_mutex(void)
 {
 }
 
-
+__OVERRIDE_WEAK
 int32_t Disp0_DrawBitmap(int16_t x,int16_t y,int16_t width,int16_t height,const uint8_t *bitmap)
 {
     VT_Fill_Multiple_Colors(x, y,x+width-1,y+height-1,(color_typedef*) bitmap);
@@ -121,6 +121,8 @@ uint32_t arm_2d_helper_get_reference_clock_frequency(void)
 
 static int8_t ramfb_intial = 0;
 #define FB_BPP 4
+
+__OVERRIDE_WEAK
 void VT_Fill_Single_Color(int32_t x1, int32_t y1, int32_t x2, int32_t y2, color_typedef color)
 {
     if (ramfb_intial == 0) {
@@ -150,6 +152,7 @@ void VT_Fill_Single_Color(int32_t x1, int32_t y1, int32_t x2, int32_t y2, color_
     }
 }
 
+__OVERRIDE_WEAK
 void VT_Fill_Multiple_Colors(int32_t x1, int32_t y1, int32_t x2, int32_t y2, color_typedef * color_p)
 {
     if (ramfb_intial == 0) {
