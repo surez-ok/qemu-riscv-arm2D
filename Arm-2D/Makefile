@@ -168,6 +168,8 @@ ifeq ($(ARM2D_TJPGD_LOADER),1)
 		-DRTE_Acceleration_Arm_2D_Extra_Loader \
 		-DRTE_Acceleration_Arm_2D_Extra_QOI_Loader \
 		-DRTE_Acceleration_Arm_2D_Extra_FreeType_Loader
+	DEFINES += \
+		-DZJD_USR_CFG=\"arm_zjpgd_cfg.h\"
 endif
 
 # ==============================

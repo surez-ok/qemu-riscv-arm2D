@@ -20,7 +20,6 @@
 #define __ZJPGD_LOADER_IMPLEMENT__
 
 #include "arm_2d.h"
-#include "arm_zjpgd_cfg.h"
 #include "arm_2d_helper.h"
 #include "zjpgd_loader.h"
 #include <assert.h>

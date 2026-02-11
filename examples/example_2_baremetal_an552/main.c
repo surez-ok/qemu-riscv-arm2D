@@ -66,7 +66,7 @@
 /*============================ MACROS ========================================*/
 
 #ifndef LCD_TARGET_FPS
-#   define LCD_TARGET_FPS       60
+#   define LCD_TARGET_FPS       6
 #endif
 
 /*============================ MACROFIED FUNCTIONS ===========================*/

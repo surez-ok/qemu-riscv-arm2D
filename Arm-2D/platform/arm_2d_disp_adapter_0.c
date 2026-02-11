@@ -872,7 +872,7 @@ void disp_adapter0_navigator_init(void)
 #define __va_list    va_list
 #endif
 
-
+__WEAK
 int disp_adapter0_printf(const char *format, ...)
 {
     int real_size, n;
@@ -927,11 +927,13 @@ static arm_2d_scene_t s_tDefaultScene = {
     .fnDepose       = NULL,
 };
 
+__WEAK
 arm_2d_scene_t *disp_adapter0_get_default_scene(void)
 {
     return &s_tDefaultScene;
 }
 
+__WEAK
 void disp_adapter0_init(void)
 {
     __user_scene_player_init();
@@ -959,11 +961,13 @@ void disp_adapter0_init(void)
 #endif
 }
 
+__WEAK
 arm_fsm_rt_t __disp_adapter0_task(void)
 {
     return arm_2d_scene_player_task(&DISP0_ADAPTER);
 }
 
+__WEAK
 arm_2d_scene_t *disp_adapter0_nano_prepare(void)
 {
     arm_2d_scene_player_flush_fifo(&DISP0_ADAPTER);
@@ -977,6 +981,7 @@ arm_2d_scene_t *disp_adapter0_nano_prepare(void)
     return &s_tDefaultScene;
 }
 
+__WEAK
 __disp_adapter0_draw_t * __disp_adapter0_nano_draw(void)
 {
     static __disp_adapter0_draw_t s_tDraw = {0};
@@ -1211,7 +1216,7 @@ intptr_t __disp_adapter0_vres_asset_loader (uintptr_t pObj,
     return (intptr_t)pBuffer;
 }
 
-
+__WEAK
 void __disp_adapter0_vres_buffer_deposer (  uintptr_t pTarget, 
                                             arm_2d_vres_t *ptVRES, 
                                             intptr_t pBuffer )

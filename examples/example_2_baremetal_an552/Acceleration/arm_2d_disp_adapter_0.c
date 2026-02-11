@@ -118,8 +118,8 @@ IMPL_ARM_2D_REGION_LIST(s_tNavDirtyRegionList, static)
 END_IMPL_ARM_2D_REGION_LIST(s_tNavDirtyRegionList)
 #endif
 
-ARM_NOINIT 
-arm_2d_scene_player_t DISP0_ADAPTER;
+//ARM_NOINIT 
+extern arm_2d_scene_player_t DISP0_ADAPTER;
 
 #if __DISP0_CFG_ENABLE_3FB_HELPER_SERVICE__
 ARM_NOINIT
