@@ -52,7 +52,7 @@ void fb_setup(fb_info *fb,
         return;
     }
 
-    printf("setup ramfb successfull\n");
+    printf("setup ramfb success\n");
 }
 
 /**
@@ -97,9 +97,7 @@ int32_t fb_fill_single_color(fb_info *fb,
     for (uint16_t row = 0; row < draw_height; row++) {
         for (uint16_t col = 0; col < draw_width; col++) {
             uint8_t *dst_start = (uint8_t*)fb->fb_addr + (y + row) * dst_stride + (x + col) * fb->fb_bpp;
-            memcpy(dst_start + row * dst_stride,
-                    color,
-                    fb->fb_bpp);
+            memcpy(dst_start, color, fb->fb_bpp);
         }
     }
 
@@ -108,6 +106,7 @@ int32_t fb_fill_single_color(fb_info *fb,
 
 /**
  * Draw a bitmap onto the framebuffer
+ * @note bitmap must be in same pixel format as framebuffer (BGRA8888, 4 BPP)
  *
  * @param fb Framebuffer information
  * @param x Top-left X coordinate

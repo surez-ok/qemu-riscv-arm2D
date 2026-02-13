@@ -38,7 +38,7 @@ else
 	endif
 	INCLUDES := -I$(QEMU_ARM2D_ROOT)/$(PLATFORM_VIRT)/
 	INCLUDES += -I$(QEMU_ARM2D_ROOT)/$(PLATFORM_VIRT)/math/   
-	INCLUDES += -I$(QEMU_ARM2D_ROOT)/$(PLATFORM_VIRT)/qemu-display-ramfb
+	INCLUDES += -I$(QEMU_ARM2D_ROOT)/qemu-display-ramfb/display-ramfb
 
 DEFINES += \
 	-DRTE_Acceleration_Arm_2D_Helper_Disp_Adapter0
@@ -52,8 +52,8 @@ DEFINES += \
 	$(QEMU_ARM2D_ROOT)/$(PLATFORM_VIRT)/math/arm_sin_f32.c \
 	$(QEMU_ARM2D_ROOT)/$(PLATFORM_VIRT)/math/arm_sin_q31.c
 	SOURCES += \
-	$(QEMU_ARM2D_ROOT)/$(PLATFORM_VIRT)/qemu-display-ramfb/fb.c \
-	$(QEMU_ARM2D_ROOT)/$(PLATFORM_VIRT)/qemu-display-ramfb/qemu_dma.c
+	$(QEMU_ARM2D_ROOT)/qemu-display-ramfb/display-ramfb/fb.c \
+	$(QEMU_ARM2D_ROOT)/qemu-display-ramfb/display-ramfb/qemu_dma.c
 	CFLAGS := -Wno-nonnull-compare -Wno-unused-value -fms-extensions
 endif
 
