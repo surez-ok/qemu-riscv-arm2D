@@ -143,7 +143,7 @@ ifeq ($(ARM2D_LCD_PRINTF),1)
 	INCLUDES += -I$(ARM2D_ROOT)/examples/common/controls/
 	SOURCES += \
 		$(ARM2D_ROOT)/Helper/Source/arm_2d_helper_font.c \
-		$(ARM2D_ROOT)/Helper/Source/GLCD_Fonts.c
+		$(ARM2D_ROOT)/Helper/Source/arm_2d_asset_glcd_fonts.c
 	DEFINES += -DRTE_Acceleration_Arm_2D_Extra_LCD_printf
 endif
 
@@ -394,7 +394,7 @@ INCLUDES += \
 # ==============================
 
 SRC_DIRS := . \
-            ./Acceleration \
+            ./../demos \
             $(QEMU_ARM2D_ROOT)/boot
 
 DEFINES += -DRTE_Acceleration_Arm_2D_Scene0
