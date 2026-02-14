@@ -12,6 +12,8 @@
 #include "qemu_dma.h"
 #include <stdio.h>
 
+uint32_t SystemCoreClock = 1000000ul;
+
 static uint32_t tft_fb[VT_WIDTH * VT_HEIGHT];
 
 void VT_enter_global_mutex(void){}
