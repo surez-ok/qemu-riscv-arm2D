@@ -8,10 +8,9 @@
 
 #include "__arm_2d_impl.h"
 
-#undef main
-
 #include "fb.h"
 #include "qemu_dma.h"
+#include <stdio.h>
 
 static uint32_t tft_fb[VT_WIDTH * VT_HEIGHT];
 
@@ -44,6 +43,7 @@ int32_t Disp0_DrawBitmap(int16_t x,int16_t y,int16_t width,int16_t height,const 
         fb_setup(&fb, (uint64_t)tft_fb, VT_WIDTH, VT_HEIGHT, FB_BPP);
         ramfb_intial = 1;
     }
+
     fb_draw_bitmap(&fb, x, y, width, height, bitmap);
 
     return 0;
