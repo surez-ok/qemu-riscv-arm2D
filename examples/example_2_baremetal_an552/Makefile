@@ -44,7 +44,8 @@ DEFINES += \
 	-DRTE_Acceleration_Arm_2D_Helper_Disp_Adapter0
 
 	SOURCES := \
-	$(QEMU_ARM2D_ROOT)/$(PLATFORM_VIRT)/Virtual_TFT_Port.c
+	$(QEMU_ARM2D_ROOT)/$(PLATFORM_VIRT)/Virtual_TFT_Port.c \
+	$(QEMU_ARM2D_ROOT)/$(PLATFORM_VIRT)/arm_2d_disp_adapter_0.c
 	SOURCES += \
 	$(QEMU_ARM2D_ROOT)/$(PLATFORM_VIRT)/math/arm_common_tables.c \
 	$(QEMU_ARM2D_ROOT)/$(PLATFORM_VIRT)/math/arm_cos_f32.c \
