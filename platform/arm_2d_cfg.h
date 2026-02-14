@@ -233,14 +233,14 @@ extern "C" {
 // <i> The width of your screen for running benchmark
 // <i> Default: 320
 #ifndef __GLCD_CFG_SCEEN_WIDTH__
-#   define __GLCD_CFG_SCEEN_WIDTH__                                     320
+#   define __GLCD_CFG_SCEEN_WIDTH__                                     1024
 #endif
 
 // <o>Height of the screen <8-32767>
 // <i> The height of your screen for running benchmark
 // <i> Default: 240
 #ifndef __GLCD_CFG_SCEEN_HEIGHT__
-#   define __GLCD_CFG_SCEEN_HEIGHT__                                    240
+#   define __GLCD_CFG_SCEEN_HEIGHT__                                    768
 #endif
 
 // <o>Number of iterations <1-2000>

@@ -10,9 +10,6 @@ extern "C" {
 #include "arm_2d_cfg.h"
 #include "arm_2d_disp_adapter_0.h"
 
-#define __DISP0_CFG_SCEEN_HEIGHT__ 768
-#define __DISP0_CFG_SCEEN_WIDTH__ 1024
-
 #if     __DISP0_CFG_ROTATE_SCREEN__ == 1\
     ||  __DISP0_CFG_ROTATE_SCREEN__ == 3
 #   define VT_WIDTH           __DISP0_CFG_SCEEN_HEIGHT__
