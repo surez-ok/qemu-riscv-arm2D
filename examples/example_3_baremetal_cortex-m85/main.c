@@ -691,7 +691,9 @@ static demo_scene_t const c_SceneLoaders[] = {
         //scene_blink_loader,
         //scene_rickrolling_loader,
         //scene_histogram_loader,
+#if __GLCD_CFG_COLOUR_DEPTH__ == 16
         //scene_space_badge_loader,
+#endif
         //scene_pave_loader,
         //scene_qrcode_loader,
         //scene_font_loader,
@@ -717,7 +719,9 @@ static demo_scene_t const c_SceneLoaders[] = {
         //scene_compass_loader,
         //scene_basics_loader,
         //scene_fitness_loader,
+#if __GLCD_CFG_COLOUR_DEPTH__ == 16
         //scene_user_defined_opcode_loader,
+#endif
         //scene_knob_loader,
         //scene_panel_loader,
     },
