@@ -394,10 +394,7 @@ INCLUDES += \
 # ==============================
 
 SRC_DIRS := . \
-            ./../demos \
             $(QEMU_ARM2D_ROOT)/boot
-
-DEFINES += -DRTE_Acceleration_Arm_2D_Scene0
 
 INC_DIRS += \
             $(SRC_DIRS) 
