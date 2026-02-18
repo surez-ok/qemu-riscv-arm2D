@@ -40,7 +40,20 @@ int main (void)
     }
 
     disp_adapter0_init();
+
+#if defined(RTE_Acceleration_Arm_2D_Scene0)
     arm_2d_scene0_init(&DISP0_ADAPTER);
+#elif defined(RTE_Acceleration_Arm_2D_Scene1)
+    arm_2d_scene1_init(&DISP0_ADAPTER);
+#elif defined(RTE_Acceleration_Arm_2D_Scene2)
+    arm_2d_scene2_init(&DISP0_ADAPTER);
+#elif defined(RTE_Acceleration_Arm_2D_Scene3)
+    arm_2d_scene3_init(&DISP0_ADAPTER);
+#elif defined(RTE_Acceleration_Arm_2D_Scene4)
+    arm_2d_scene4_init(&DISP0_ADAPTER);
+#elif defined(RTE_Acceleration_Arm_2D_Scene5)
+    arm_2d_scene5_init(&DISP0_ADAPTER);
+#endif
 
     while(1) {
         disp_adapter0_task();
